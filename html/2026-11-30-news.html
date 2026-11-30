@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">30 Kasım 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">30 Kasım 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 30</span><span class="stat-item"><strong>dünya</strong> 7</span><span class="stat-item"><strong>genel</strong> 20</span><span class="stat-item"><strong>ekonomi</strong> 1</span><span class="stat-item"><strong>teknoloji</strong> 2</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">DÜNYA</span>
+        </div>
+        <h3>Bakan Çiftçi: 2027&#x27;de en önemli hedeflerimizden biri yeni nesil suç çetelerinin finans kaynaklarını kesmek</h3>
+        <p>İçişleri Bakanı Mustafa Çiftçi, yeni nesil suç çetelerine ilişkin, &quot;2027 yılı için en önemli hedeflerimizden biri, bu yapıların finans kaynaklarını kesmek, örgütlenme imkanlarını ortadan kaldırmak.&quot; ifadelerini kullandı.</p>
+        <div class="card-footer">
+            <span class="source">Anadolu Ajansı · 30 Kasım 2026, 13:25</span>
+            <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bakan-ciftci-2027de-en-onemli-hedeflerimizden-biri-yeni-nesil-suc-cetelerinin-finans-kaynaklarini-kesmek/4142733" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 30 Kasım 2026, 18:35</span>
+            </div>
+            <h3>Meclis&#x27;te kurulacak İzleme Komisyonu için üyeler belirlendi</h3>
+            <p>TBMM bünyesinde kurulacak İzleme Komisyonu için partiler üyelerini belirledi. AKP komisyonda partiyi temsil edecek dokuz ismi açıkladı. Komisyonda yedi siyasi partinin meclisteki dağılımlarına göre temsil edilmesi planlanıyor. Yeni Parti ve İyi Parti komisyona üye vermeyeceklerini açıklamıştı.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cqlymzd4l1r5o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 30 Kasım 2026, 10:23</span>
+            </div>
+            <h3>Çözüm sürecinde teyit-tespit için hangi adımlar kaldı, Öcalan&#x27;ın da yer alacağı komisyon ne zaman kurulacak?</h3>
+            <p>İktidarın &quot;Terörsüz Türkiye&quot; olarak adlandırdığı süreçte, Milli Güvenlik Kurulu&#x27;nun (MGK) 26 Kasım&#x27;daki toplantısında PKK&#x27;nın silah bıraktığının teyit ve tespitine ilişkin karar çıkmadı. DEM Parti kulislerinde kararın önündeki son iki önemli engelin aşılması konusunda uzlaşıya yakın olunduğu ifade ediliyor.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cmn0dg5j1e4xo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">TRT Haber · 30 Kasım 2026, 18:48</span>
+            </div>
+            <h3>Bakan Göktaş&#x27;tan Özel&#x27;e tepki: Yalan söylemekten yorulmadı</h3>
+            <p>Bakan Mahinur Özdemir Göktaş, Yeni Parti Genel Başkanı Özel&#x27;in diploma iddiasını yalanladı. Bakan Göktaş, Özel&#x27;in iki farklı üniversiteyi aynı okulmuş gibi sunduğunu belirtti. Göktaş, &quot;Sayın Özel ve Yeni Parti, yalan söylemekten, iftira atmaktan yorulmadı&quot; dedi. Özgür Özel&#x27;in yanlış bilgiyi kamuoyu önünde düzeltmesini istedi.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-goktastan-ozele-tepki-yalan-soylemekten-yorulmadi-964924.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">Anadolu Ajansı · 30 Kasım 2026, 17:39</span>
+            </div>
+            <h3>Bakan Göktaş&#x27;tan Yeni Parti Genel Başkanı Özel&#x27;in açıklamalarına tepki</h3>
+            <p>Bakan Göktaş, &quot;(Özgür Özel&#x27;e) Ben Universite Libre de Bruxelles (ULB) mezunuyum. Beş yıl boyunca derslere fiilen katıldım, sınavlara girdim ve diplomamı emeğimle aldım. Beş yıllık emeğimi siyasi polemiğinize malzeme yapmanıza müsaade etmem.&quot; dedi.</p>
+            <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bakan-goktastan-yeni-parti-genel-baskani-ozelin-aciklamalarina-tepki/4143067" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">7 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="bakan çiftçi: 2027&#x27;de en önemli hedeflerimizden biri yeni nesil suç çetelerinin finans kaynaklarını kesmek i̇çişleri bakanı mustafa çiftçi, yeni nesil suç çetelerine ilişkin, &quot;2027 yılı için en önemli hedeflerimizden biri, bu yapıların finans kaynaklarını kesmek, örgütlenme imkanlarını ortadan kaldırmak.&quot; ifadelerini kullandı. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 30 Kasım 2026, 13:25</span>
+        </div>
+        <h3>Bakan Çiftçi: 2027&#x27;de en önemli hedeflerimizden biri yeni nesil suç çetelerinin finans kaynaklarını kesmek</h3>
+        <p>İçişleri Bakanı Mustafa Çiftçi, yeni nesil suç çetelerine ilişkin, &quot;2027 yılı için en önemli hedeflerimizden biri, bu yapıların finans kaynaklarını kesmek, örgütlenme imkanlarını ortadan kaldırmak.&quot; ifadelerini kullandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 30 Kasım 2026, 13:25</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bakan-ciftci-2027de-en-onemli-hedeflerimizden-biri-yeni-nesil-suc-cetelerinin-finans-kaynaklarini-kesmek/4142733" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="meclis&#x27;te kurulacak i̇zleme komisyonu için üyeler belirlendi tbmm bünyesinde kurulacak i̇zleme komisyonu için partiler üyelerini belirledi. akp komisyonda partiyi temsil edecek dokuz ismi açıkladı. komisyonda yedi siyasi partinin meclisteki dağılımlarına göre temsil edilmesi planlanıyor. yeni parti ve i̇yi parti komisyona üye vermeyeceklerini açıklamıştı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 30 Kasım 2026, 18:35</span>
+        </div>
+        <h3>Meclis&#x27;te kurulacak İzleme Komisyonu için üyeler belirlendi</h3>
+        <p>TBMM bünyesinde kurulacak İzleme Komisyonu için partiler üyelerini belirledi. AKP komisyonda partiyi temsil edecek dokuz ismi açıkladı. Komisyonda yedi siyasi partinin meclisteki dağılımlarına göre temsil edilmesi planlanıyor. Yeni Parti ve İyi Parti komisyona üye vermeyeceklerini açıklamıştı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 30 Kasım 2026, 18:35</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqlymzd4l1r5o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="çözüm sürecinde teyit-tespit için hangi adımlar kaldı, öcalan&#x27;ın da yer alacağı komisyon ne zaman kurulacak? i̇ktidarın &quot;terörsüz türkiye&quot; olarak adlandırdığı süreçte, milli güvenlik kurulu&#x27;nun (mgk) 26 kasım&#x27;daki toplantısında pkk&#x27;nın silah bıraktığının teyit ve tespitine ilişkin karar çıkmadı. dem parti kulislerinde kararın önündeki son iki önemli engelin aşılması konusunda uzlaşıya yakın olunduğu ifade ediliyor. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 30 Kasım 2026, 10:23</span>
+        </div>
+        <h3>Çözüm sürecinde teyit-tespit için hangi adımlar kaldı, Öcalan&#x27;ın da yer alacağı komisyon ne zaman kurulacak?</h3>
+        <p>İktidarın &quot;Terörsüz Türkiye&quot; olarak adlandırdığı süreçte, Milli Güvenlik Kurulu&#x27;nun (MGK) 26 Kasım&#x27;daki toplantısında PKK&#x27;nın silah bıraktığının teyit ve tespitine ilişkin karar çıkmadı. DEM Parti kulislerinde kararın önündeki son iki önemli engelin aşılması konusunda uzlaşıya yakın olunduğu ifade ediliyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 30 Kasım 2026, 10:23</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmn0dg5j1e4xo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tbmm&#x27;de kurulacak &quot;i̇zleme komisyonu&quot;na üye bildirimi için partilere verilen süre sona erdi milli dayanışma ve toplumsal bütünleşmenin güçlendirilmesine dair kanun kapsamında tbmm&#x27;de kurulacak i̇zleme komisyonunda görevlendirilecek milletvekillerinin meclis başkanlığına bildirilmesi amacıyla siyasi parti gruplarına verilen süre sona erdi. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 30 Kasım 2026, 17:14</span>
+        </div>
+        <h3>TBMM&#x27;de kurulacak &quot;İzleme Komisyonu&quot;na üye bildirimi için partilere verilen süre sona erdi</h3>
+        <p>Milli Dayanışma ve Toplumsal Bütünleşmenin Güçlendirilmesine Dair Kanun kapsamında TBMM&#x27;de kurulacak İzleme Komisyonunda görevlendirilecek milletvekillerinin Meclis Başkanlığına bildirilmesi amacıyla siyasi parti gruplarına verilen süre sona erdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 30 Kasım 2026, 17:14</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/tbmmde-kurulacak-izleme-komisyonuna-uye-bildirimi-icin-partilere-verilen-sure-sona-erdi-/4143032" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇ngiltere&#x27;de kanserlerin çıkış noktasını tespit için özel kan testleri uygulanıyor i̇ngiliz ulusal sağlık sistemi (nhs), hastalığın vücudun neresinden kaynaklandığını anlamakta zorlanan kanser hastalarına özel bir kanser tespit kan testi sunmaya başladı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 30 Kasım 2026, 17:05</span>
+        </div>
+        <h3>İngiltere&#x27;de kanserlerin çıkış noktasını tespit için özel kan testleri uygulanıyor</h3>
+        <p>İngiliz Ulusal Sağlık Sistemi (NHS), hastalığın vücudun neresinden kaynaklandığını anlamakta zorlanan kanser hastalarına özel bir kanser tespit kan testi sunmaya başladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 30 Kasım 2026, 17:05</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ckedq668edqvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="milli savunma bakanı yaşar güler&#x27;in abd ziyaretinden neler bekleniyor? milli savunma bakanı yaşar güler&#x27;in 3 aralık&#x27;a kadar sürecek abd ziyareti başlıyor. güler bugün abd savunma bakanı pete hegseth ile görüşecek. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 30 Kasım 2026, 11:44</span>
+        </div>
+        <h3>Milli Savunma Bakanı Yaşar Güler&#x27;in ABD ziyaretinden neler bekleniyor?</h3>
+        <p>Milli Savunma Bakanı Yaşar Güler&#x27;in 3 Aralık&#x27;a kadar sürecek ABD ziyareti başlıyor. Güler bugün ABD Savunma Bakanı Pete Hegseth ile görüşecek.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 30 Kasım 2026, 11:44</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cm7029xw17kwo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="süper lig&#x27;in yeni yayın ihalesini bein media kazandı türkiye futbol federasyonu (tff), süper lig ve 1. lig&#x27;in 2027-2028 sezonundan itibaren beş sezonluk yayın hakları için yapılan ihaleyi mevcut yayıncı bein media group kazandı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 30 Kasım 2026, 16:47</span>
+        </div>
+        <h3>Süper Lig&#x27;in yeni yayın ihalesini BeIN Media kazandı</h3>
+        <p>Türkiye Futbol Federasyonu (TFF), Süper Lig ve 1. Lig&#x27;in 2027-2028 sezonundan itibaren beş sezonluk yayın hakları için yapılan ihaleyi mevcut yayıncı BeIN Media Group kazandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 30 Kasım 2026, 16:47</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c60mdx48jp9zo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">20 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="bakan göktaş&#x27;tan özel&#x27;e tepki: yalan söylemekten yorulmadı bakan mahinur özdemir göktaş, yeni parti genel başkanı özel&#x27;in diploma iddiasını yalanladı. bakan göktaş, özel&#x27;in iki farklı üniversiteyi aynı okulmuş gibi sunduğunu belirtti. göktaş, &quot;sayın özel ve yeni parti, yalan söylemekten, iftira atmaktan yorulmadı&quot; dedi. özgür özel&#x27;in yanlış bilgiyi kamuoyu önünde düzeltmesini istedi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 30 Kasım 2026, 18:48</span>
+        </div>
+        <h3>Bakan Göktaş&#x27;tan Özel&#x27;e tepki: Yalan söylemekten yorulmadı</h3>
+        <p>Bakan Mahinur Özdemir Göktaş, Yeni Parti Genel Başkanı Özel&#x27;in diploma iddiasını yalanladı. Bakan Göktaş, Özel&#x27;in iki farklı üniversiteyi aynı okulmuş gibi sunduğunu belirtti. Göktaş, &quot;Sayın Özel ve Yeni Parti, yalan söylemekten, iftira atmaktan yorulmadı&quot; dedi. Özgür Özel&#x27;in yanlış bilgiyi kamuoyu önünde düzeltmesini istedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 30 Kasım 2026, 18:48</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-goktastan-ozele-tepki-yalan-soylemekten-yorulmadi-964924.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan göktaş&#x27;tan yeni parti genel başkanı özel&#x27;in açıklamalarına tepki bakan göktaş, &quot;(özgür özel&#x27;e) ben universite libre de bruxelles (ulb) mezunuyum. beş yıl boyunca derslere fiilen katıldım, sınavlara girdim ve diplomamı emeğimle aldım. beş yıllık emeğimi siyasi polemiğinize malzeme yapmanıza müsaade etmem.&quot; dedi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 30 Kasım 2026, 17:39</span>
+        </div>
+        <h3>Bakan Göktaş&#x27;tan Yeni Parti Genel Başkanı Özel&#x27;in açıklamalarına tepki</h3>
+        <p>Bakan Göktaş, &quot;(Özgür Özel&#x27;e) Ben Universite Libre de Bruxelles (ULB) mezunuyum. Beş yıl boyunca derslere fiilen katıldım, sınavlara girdim ve diplomamı emeğimle aldım. Beş yıllık emeğimi siyasi polemiğinize malzeme yapmanıza müsaade etmem.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 30 Kasım 2026, 17:39</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bakan-goktastan-yeni-parti-genel-baskani-ozelin-aciklamalarina-tepki/4143067" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="&#x27;adaylığı önünde engel yok&#x27;: özgür özel&#x27;den i̇mamoğlu&#x27;nun belçika diploması açıklaması yeni parti genel başkanı özgür özel, tutuklandıktan sonra görevden uzaklaştırılan i̇bb başkanı ekrem i̇mamoğlu&#x27;nun belçika&#x27;daki brüksel özgür üniversitesi&#x27;nden (vub) lisans diploması aldığını açıkladı. özel, diploma sürecine dair &quot;bugün ekrem başkanın adaylığının önünde bir engel yoktur, arkasında millet vardır&quot; dedi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 30 Kasım 2026, 16:27</span>
+        </div>
+        <h3>&#x27;Adaylığı önünde engel yok&#x27;: Özgür Özel&#x27;den İmamoğlu&#x27;nun Belçika diploması açıklaması</h3>
+        <p>Yeni Parti Genel Başkanı Özgür Özel, tutuklandıktan sonra görevden uzaklaştırılan İBB Başkanı Ekrem İmamoğlu&#x27;nun Belçika&#x27;daki Brüksel Özgür Üniversitesi&#x27;nden (VUB) lisans diploması aldığını açıkladı. Özel, diploma sürecine dair &quot;Bugün Ekrem başkanın adaylığının önünde bir engel yoktur, arkasında millet vardır&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 30 Kasım 2026, 16:27</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cjp3vxe706e9o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇spanya&#x27;da sağın seçim zaferi: aşırı sağcı vox hükümete girerse ne olur? sekiz yıllık sosyalist hükümetlerin ardından sağ partiler, i̇spanya&#x27;da pazar günü yapılan seçimlerde yeni bir hükümet kurmalarını sağlayacak çoğunluğu elde etti. peki bu seçimin muhtemel üç sonucu ne olacak? aşırı sağ hükümete katılırsa neler olabilir? genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 30 Kasım 2026, 15:33</span>
+        </div>
+        <h3>İspanya&#x27;da sağın seçim zaferi: Aşırı sağcı Vox hükümete girerse ne olur?</h3>
+        <p>Sekiz yıllık sosyalist hükümetlerin ardından sağ partiler, İspanya&#x27;da pazar günü yapılan seçimlerde yeni bir hükümet kurmalarını sağlayacak çoğunluğu elde etti. Peki bu seçimin muhtemel üç sonucu ne olacak? Aşırı sağ hükümete katılırsa neler olabilir?</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 30 Kasım 2026, 15:33</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqevr1zjpz38o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kılıçdaroğlu&#x27;ndan özel açıklaması: &#x27;dokunulmazlığının kaldırılmasını doğru bulmam&#x27; ankara&#x27;da parlamento muhabirleriyle biraraya gelen chp genel başkanı kemal kılıçdaroğlu, yeni parti genel başkanı özgür özel&#x27;in dokunulmazlığının kaldırılmasını ve ekrem i̇mamoğlu&#x27;nun diplomasının iptal edilmesini &quot;doğru bulmadığını&quot; söyledi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 30 Kasım 2026, 14:46</span>
+        </div>
+        <h3>Kılıçdaroğlu&#x27;ndan Özel açıklaması: &#x27;Dokunulmazlığının kaldırılmasını doğru bulmam&#x27;</h3>
+        <p>Ankara&#x27;da parlamento muhabirleriyle biraraya gelen CHP Genel Başkanı Kemal Kılıçdaroğlu, Yeni Parti Genel Başkanı Özgür Özel&#x27;in dokunulmazlığının kaldırılmasını ve Ekrem İmamoğlu&#x27;nun diplomasının iptal edilmesini &quot;doğru bulmadığını&quot; söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 30 Kasım 2026, 14:46</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c615epk94578o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="halk tv soruşturmasında gözaltına alınan üç kişiye adli kontrol, altı kişiye tutuklama talebi halk tv&#x27;nin sahibi iş insanı cafer mahiroğlu hakkında yürütülen soruşturma kapsamında 27 kasım cuma günü gözaltına alınan dokuz kişi adliyeye sevk edildi. savcılık, kalan üç kişiden ikisinin firari, birinin ise halihazırda cezaevinde olduğunu açıklamıştı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 30 Kasım 2026, 19:20</span>
+        </div>
+        <h3>Halk TV soruşturmasında gözaltına alınan üç kişiye adli kontrol, altı kişiye tutuklama talebi</h3>
+        <p>Halk TV&#x27;nin sahibi iş insanı Cafer Mahiroğlu hakkında yürütülen soruşturma kapsamında 27 Kasım Cuma günü gözaltına alınan dokuz kişi adliyeye sevk edildi. Savcılık, kalan üç kişiden ikisinin firari, birinin ise halihazırda cezaevinde olduğunu açıklamıştı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 30 Kasım 2026, 19:20</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmge3r8983wno?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇spanya seçimlerini sağ partiler kazandı, sanchez parti liderliğinden istifa etti i̇spanya&#x27;da seçimleri sağcı partilerin kazanmasının ardından, başbakan pedro sanchez, sosyalist i̇şçi partisi liderliğinden istifa ettiğini açıkladı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 30 Kasım 2026, 15:07</span>
+        </div>
+        <h3>İspanya seçimlerini sağ partiler kazandı, Sanchez parti liderliğinden istifa etti</h3>
+        <p>İspanya&#x27;da seçimleri sağcı partilerin kazanmasının ardından, Başbakan Pedro Sanchez, Sosyalist İşçi Partisi liderliğinden istifa ettiğini açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 30 Kasım 2026, 15:07</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı erdoğan&#x27;ın daha adil bir dünya mümkün kitabının özbekçe çevirisi tanıtıldı cumhurbaşkanı recep tayyip erdoğan&#x27;ın &quot;daha adil bir dünya mümkün&quot; adlı kitabının özbekçe çevirisi özbekistan&#x27;ın başkenti taşkent&#x27;te tanıtıldı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 30 Kasım 2026, 19:01</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan&#x27;ın Daha Adil Bir Dünya Mümkün kitabının Özbekçe çevirisi tanıtıldı</h3>
+        <p>Cumhurbaşkanı Recep Tayyip Erdoğan&#x27;ın &quot;Daha Adil Bir Dünya Mümkün&quot; adlı kitabının Özbekçe çevirisi Özbekistan&#x27;ın başkenti Taşkent&#x27;te tanıtıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 30 Kasım 2026, 19:01</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/cumhurbaskani-erdoganin-daha-adil-bir-dunya-mumkun-kitabinin-ozbekce-cevirisi-tanitildi-964926.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇sveç&#x27;te kristersson yeniden başbakan seçildi i̇sveç parlamentosunda (riksdag) yapılan başbakanlık oylamasında, ilımlı muhafazakar parti lideri ulf kristersson bir kez daha başbakanlık görevine seçildi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 30 Kasım 2026, 18:04</span>
+        </div>
+        <h3>İsveç&#x27;te Kristersson yeniden başbakan seçildi</h3>
+        <p>İsveç Parlamentosunda (Riksdag) yapılan başbakanlık oylamasında, Ilımlı Muhafazakar Parti lideri Ulf Kristersson bir kez daha başbakanlık görevine seçildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 30 Kasım 2026, 18:04</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/isvecte-kristersson-yeniden-basbakan-secildi-964922.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="meksika&#x27;da 6,8 büyüklüğünde deprem meksika&#x27;nın guatemala sınırındaki chiapas eyaletinde 6,8 büyüklüğünde deprem meydana geldi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 30 Kasım 2026, 17:51</span>
+        </div>
+        <h3>Meksika&#x27;da 6,8 büyüklüğünde deprem</h3>
+        <p>Meksika&#x27;nın Guatemala sınırındaki Chiapas eyaletinde 6,8 büyüklüğünde deprem meydana geldi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 30 Kasım 2026, 17:51</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/meksikada-68-buyuklugunde-deprem-964921.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="antalya&#x27;da kış manzarası antalya&#x27;nın kemer ilçesindeki 2 bin 365 metrelik tahtalı dağı&#x27;nın zirvesine, mevsimin ilk karı düştü. teleferikle zirveye çıkan turistler kar topu oynayıp eğlendi. kentin yüksek kesimlerinde kar yağışının birkaç gün daha sürmesi bekleniyor. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 30 Kasım 2026, 17:03</span>
+        </div>
+        <h3>Antalya&#x27;da kış manzarası</h3>
+        <p>Antalya&#x27;nın Kemer ilçesindeki 2 bin 365 metrelik Tahtalı Dağı&#x27;nın zirvesine, mevsimin ilk karı düştü. Teleferikle zirveye çıkan turistler kar topu oynayıp eğlendi. Kentin yüksek kesimlerinde kar yağışının birkaç gün daha sürmesi bekleniyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 30 Kasım 2026, 17:03</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/antalyada-kis-manzarasi-964919.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı erdoğan&#x27;ın &quot;daha adil bir dünya mümkün&quot; kitabının özbekçe çevirisi taşkent&#x27;te tanıtıldı cumhurbaşkanı recep tayyip erdoğan&#x27;ın &quot;daha adil bir dünya mümkün&quot; adlı kitabının özbekçe çevirisi özbekistan&#x27;ın başkenti taşkent&#x27;te tanıtıldı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 30 Kasım 2026, 18:37</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan&#x27;ın &quot;Daha Adil Bir Dünya Mümkün&quot; kitabının Özbekçe çevirisi Taşkent&#x27;te tanıtıldı</h3>
+        <p>Cumhurbaşkanı Recep Tayyip Erdoğan&#x27;ın &quot;Daha Adil Bir Dünya Mümkün&quot; adlı kitabının Özbekçe çevirisi Özbekistan&#x27;ın başkenti Taşkent&#x27;te tanıtıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 30 Kasım 2026, 18:37</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdoganin-daha-adil-bir-dunya-mumkun-kitabinin-ozbekce-cevirisi-taskentte-tanitildi/4143125" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="dışişleri bakanı fidan, arap birliği üyesi ülkelerin büyükelçilerini kabul etti dışişleri bakanı hakan fidan, arap birliği üyesi ülkelerin misyon temsilcilerini ankara’da kabul etti. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 30 Kasım 2026, 16:33</span>
+        </div>
+        <h3>Dışişleri Bakanı Fidan, Arap Birliği üyesi ülkelerin büyükelçilerini kabul etti</h3>
+        <p>Dışişleri Bakanı Hakan Fidan, Arap Birliği üyesi ülkelerin misyon temsilcilerini Ankara’da kabul etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 30 Kasım 2026, 16:33</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-arap-birligi-uyesi-ulkelerin-buyukelcilerini-kabul-etti/4142966" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan memişoğlu: halihazırda 1,5 milyon kayıtlı hastamıza evde sağlık hizmeti sunuyoruz sağlık bakanı kemal memişoğlu, 1,5 milyon kayıtlı hastaya evde sağlık hizmeti sunduklarını ve bu yılın 10 ayında 3 milyon 270 bin izlem gerçekleştirdiklerini bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 30 Kasım 2026, 14:24</span>
+        </div>
+        <h3>Bakan Memişoğlu: Halihazırda 1,5 milyon kayıtlı hastamıza evde sağlık hizmeti sunuyoruz</h3>
+        <p>Sağlık Bakanı Kemal Memişoğlu, 1,5 milyon kayıtlı hastaya evde sağlık hizmeti sunduklarını ve bu yılın 10 ayında 3 milyon 270 bin izlem gerçekleştirdiklerini bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 30 Kasım 2026, 14:24</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bakan-memisoglu-halihazirda-1-5-milyon-kayitli-hastamiza-evde-saglik-hizmeti-sunuyoruz/4142799" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kırmızı bültenle ve ulusal seviyede aranan 8 kişi türkiye&#x27;ye iade edildi i̇çişleri bakanlığınca 6&#x27;sı kırmızı bültenle, 2&#x27;si ulusal seviyede aranan 8 kişinin gürcistan&#x27;dan türkiye&#x27;ye iade edildiği bildirildi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 30 Kasım 2026, 14:18</span>
+        </div>
+        <h3>Kırmızı bültenle ve ulusal seviyede aranan 8 kişi Türkiye&#x27;ye iade edildi</h3>
+        <p>İçişleri Bakanlığınca 6&#x27;sı kırmızı bültenle, 2&#x27;si ulusal seviyede aranan 8 kişinin Gürcistan&#x27;dan Türkiye&#x27;ye iade edildiği bildirildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 30 Kasım 2026, 14:18</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/kirmizi-bultenle-ve-ulusal-seviyede-aranan-8-kisi-turkiyeye-iade-edildi/4142793" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇stinat duvarı park halindeki minibüsün üzerine çöktü erzurum&#x27;un palandöken ilçesinde istinat duvarı park halindeki minibüsün üzerine yıkıldı. olayda ölen ya da yaralanan olmazken minibüste hasar oluştu. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 30 Kasım 2026, 17:29</span>
+        </div>
+        <h3>İstinat duvarı park halindeki minibüsün üzerine çöktü</h3>
+        <p>Erzurum&#x27;un Palandöken ilçesinde istinat duvarı park halindeki minibüsün üzerine yıkıldı. Olayda ölen ya da yaralanan olmazken minibüste hasar oluştu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 30 Kasım 2026, 17:29</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/istinat-duvari-park-halindeki-minibusun-uzerine-coktu-964920.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ak parti&#x27;nin i̇zleme komisyonu üyeleri belli oldu ak parti, terörsüz türkiye hedefi kapsamında tbmm&#x27;de kurulacak i̇zleme komisyonu&#x27;nda görev alacak milletvekillerini meclis başkanlığına bildirdi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 30 Kasım 2026, 16:43</span>
+        </div>
+        <h3>AK Parti&#x27;nin İzleme Komisyonu üyeleri belli oldu</h3>
+        <p>AK Parti, Terörsüz Türkiye hedefi kapsamında TBMM&#x27;de kurulacak İzleme Komisyonu&#x27;nda görev alacak milletvekillerini Meclis Başkanlığına bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 30 Kasım 2026, 16:43</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/ak-partinin-izleme-komisyonu-uyeleri-belli-oldu-964917.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="gayrimenkul alım satımında güvenli ödeme sistemi yarın devreye giriyor taşınmaz satışlarında alıcı ve satıcıların dolandırıcılık ve hırsızlık risklerine karşı korunması, kayıt dışılığın azaltılması amacıyla geliştirilen &quot;güvenli ödeme sistemi&quot; yarın uygulamaya girecek. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 30 Kasım 2026, 16:48</span>
+        </div>
+        <h3>Gayrimenkul alım satımında Güvenli Ödeme Sistemi yarın devreye giriyor</h3>
+        <p>Taşınmaz satışlarında alıcı ve satıcıların dolandırıcılık ve hırsızlık risklerine karşı korunması, kayıt dışılığın azaltılması amacıyla geliştirilen &quot;Güvenli Ödeme Sistemi&quot; yarın uygulamaya girecek.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 30 Kasım 2026, 16:48</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/gayrimenkul-alim-satiminda-guvenli-odeme-sistemi-yarin-devreye-giriyor-964916.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="60 saniyede bugün (30 kasım 2026) türkiye ve dünya gündeminin 60 saniyelik özeti. ajet’in katkılarıyla... genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 30 Kasım 2026, 15:47</span>
+        </div>
+        <h3>60 saniyede bugün (30 Kasım 2026)</h3>
+        <p>Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet’in katkılarıyla...</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 30 Kasım 2026, 15:47</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-30-kasim-2026/4142888" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="soğuk ve yağışlı hava hafta boyunca etkisini sürdürecek ankara&#x27;da yarın akşam saatlerinden itibaren hafif kar, i̇stanbul&#x27;da hafta boyunca sağanak, i̇zmir&#x27;de ise perşembe günü yağış görülecek. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 30 Kasım 2026, 15:07</span>
+        </div>
+        <h3>Soğuk ve yağışlı hava hafta boyunca etkisini sürdürecek</h3>
+        <p>Ankara&#x27;da yarın akşam saatlerinden itibaren hafif kar, İstanbul&#x27;da hafta boyunca sağanak, İzmir&#x27;de ise perşembe günü yağış görülecek.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 30 Kasım 2026, 15:07</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/soguk-ve-yagisli-hava-hafta-boyunca-etkisini-surdurecek/4142850" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="süper lig ve 1. lig yayın ihalesi sonuçlandı futbolda süper lig ve 1. lig yayın hakları ihalesini, 342 milyon dolar bedelle bein media group kazandı. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 30 Kasım 2026, 16:56</span>
+        </div>
+        <h3>Süper Lig ve 1. Lig yayın ihalesi sonuçlandı</h3>
+        <p>Futbolda Süper Lig ve 1. Lig yayın hakları ihalesini, 342 milyon dolar bedelle beIN Media Group kazandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 30 Kasım 2026, 16:56</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/super-lig-ve-1-lig-yayin-ihalesi-sonuclandi-964918.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">2 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="türk dünyasında siber güvenlik alanında ortak kurumsal yapı oluşturulacak ak parti genel başkan yardımcısı zorlu, türk devletleri teşkilatı ankara zirvesi&#x27;nde gündeme gelen &quot;siber güvenlik konseyi&quot; ve &quot;dijital i̇zleme ve i̇novasyon merkezi&quot;nin kuruluş çalışmalarına başlandığını bildirdi. teknoloji anadolu ajansı" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">Anadolu Ajansı · 30 Kasım 2026, 15:18</span>
+        </div>
+        <h3>Türk dünyasında siber güvenlik alanında ortak kurumsal yapı oluşturulacak</h3>
+        <p>AK Parti Genel Başkan Yardımcısı Zorlu, Türk Devletleri Teşkilatı Ankara Zirvesi&#x27;nde gündeme gelen &quot;Siber Güvenlik Konseyi&quot; ve &quot;Dijital İzleme ve İnovasyon Merkezi&quot;nin kuruluş çalışmalarına başlandığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 30 Kasım 2026, 15:18</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/turk-dunyasinda-siber-guvenlik-alaninda-ortak-kurumsal-yapi-olusturulacak/4142869" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="egm&#x27;den telefon dolandırıcılığına karşı uyarı emniyet genel müdürlüğü (egm), telefonda kendisini kamu görevlisi olarak tanıtıp para isteyenlere karşı vatandaşları uyardı. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 30 Kasım 2026, 18:56</span>
+        </div>
+        <h3>EGM&#x27;den telefon dolandırıcılığına karşı uyarı</h3>
+        <p>Emniyet Genel Müdürlüğü (EGM), telefonda kendisini kamu görevlisi olarak tanıtıp para isteyenlere karşı vatandaşları uyardı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 30 Kasım 2026, 18:56</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/egmden-telefon-dolandiriciligina-karsi-uyari-964925.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
