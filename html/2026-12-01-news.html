@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">2 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">1 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 30</span><span class="stat-item"><strong>dünya</strong> 7</span><span class="stat-item"><strong>spor</strong> 2</span><span class="stat-item"><strong>genel</strong> 20</span><span class="stat-item"><strong>teknoloji</strong> 1</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">DÜNYA</span>
+        </div>
+        <h3>Gaziantep Büyükşehir Belediye Başkanı Şahin Çin&#x27;de karşılaştığı KIZILELMA övgüsünü anlattı</h3>
+        <p>Gaziantep Büyükşehir Belediye Başkanı Fatma Şahin, bazı programlar için bulunduğu Çin&#x27;de farklı ülkelerin yöneticileriyle yaptığı görüşmede konunun her fırsatta &quot;Türkiye&#x27;nin ilk insansız savaş uçağı&quot; olan KIZILELMA&#x27;ya geldiğini belirtti.</p>
+        <div class="card-footer">
+            <span class="source">Anadolu Ajansı · 1 Aralık 2026, 22:48</span>
+            <a class="read-link" href="https://www.aa.com.tr/tr/gundem/gaziantep-buyuksehir-belediye-baskani-sahin-cinde-karsilastigi-kizilelma-ovgusunu-anlatti/4144598" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">SPOR</span>
+                <span class="source">Anadolu Ajansı · 1 Aralık 2026, 22:39</span>
+            </div>
+            <h3>Beşiktaş&#x27;ta 29 kişinin öldüğü gece kulübü yangını davasında mütalaa açıklandı</h3>
+            <p>Beşiktaş&#x27;ta 2 Nisan 2024&#x27;te bir gece kulübünde tadilat sırasında çıkan yangında 29 kişinin ölümüne ilişkin, aralarında iş yeri sahiplerinin de bulunduğu 4&#x27;ü tutuklu 22 sanığın yargılandığı davada, Cumhuriyet savcısı mütalaasını hazırladı.</p>
+            <a class="read-link" href="https://www.aa.com.tr/tr/gundem/besiktasta-29-kisinin-oldugu-gece-kulubu-yangini-davasinda-mutalaa-aciklandi/4144593" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 1 Aralık 2026, 19:55</span>
+            </div>
+            <h3>Trump: &#x27;Türkiye S-400&#x27;leri elden çıkarmayı kabul etti, F-35&#x27;leri vereceğiz&#x27;</h3>
+            <p>ABD Başkanı Donald Trump, Türkiye&#x27;nin sahip olduğu Rus savunma sistemi S-400&#x27;leri elden çıkarmayı kabul ettiği için ülkeye F-35 savaş uçaklarını satacaklarını söyledi.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cm98x9lj2yxno?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 1 Aralık 2026, 17:23</span>
+            </div>
+            <h3>İsrail&#x27;de muhalif partiler koalisyon kurmak için anlaştı</h3>
+            <p>İsrail&#x27;de 27 Ekim&#x27;de yapılan seçimler sonrası hükümet kurma görevini üslenen muhalif lider Gadi Eisenkot, koalisyon için eski Başbakan Naftali Bennett ile anlaştıklarını duyurdu.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cmrrgk54z8llo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">Anadolu Ajansı · 1 Aralık 2026, 20:18</span>
+            </div>
+            <h3>Cumhurbaşkanı Yardımcısı Yılmaz: Beş adet F-16 uçağımız Romanya&#x27;daki NATO Hava Polisliği Görevi&#x27;ne başladı</h3>
+            <p>Cumhurbaşkanı Yardımcısı Yılmaz, &quot;Beş adet F-16 uçağımız Romanya&#x27;daki NATO Hava Polisliği Görevi&#x27;ne bugün, 1 Aralık itibarıyla başlamıştır. Uçaklarımız dört ay boyunca Romanya hava sahasının korunması faaliyetlerinde yer alacaktır.&quot; dedi.</p>
+            <a class="read-link" href="https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmaz-bes-adet-f-16-ucagimiz-romanyadaki-nato-hava-polisligi-gorevine-basladi/4144449" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">7 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="gaziantep büyükşehir belediye başkanı şahin çin&#x27;de karşılaştığı kizilelma övgüsünü anlattı gaziantep büyükşehir belediye başkanı fatma şahin, bazı programlar için bulunduğu çin&#x27;de farklı ülkelerin yöneticileriyle yaptığı görüşmede konunun her fırsatta &quot;türkiye&#x27;nin ilk insansız savaş uçağı&quot; olan kizilelma&#x27;ya geldiğini belirtti. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 1 Aralık 2026, 22:48</span>
+        </div>
+        <h3>Gaziantep Büyükşehir Belediye Başkanı Şahin Çin&#x27;de karşılaştığı KIZILELMA övgüsünü anlattı</h3>
+        <p>Gaziantep Büyükşehir Belediye Başkanı Fatma Şahin, bazı programlar için bulunduğu Çin&#x27;de farklı ülkelerin yöneticileriyle yaptığı görüşmede konunun her fırsatta &quot;Türkiye&#x27;nin ilk insansız savaş uçağı&quot; olan KIZILELMA&#x27;ya geldiğini belirtti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 1 Aralık 2026, 22:48</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/gaziantep-buyuksehir-belediye-baskani-sahin-cinde-karsilastigi-kizilelma-ovgusunu-anlatti/4144598" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="trump: &#x27;türkiye s-400&#x27;leri elden çıkarmayı kabul etti, f-35&#x27;leri vereceğiz&#x27; abd başkanı donald trump, türkiye&#x27;nin sahip olduğu rus savunma sistemi s-400&#x27;leri elden çıkarmayı kabul ettiği için ülkeye f-35 savaş uçaklarını satacaklarını söyledi. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 1 Aralık 2026, 19:55</span>
+        </div>
+        <h3>Trump: &#x27;Türkiye S-400&#x27;leri elden çıkarmayı kabul etti, F-35&#x27;leri vereceğiz&#x27;</h3>
+        <p>ABD Başkanı Donald Trump, Türkiye&#x27;nin sahip olduğu Rus savunma sistemi S-400&#x27;leri elden çıkarmayı kabul ettiği için ülkeye F-35 savaş uçaklarını satacaklarını söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 1 Aralık 2026, 19:55</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cm98x9lj2yxno?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇srail&#x27;de muhalif partiler koalisyon kurmak için anlaştı i̇srail&#x27;de 27 ekim&#x27;de yapılan seçimler sonrası hükümet kurma görevini üslenen muhalif lider gadi eisenkot, koalisyon için eski başbakan naftali bennett ile anlaştıklarını duyurdu. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 1 Aralık 2026, 17:23</span>
+        </div>
+        <h3>İsrail&#x27;de muhalif partiler koalisyon kurmak için anlaştı</h3>
+        <p>İsrail&#x27;de 27 Ekim&#x27;de yapılan seçimler sonrası hükümet kurma görevini üslenen muhalif lider Gadi Eisenkot, koalisyon için eski Başbakan Naftali Bennett ile anlaştıklarını duyurdu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 1 Aralık 2026, 17:23</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmrrgk54z8llo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="jensen huang&#x27;tan sorgu öncesi kongre&#x27;ye açıklama: &#x27;gizli bilgiler verdiğimi düşünmüyorum&#x27; nvidia patronu jensen huang, kongre&#x27;ye yönelik yaptığı açıklamada, çin casusu olduğundan şüphelenilen ilişki yaşadığı kişiye herhangi bir gizli bilgi vermediğine inandığını iddia etti. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 2 Aralık 2026, 00:16</span>
+        </div>
+        <h3>Jensen Huang&#x27;tan sorgu öncesi Kongre&#x27;ye açıklama: &#x27;Gizli bilgiler verdiğimi düşünmüyorum&#x27;</h3>
+        <p>Nvidia patronu Jensen Huang, Kongre&#x27;ye yönelik yaptığı açıklamada, Çin casusu olduğundan şüphelenilen ilişki yaşadığı kişiye herhangi bir gizli bilgi vermediğine inandığını iddia etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 2 Aralık 2026, 00:16</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6n4k1jz791vo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kuzey kore&#x27;nin çin&#x27;e 44 yıl sonra ilk devlet ziyareti neden önemli? kuzey kore lideri kim jong un, şi cinping&#x27;in daveti üzerine çin&#x27;e ilk devlet ziyaretini gerçekleştiriyor. ziyaretin iki ülke arasındaki ilişkilere yönelik sonuçları neler olabilir? dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 1 Aralık 2026, 19:35</span>
+        </div>
+        <h3>Kuzey Kore&#x27;nin Çin&#x27;e 44 yıl sonra ilk devlet ziyareti neden önemli?</h3>
+        <p>Kuzey Kore lideri Kim Jong Un, Şi Cinping&#x27;in daveti üzerine Çin&#x27;e ilk devlet ziyaretini gerçekleştiriyor. Ziyaretin iki ülke arasındaki ilişkilere yönelik sonuçları neler olabilir?</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 1 Aralık 2026, 19:35</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ck7v2m5j4zneo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇srailli işgalciler, batı şeria&#x27;da bir haftada filistinlilere yönelik 468 saldırı gerçekleştirdi filistin hükümeti, işgal altındaki batı şeria&#x27;da sadece bir hafta içinde filistinlilere ve mülklerine yönelik i̇srailliler tarafından 468 saldırının belgelendiğini bildirdi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 2 Aralık 2026, 00:32</span>
+        </div>
+        <h3>İsrailli işgalciler, Batı Şeria&#x27;da bir haftada Filistinlilere yönelik 468 saldırı gerçekleştirdi</h3>
+        <p>Filistin hükümeti, işgal altındaki Batı Şeria&#x27;da sadece bir hafta içinde Filistinlilere ve mülklerine yönelik İsrailliler tarafından 468 saldırının belgelendiğini bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 2 Aralık 2026, 00:32</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/israilli-isgalciler-bati-seriada-bir-haftada-filistinlilere-yonelik-468-saldiri-gerceklestirdi-965092.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇srail&#x27;de muhalefet, yeni hükümetin en kısa sürede yemin etmesi için hazırlıkları ele aldığını duyurdu i̇srail’de hükümeti kurmakla görevlendirilen gadi eisenkot’un başını çektiği &quot;değişim bloğu&quot;, yeni hükümetin kurulması ve en kısa sürede yemin etmesine ilişkin hazırlıkları görüştüklerini açıkladı. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 1 Aralık 2026, 23:53</span>
+        </div>
+        <h3>İsrail&#x27;de muhalefet, yeni hükümetin en kısa sürede yemin etmesi için hazırlıkları ele aldığını duyurdu</h3>
+        <p>İsrail’de hükümeti kurmakla görevlendirilen Gadi Eisenkot’un başını çektiği &quot;Değişim Bloğu&quot;, yeni hükümetin kurulması ve en kısa sürede yemin etmesine ilişkin hazırlıkları görüştüklerini açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 1 Aralık 2026, 23:53</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/israilde-muhalefet-yeni-hukumetin-en-kisa-surede-yemin-etmesi-icin-hazirliklari-ele-aldigini-duyurdu-965090.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">SPOR</h2>
+        <p class="category-count">2 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="beşiktaş&#x27;ta 29 kişinin öldüğü gece kulübü yangını davasında mütalaa açıklandı beşiktaş&#x27;ta 2 nisan 2024&#x27;te bir gece kulübünde tadilat sırasında çıkan yangında 29 kişinin ölümüne ilişkin, aralarında iş yeri sahiplerinin de bulunduğu 4&#x27;ü tutuklu 22 sanığın yargılandığı davada, cumhuriyet savcısı mütalaasını hazırladı. spor anadolu ajansı" data-category="spor">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">SPOR</span>
+            <span class="source source-inline">Anadolu Ajansı · 1 Aralık 2026, 22:39</span>
+        </div>
+        <h3>Beşiktaş&#x27;ta 29 kişinin öldüğü gece kulübü yangını davasında mütalaa açıklandı</h3>
+        <p>Beşiktaş&#x27;ta 2 Nisan 2024&#x27;te bir gece kulübünde tadilat sırasında çıkan yangında 29 kişinin ölümüne ilişkin, aralarında iş yeri sahiplerinin de bulunduğu 4&#x27;ü tutuklu 22 sanığın yargılandığı davada, Cumhuriyet savcısı mütalaasını hazırladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 1 Aralık 2026, 22:39</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/besiktasta-29-kisinin-oldugu-gece-kulubu-yangini-davasinda-mutalaa-aciklandi/4144593" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="beşiktaş&#x27;ta 29 kişinin öldüğü gece kulübü yangını davasında olası kasttan ceza istendi i̇stanbul beşiktaş&#x27;ta bulunan masquerade adlı gece kulübündeki yangına dair davada savcılık mütalaasını açıkladı ve olası kasttan ceza istedi. davanın 17. duruşması 2 aralık çarşamba günü görülecek. spor bbc türkçe" data-category="spor">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">SPOR</span>
+            <span class="source source-inline">BBC Türkçe · 2 Aralık 2026, 01:16</span>
+        </div>
+        <h3>Beşiktaş&#x27;ta 29 kişinin öldüğü gece kulübü yangını davasında olası kasttan ceza istendi</h3>
+        <p>İstanbul Beşiktaş&#x27;ta bulunan Masquerade adlı gece kulübündeki yangına dair davada savcılık mütalaasını açıkladı ve olası kasttan ceza istedi. Davanın 17. duruşması 2 Aralık Çarşamba günü görülecek.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 2 Aralık 2026, 01:16</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cq4gnpr47vlzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">20 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="cumhurbaşkanı yardımcısı yılmaz: beş adet f-16 uçağımız romanya&#x27;daki nato hava polisliği görevi&#x27;ne başladı cumhurbaşkanı yardımcısı yılmaz, &quot;beş adet f-16 uçağımız romanya&#x27;daki nato hava polisliği görevi&#x27;ne bugün, 1 aralık itibarıyla başlamıştır. uçaklarımız dört ay boyunca romanya hava sahasının korunması faaliyetlerinde yer alacaktır.&quot; dedi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 1 Aralık 2026, 20:18</span>
+        </div>
+        <h3>Cumhurbaşkanı Yardımcısı Yılmaz: Beş adet F-16 uçağımız Romanya&#x27;daki NATO Hava Polisliği Görevi&#x27;ne başladı</h3>
+        <p>Cumhurbaşkanı Yardımcısı Yılmaz, &quot;Beş adet F-16 uçağımız Romanya&#x27;daki NATO Hava Polisliği Görevi&#x27;ne bugün, 1 Aralık itibarıyla başlamıştır. Uçaklarımız dört ay boyunca Romanya hava sahasının korunması faaliyetlerinde yer alacaktır.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 1 Aralık 2026, 20:18</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmaz-bes-adet-f-16-ucagimiz-romanyadaki-nato-hava-polisligi-gorevine-basladi/4144449" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kayısı çekirdeği zehirlenmeye yol açar mı? i̇ngiltere&#x27;de bir kişinin geçen yıl çok sayıda kayısı çekirdeği yedikten sonra hayatını kaybetmesi üzerine rapor hazırlayan hekimler, kayısı çekirdeği paketlerine uyarı eklenmesi çağrısında bulundu. peki kayısı çekirdeği zehirli mi? genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 1 Aralık 2026, 17:55</span>
+        </div>
+        <h3>Kayısı çekirdeği zehirlenmeye yol açar mı?</h3>
+        <p>İngiltere&#x27;de bir kişinin geçen yıl çok sayıda kayısı çekirdeği yedikten sonra hayatını kaybetmesi üzerine rapor hazırlayan hekimler, kayısı çekirdeği paketlerine uyarı eklenmesi çağrısında bulundu. Peki kayısı çekirdeği zehirli mi?</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 1 Aralık 2026, 17:55</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cwg5rm777el9o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="özgür özel, yeni parti&#x27;nin asgari ücret teklifini açıkladı: 50 bin 500 tl yeni parti genel başkanı özgür özel partisinin grup toplantısında, i̇mamoğlu&#x27;nun diploması, fon soruşturması gibi güncel konulara değindi ve partisinin asgari ücret teklifini açıkladı. gelecek hafta ilk toplantısını yapması beklenen asgari ücret tespit komisyonu’nun 31 aralık’a kadar yeni asgari ücreti belirlemesi hedefleniyor. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 1 Aralık 2026, 14:37</span>
+        </div>
+        <h3>Özgür Özel, Yeni Parti&#x27;nin asgari ücret teklifini açıkladı: 50 bin 500 TL</h3>
+        <p>Yeni Parti Genel Başkanı Özgür Özel partisinin grup toplantısında, İmamoğlu&#x27;nun diploması, fon soruşturması gibi güncel konulara değindi ve partisinin asgari ücret teklifini açıkladı. Gelecek hafta ilk toplantısını yapması beklenen Asgari Ücret Tespit Komisyonu’nun 31 Aralık’a kadar yeni asgari ücreti belirlemesi hedefleniyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 1 Aralık 2026, 14:37</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ckj0518e14mjo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="dsö: gazze&#x27;de yakıt kıtlığı sağlık hizmetlerinin durmasına yol açtı dünya sağlık örgütü (dsö) genel direktörü tedros adhanom ghebreyesus, gazze&#x27;de yakıt kıtlığının, hayati önem taşıyan sağlık hizmetlerinin durmasına yol açtığını belirterek, hastaneler ve sağlık tesislerinin de temel hizmetleri sürdürmekte zorlandığını vurguladı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 2 Aralık 2026, 01:36</span>
+        </div>
+        <h3>DSÖ: Gazze&#x27;de yakıt kıtlığı sağlık hizmetlerinin durmasına yol açtı</h3>
+        <p>Dünya Sağlık Örgütü (DSÖ) Genel Direktörü Tedros Adhanom Ghebreyesus, Gazze&#x27;de yakıt kıtlığının, hayati önem taşıyan sağlık hizmetlerinin durmasına yol açtığını belirterek, hastaneler ve sağlık tesislerinin de temel hizmetleri sürdürmekte zorlandığını vurguladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 2 Aralık 2026, 01:36</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/dso-gazzede-yakit-kitligi-saglik-hizmetlerinin-durmasina-yol-acti-965096.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="üç ildeki sağlık yatırımları ve hizmetler değerlendirildi sağlık bakanı kemal memişoğlu, bolu, balıkesir ve kahramanmaraş&#x27;taki sağlık tesisleri ve hizmetlere ilişkin değerlendirme toplantısı yaptıklarını bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 1 Aralık 2026, 23:31</span>
+        </div>
+        <h3>Üç ildeki sağlık yatırımları ve hizmetler değerlendirildi</h3>
+        <p>Sağlık Bakanı Kemal Memişoğlu, Bolu, Balıkesir ve Kahramanmaraş&#x27;taki sağlık tesisleri ve hizmetlere ilişkin değerlendirme toplantısı yaptıklarını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 1 Aralık 2026, 23:31</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/uc-ildeki-saglik-yatirimlari-ve-hizmetler-degerlendirildi/4144644" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇çişleri bakanlığından ankara merkezli &quot;kaçak botoks ürünü&quot; operasyonuna ilişkin açıklama i̇çişleri bakanlığı, ankara merkezli 13 ilde düzenlenen kaçak botoks, ilaç ve tıbbi cihaz operasyonunda 50 şüphelinin gözaltına alındığını bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 1 Aralık 2026, 20:21</span>
+        </div>
+        <h3>İçişleri Bakanlığından Ankara merkezli &quot;kaçak botoks ürünü&quot; operasyonuna ilişkin açıklama</h3>
+        <p>İçişleri Bakanlığı, Ankara merkezli 13 ilde düzenlenen kaçak botoks, ilaç ve tıbbi cihaz operasyonunda 50 şüphelinin gözaltına alındığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 1 Aralık 2026, 20:21</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-ankara-merkezli-kacak-botoks-urunu-operasyonuna-iliskin-aciklama/4144452" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="michael caine 93 yaşında hayatını kaybetti the italian job, alfie ve batman dahil olmak üzere 100&#x27;den fazla filmde rol alan i̇ngiliz aktör michael caine 93 yaşında hayatını kaybetti. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 1 Aralık 2026, 20:34</span>
+        </div>
+        <h3>Michael Caine 93 yaşında hayatını kaybetti</h3>
+        <p>The Italian Job, Alfie ve Batman dahil olmak üzere 100&#x27;den fazla filmde rol alan İngiliz aktör Michael Caine 93 yaşında hayatını kaybetti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 1 Aralık 2026, 20:34</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6n83exgmxmlo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="vox lideri santioga abascal: marjinal partiyi iktidar anahtarına dönüştüren siyasetçi santiago abascal, eta’nın gölgesinde büyüdü. vox ise bundan 13 yıl önce kuruldu. şimdi ise elinde, sosyalist pedro sanchez’i i̇spanya hükümetinden uzaklaştırmayı sağlayacak anahtar bulunuyor. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 1 Aralık 2026, 10:39</span>
+        </div>
+        <h3>Vox lideri Santioga Abascal: Marjinal partiyi iktidar anahtarına dönüştüren siyasetçi</h3>
+        <p>Santiago Abascal, ETA’nın gölgesinde büyüdü. Vox ise bundan 13 yıl önce kuruldu. Şimdi ise elinde, sosyalist Pedro Sanchez’i İspanya hükümetinden uzaklaştırmayı sağlayacak anahtar bulunuyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 1 Aralık 2026, 10:39</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c5vg2kv10wvdo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇stanbul&#x27;da silivri ve çatalca&#x27;da kar yağışı etkili oldu silivri ve çatalca ilçelerinin yüksek kesimlerinde kar yağışı etkisini gösterdi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 2 Aralık 2026, 01:41</span>
+        </div>
+        <h3>İstanbul&#x27;da Silivri ve Çatalca&#x27;da kar yağışı etkili oldu</h3>
+        <p>Silivri ve Çatalca ilçelerinin yüksek kesimlerinde kar yağışı etkisini gösterdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 2 Aralık 2026, 01:41</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/istanbulda-silivri-ve-catalcada-kar-yagisi-etkili-oldu-965098.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bm genel kurulu, golan tepeleri&#x27;nde soykırımcı i̇srail&#x27;in işgaline karşı çıkan kararı kabul etti birleşmiş milletler (bm) genel kurulu, soykırımcı i̇srail&#x27;in suriye&#x27;ye ait golan tepeleri&#x27;nin işgaline karşı çıkan karar tasarısını 7&#x27;ye karşı 138 oyla kabul etti. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 2 Aralık 2026, 01:38</span>
+        </div>
+        <h3>BM Genel Kurulu, Golan Tepeleri&#x27;nde soykırımcı İsrail&#x27;in işgaline karşı çıkan kararı kabul etti</h3>
+        <p>Birleşmiş Milletler (BM) Genel Kurulu, soykırımcı İsrail&#x27;in Suriye&#x27;ye ait Golan Tepeleri&#x27;nin işgaline karşı çıkan karar tasarısını 7&#x27;ye karşı 138 oyla kabul etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 2 Aralık 2026, 01:38</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/bm-genel-kurulu-golan-tepelerinde-soykirimci-israilin-isgaline-karsi-cikan-karari-kabul-etti-965097.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="libya&#x27;da düşen askeri uçaktaki mürettebat hayatını kaybetti libya&#x27;nın doğusunda, libya ulusal ordusu hava kuvvetlerine ait askeri bir uçağın düştüğü ve mürettebatın hayatını kaybettiği belirtildi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 2 Aralık 2026, 01:31</span>
+        </div>
+        <h3>Libya&#x27;da düşen askeri uçaktaki mürettebat hayatını kaybetti</h3>
+        <p>Libya&#x27;nın doğusunda, Libya Ulusal Ordusu Hava Kuvvetlerine ait askeri bir uçağın düştüğü ve mürettebatın hayatını kaybettiği belirtildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 2 Aralık 2026, 01:31</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/libyada-dusen-askeri-ucaktaki-murettebat-hayatini-kaybetti-965095.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="hakkari&#x27;nin yüksekova ilçesinde eğitime bir gün ara verildi hakkari&#x27;nin yüksekova ilçesinde olumsuz hava koşulları nedeniyle eğitime bir gün ara verildi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 2 Aralık 2026, 00:58</span>
+        </div>
+        <h3>Hakkari&#x27;nin Yüksekova ilçesinde eğitime bir gün ara verildi</h3>
+        <p>Hakkari&#x27;nin Yüksekova ilçesinde olumsuz hava koşulları nedeniyle eğitime bir gün ara verildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 2 Aralık 2026, 00:58</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/hakkarinin-yuksekova-ilcesinde-egitime-bir-gun-ara-verildi-965094.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="konyanın bazı ilçelerinde eğitime kar engeli konya’da etkili olan kar nedeniyle 2 aralık&#x27;ta beyşehir, doğanhisar, derebucak, ilgın, cihanbeyli ve seydişehir ilçelerinde eğitime bir gün ara verildi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 2 Aralık 2026, 00:43</span>
+        </div>
+        <h3>Konyanın bazı ilçelerinde eğitime kar engeli</h3>
+        <p>Konya’da etkili olan kar nedeniyle 2 Aralık&#x27;ta Beyşehir, Doğanhisar, Derebucak, Ilgın, Cihanbeyli ve Seydişehir ilçelerinde eğitime bir gün ara verildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 2 Aralık 2026, 00:43</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/konyanin-bazi-ilcelerinde-egitime-kar-engeli-965093.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="üsküdar&#x27;da yol çöktü, tek katlı ev tahliye edildi i̇stanbul üsküdar’da yolda meydana gelen çökme nedeniyle yolun yanındaki bir gecekondu tedbir amaçlı tahliye edildi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 2 Aralık 2026, 00:28</span>
+        </div>
+        <h3>Üsküdar&#x27;da yol çöktü, tek katlı ev tahliye edildi</h3>
+        <p>İstanbul Üsküdar’da yolda meydana gelen çökme nedeniyle yolun yanındaki bir gecekondu tedbir amaçlı tahliye edildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 2 Aralık 2026, 00:28</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/uskudarda-yol-coktu-tek-katli-ev-tahliye-edildi-965091.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="4 ilde eğitime kar engeli yoğun kar yağışı ve soğuk hava nedeniyle hakkari, konya, tekirdağ ve kırklareli&#x27;nin bazı ilçelerinde yarın eğitime ara verildi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 1 Aralık 2026, 23:46</span>
+        </div>
+        <h3>4 ilde eğitime kar engeli</h3>
+        <p>Yoğun kar yağışı ve soğuk hava nedeniyle Hakkari, Konya, Tekirdağ ve Kırklareli&#x27;nin bazı ilçelerinde yarın eğitime ara verildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 1 Aralık 2026, 23:46</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/4-ilde-egitime-kar-engeli-965089.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="diyarbakır&#x27;da dicle nehri&#x27;nde su seviyesi yağışlarla yükseldi diyarbakır&#x27;da son günlerde etkili olan yağışlar dicle nehri&#x27;nin su seviyesini yükseltti. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 1 Aralık 2026, 23:25</span>
+        </div>
+        <h3>Diyarbakır&#x27;da Dicle Nehri&#x27;nde su seviyesi yağışlarla yükseldi</h3>
+        <p>Diyarbakır&#x27;da son günlerde etkili olan yağışlar Dicle Nehri&#x27;nin su seviyesini yükseltti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 1 Aralık 2026, 23:25</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/diyarbakirda-dicle-nehrinde-su-seviyesi-yagislarla-yukseldi-/4144637" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="budo&#x27;nun 12 seferi olumsuz hava koşulları nedeniyle iptal edildi bursa deniz otobüslerinin (budo) yarınki 12 seferi olumsuz hava şartları nedeniyle iptal edildi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 1 Aralık 2026, 22:55</span>
+        </div>
+        <h3>BUDO&#x27;nun 12 seferi olumsuz hava koşulları nedeniyle iptal edildi</h3>
+        <p>Bursa Deniz Otobüslerinin (BUDO) yarınki 12 seferi olumsuz hava şartları nedeniyle iptal edildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 1 Aralık 2026, 22:55</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/budonun-12-seferi-olumsuz-hava-kosullari-nedeniyle-iptal-edildi/4144606" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bazı il ve ilçelerde eğitime kar engeli kar yağışı nedeniyle bazı il ve ilçelerde eğitime bir gün ara verildi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 1 Aralık 2026, 22:23</span>
+        </div>
+        <h3>Bazı il ve ilçelerde eğitime kar engeli</h3>
+        <p>Kar yağışı nedeniyle bazı il ve ilçelerde eğitime bir gün ara verildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 1 Aralık 2026, 22:23</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bazi-il-ve-ilcelerde-egitime-kar-engeli/4144582" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ankara&#x27;nın yüksek kesimlerinde kar yağışı etkili oldu ankara&#x27;nın yüksek kesimlerinde kar yağışı etkili oldu. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 1 Aralık 2026, 22:13</span>
+        </div>
+        <h3>Ankara&#x27;nın yüksek kesimlerinde kar yağışı etkili oldu</h3>
+        <p>Ankara&#x27;nın yüksek kesimlerinde kar yağışı etkili oldu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 1 Aralık 2026, 22:13</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ankaranin-yuksek-kesimlerinde-kar-yagisi-etkili-oldu/4144574" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇stanbul&#x27;da &quot;toplumun kalbi: aile-vahiyle aileyi yeniden düşünmek&quot; konferansı düzenlendi milli gençlik vakfı (mgv) i̇stanbul şubesince, &quot;toplumun kalbi: aile-vahiyle aileyi yeniden düşünmek&quot; başlıklı konferans düzenlendi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 1 Aralık 2026, 22:02</span>
+        </div>
+        <h3>İstanbul&#x27;da &quot;Toplumun Kalbi: Aile-Vahiyle Aileyi Yeniden Düşünmek&quot; konferansı düzenlendi</h3>
+        <p>Milli Gençlik Vakfı (MGV) İstanbul Şubesince, &quot;Toplumun Kalbi: Aile-Vahiyle Aileyi Yeniden Düşünmek&quot; başlıklı konferans düzenlendi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 1 Aralık 2026, 22:02</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/istanbulda-toplumun-kalbi-aile-vahiyle-aileyi-yeniden-dusunmek-konferansi-duzenlendi/4144566" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="oxford tarafından 2026&#x27;nın kelimesi seçilen &#x27;slopaganda&#x27; ne demek? oxford university press tarafından 2026&#x27;nın kelimesi &quot;slopaganda&quot; seçildi. bu, kelime, yapay zeka kullanılarak üretilen ve çevrimiçi olarak dağıtılan düşük kaliteli propagandayı tanımlıyor. teknoloji bbc türkçe" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">BBC Türkçe · 1 Aralık 2026, 15:04</span>
+        </div>
+        <h3>Oxford tarafından 2026&#x27;nın kelimesi seçilen &#x27;slopaganda&#x27; ne demek?</h3>
+        <p>Oxford University Press tarafından 2026&#x27;nın kelimesi &quot;Slopaganda&quot; seçildi. bu, kelime, yapay zeka kullanılarak üretilen ve çevrimiçi olarak dağıtılan düşük kaliteli propagandayı tanımlıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 1 Aralık 2026, 15:04</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cwkgrm2l4pl9o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
