@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">3 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">3 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 30</span><span class="stat-item"><strong>dünya</strong> 11</span><span class="stat-item"><strong>teknoloji</strong> 1</span><span class="stat-item"><strong>ekonomi</strong> 2</span><span class="stat-item"><strong>genel</strong> 16</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">DÜNYA</span>
+        </div>
+        <h3>Beş soruda S-400 krizi ve Türkiye&#x27;nin F-35 programına dönme süreci</h3>
+        <p>Rus yapımı S-400 hava savunma sistemleri, ABD Başkanı Donald Trump&#x27;ın Türkiye&#x27;ye F-35 savaş uçaklarını vereceklerini söylemesinin ardından bir kez daha gündeme geldi. Milli Savunma Bakanı Yaşar Güler de ABD ziyaretinde Ankara&#x27;nın bu sistemleri &quot;elden çıkarmaya hazır olduğunu&quot; açıkladı. Peki S-400 krizi nasıl başladı ve bitebilir?</p>
+        <div class="card-footer">
+            <span class="source">BBC Türkçe · 2 Aralık 2026, 16:30</span>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c94gn4lpn50lo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 2 Aralık 2026, 21:17</span>
+            </div>
+            <h3>ABD Dışişleri Bakanı: Ukrayna savaşının diğer ülkelere yayılma riski var</h3>
+            <p>ABD Dışişleri Bakanı Marco Rubio, Rusya&#x27;nın Ukrayna&#x27;ya karşı yürüttüğü savaşın, insansız hava araçlarının kullanımının artması ve çatışmaya doğrudan dahil olmayan ülkelere yönelik saldırılar nedeniyle başka ülkelere &quot;yayılma&quot; riski taşıdığı konusunda uyarıda bulundu.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/ckp80zr2n2njo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 3 Aralık 2026, 03:14</span>
+            </div>
+            <h3>İmamoğlu&#x27;nun diploma hamlesi, iktidar ve muhalefet partilerinde nasıl tartışılıyor?</h3>
+            <p>Tutuklu İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu&#x27;nun, cumhurbaşkanı adaylığının yolunu açabilmek için Belçika&#x27;daki bir üniversiteden aldığı diplomanın hukuki boyutunun yanı sıra siyasi sonuçları da tartışılıyor. Ayşe Sayın AKP ve muhalefet kanadından siyasilerin değerlendirmelerini yazdı.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c60evd0gly01o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">TEKNOLOJI</span>
+                <span class="source">BBC Türkçe · 3 Aralık 2026, 03:35</span>
+            </div>
+            <h3>Uzayda yapay zeka veri merkezleri: Doğa dostu mu, riskli bir deney mi?</h3>
+            <p>Elon Musk&#x27;ın SpaceX şirketi Starmind adı verilen bir proje kapsamında Dünya yörüngesine bir milyona kadar uydu yerleştirmeyi planlıyor. Bu uydular güneş enerjisi kullanarak yapay zeka için veri işleyecek. Bazıları bu merkezlerin çevre dostu bir alternatif olabileceğini savunuyor, ancak uzmanlar temkinli yaklaşıyor.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c69q8yv2n1rno?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">BBC Türkçe · 3 Aralık 2026, 02:44</span>
+            </div>
+            <h3>Enflasyon rakamları açıklanacak: Yeniden %30&#x27;un üzerine çıkması bekleniyor</h3>
+            <p>Türkiye İstatistik Kurumu (TÜİK) resmi enflasyon rakamlarını bugün açıklayacak. Ekonomi genelinde fiyatların ne kadar yükseldiğini ölçen Tüketici Fiyat Endeksi&#x27;nin (TÜFE) kasım ayında yeniden %30&#x27;un üzerine çıkması bekleniyor.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">11 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="beş soruda s-400 krizi ve türkiye&#x27;nin f-35 programına dönme süreci rus yapımı s-400 hava savunma sistemleri, abd başkanı donald trump&#x27;ın türkiye&#x27;ye f-35 savaş uçaklarını vereceklerini söylemesinin ardından bir kez daha gündeme geldi. milli savunma bakanı yaşar güler de abd ziyaretinde ankara&#x27;nın bu sistemleri &quot;elden çıkarmaya hazır olduğunu&quot; açıkladı. peki s-400 krizi nasıl başladı ve bitebilir? dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 2 Aralık 2026, 16:30</span>
+        </div>
+        <h3>Beş soruda S-400 krizi ve Türkiye&#x27;nin F-35 programına dönme süreci</h3>
+        <p>Rus yapımı S-400 hava savunma sistemleri, ABD Başkanı Donald Trump&#x27;ın Türkiye&#x27;ye F-35 savaş uçaklarını vereceklerini söylemesinin ardından bir kez daha gündeme geldi. Milli Savunma Bakanı Yaşar Güler de ABD ziyaretinde Ankara&#x27;nın bu sistemleri &quot;elden çıkarmaya hazır olduğunu&quot; açıkladı. Peki S-400 krizi nasıl başladı ve bitebilir?</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 2 Aralık 2026, 16:30</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c94gn4lpn50lo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="abd dışişleri bakanı: ukrayna savaşının diğer ülkelere yayılma riski var abd dışişleri bakanı marco rubio, rusya&#x27;nın ukrayna&#x27;ya karşı yürüttüğü savaşın, insansız hava araçlarının kullanımının artması ve çatışmaya doğrudan dahil olmayan ülkelere yönelik saldırılar nedeniyle başka ülkelere &quot;yayılma&quot; riski taşıdığı konusunda uyarıda bulundu. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 2 Aralık 2026, 21:17</span>
+        </div>
+        <h3>ABD Dışişleri Bakanı: Ukrayna savaşının diğer ülkelere yayılma riski var</h3>
+        <p>ABD Dışişleri Bakanı Marco Rubio, Rusya&#x27;nın Ukrayna&#x27;ya karşı yürüttüğü savaşın, insansız hava araçlarının kullanımının artması ve çatışmaya doğrudan dahil olmayan ülkelere yönelik saldırılar nedeniyle başka ülkelere &quot;yayılma&quot; riski taşıdığı konusunda uyarıda bulundu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 2 Aralık 2026, 21:17</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ckp80zr2n2njo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇mamoğlu&#x27;nun diploma hamlesi, iktidar ve muhalefet partilerinde nasıl tartışılıyor? tutuklu i̇stanbul büyükşehir belediye başkanı ekrem i̇mamoğlu&#x27;nun, cumhurbaşkanı adaylığının yolunu açabilmek için belçika&#x27;daki bir üniversiteden aldığı diplomanın hukuki boyutunun yanı sıra siyasi sonuçları da tartışılıyor. ayşe sayın akp ve muhalefet kanadından siyasilerin değerlendirmelerini yazdı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 3 Aralık 2026, 03:14</span>
+        </div>
+        <h3>İmamoğlu&#x27;nun diploma hamlesi, iktidar ve muhalefet partilerinde nasıl tartışılıyor?</h3>
+        <p>Tutuklu İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu&#x27;nun, cumhurbaşkanı adaylığının yolunu açabilmek için Belçika&#x27;daki bir üniversiteden aldığı diplomanın hukuki boyutunun yanı sıra siyasi sonuçları da tartışılıyor. Ayşe Sayın AKP ve muhalefet kanadından siyasilerin değerlendirmelerini yazdı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 3 Aralık 2026, 03:14</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c60evd0gly01o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇mamoğlu&#x27;nun yeni diploması: eğitim mevzuatı ve adaylık sürecinde hukuki durum ne? ekrem i̇mamoğlu&#x27;nun belçika&#x27;daki vrije universiteit brussel&#x27;den aldığı açıklanan diploma, yök&#x27;ün denklik kriterlerini ve cumhurbaşkanı adaylığı için aranan yükseköğrenim şartını yeniden gündeme getirdi. uzmanlar denklik kriterlerini ve diplomanın adaylık sürecine olası etkilerini bbc türkçe&#x27;ye değerlendirdi. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 2 Aralık 2026, 17:06</span>
+        </div>
+        <h3>İmamoğlu&#x27;nun yeni diploması: Eğitim mevzuatı ve adaylık sürecinde hukuki durum ne?</h3>
+        <p>Ekrem İmamoğlu&#x27;nun Belçika&#x27;daki Vrije Universiteit Brussel&#x27;den aldığı açıklanan diploma, YÖK&#x27;ün denklik kriterlerini ve cumhurbaşkanı adaylığı için aranan yükseköğrenim şartını yeniden gündeme getirdi. Uzmanlar denklik kriterlerini ve diplomanın adaylık sürecine olası etkilerini BBC Türkçe&#x27;ye değerlendirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 2 Aralık 2026, 17:06</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c9j3k8873jrno?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="engelsiz yaşam için 2026-2030 döneminin yol haritası belirlendi aile ve sosyal hizmetler bakanlığınca hazırlanan 2026-2030 ii. engelli hakları ulusal eylem planı ile eğitim, sağlık, istihdam, adalete erişim ve bağımsız yaşam alanlarında engellerin kaldırılması, eşit katılım hedefleniyor. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 3 Aralık 2026, 00:28</span>
+        </div>
+        <h3>Engelsiz yaşam için 2026-2030 döneminin yol haritası belirlendi</h3>
+        <p>Aile ve Sosyal Hizmetler Bakanlığınca hazırlanan 2026-2030 II. Engelli Hakları Ulusal Eylem Planı ile eğitim, sağlık, istihdam, adalete erişim ve bağımsız yaşam alanlarında engellerin kaldırılması, eşit katılım hedefleniyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 3 Aralık 2026, 00:28</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/engelsiz-yasam-icin-2026-2030-doneminin-yol-haritasi-belirlendi/4146016" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan fidan: türkiye barış, güvenlik ve istikrarın korunmasına yönelik katkılarını sürdürecek dışişleri bakanı hakan fidan, &quot;türkiye, nato’nun güçlü ve güvenilir bir müttefiki olarak avrupa-atlantik bölgesinde barış, güvenlik ve istikrarın korunması ve güçlendirilmesine yönelik katkılarını kararlılıkla sürdürecektir.&quot; ifadesini kullandı. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 2 Aralık 2026, 19:32</span>
+        </div>
+        <h3>Bakan Fidan: Türkiye barış, güvenlik ve istikrarın korunmasına yönelik katkılarını sürdürecek</h3>
+        <p>Dışişleri Bakanı Hakan Fidan, &quot;Türkiye, NATO’nun güçlü ve güvenilir bir müttefiki olarak Avrupa-Atlantik bölgesinde barış, güvenlik ve istikrarın korunması ve güçlendirilmesine yönelik katkılarını kararlılıkla sürdürecektir.&quot; ifadesini kullandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 2 Aralık 2026, 19:32</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bakan-fidan-turkiye-baris-guvenlik-ve-istikrarin-korunmasina-yonelik-katkilarini-surdurecek/4145803" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kara mayınlarını bulmaları için &#x27;süperstar&#x27; sıçanlar yetiştiren budist keşiş çocukken kemirgenlere merak salan belçikalı budist keşiş bart weetjens, afrika dev keseli sıçanlarını gömülü kara mayınlarını kokusundan bulmaları için eğitti. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 3 Aralık 2026, 03:41</span>
+        </div>
+        <h3>Kara mayınlarını bulmaları için &#x27;süperstar&#x27; sıçanlar yetiştiren Budist keşiş</h3>
+        <p>Çocukken kemirgenlere merak salan Belçikalı Budist keşiş Bart Weetjens, Afrika dev keseli sıçanlarını gömülü kara mayınlarını kokusundan bulmaları için eğitti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 3 Aralık 2026, 03:41</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cx5y1qlvqzdeo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="abd&#x27;de saldırı tipi silah yasakları kalkabilir abd yüksek mahkemesi, bazı eyaletlerde uygulanan ar-15 tipi yarı otomatik tüfek yasaklarının anayasaya aykırı olup olmadığını görüşmeye başladı. bireysel silahlanma hakkını geniş yorumlayan muhafazakar yargıçların çoğunlukta olduğu mahkeme, eyaletlerin bu silahlara getirdiği genel yasakları iptal etmeye yakın duruyor. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 3 Aralık 2026, 07:01</span>
+        </div>
+        <h3>ABD&#x27;de saldırı tipi silah yasakları kalkabilir</h3>
+        <p>ABD Yüksek Mahkemesi, bazı eyaletlerde uygulanan AR-15 tipi yarı otomatik tüfek yasaklarının anayasaya aykırı olup olmadığını görüşmeye başladı. Bireysel silahlanma hakkını geniş yorumlayan muhafazakar yargıçların çoğunlukta olduğu mahkeme, eyaletlerin bu silahlara getirdiği genel yasakları iptal etmeye yakın duruyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 3 Aralık 2026, 07:01</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/abdde-saldiri-tipi-silah-yasaklari-kalkabilir-965276.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="abd&#x27;de yeni covid19 varyantı vakaları artırıyor abd&#x27;de grip erken başladı ve artış gösteriyor ancak ülkede yayılan tek solunum yolu hastalığı grip değil. yaz aylarında ortaya çıkan ve şu anda baskın hale gelen yüksek oranda mutasyona uğramış yeni bir varyant nedeniyle covid-19 da yeniden gündeme geldi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 3 Aralık 2026, 06:47</span>
+        </div>
+        <h3>ABD&#x27;de yeni COVID19 varyantı vakaları artırıyor</h3>
+        <p>ABD&#x27;de grip erken başladı ve artış gösteriyor ancak ülkede yayılan tek solunum yolu hastalığı grip değil. Yaz aylarında ortaya çıkan ve şu anda baskın hale gelen yüksek oranda mutasyona uğramış yeni bir varyant nedeniyle COVID-19 da yeniden gündeme geldi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 3 Aralık 2026, 06:47</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/abdde-yeni-covid-19-varyanti-vakalari-artiriyor-965275.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="nobel barış ödülü komitesi başkanı ödül törenine günler kala görevden alındı norveç&#x27;te iktidardaki i̇şçi partisi, çarşamba günü herhangi bir gerekçe göstermeden nobel barış ödülü komitesi başkanının ödül kurulunda yeni bir dönem görev yapmayacağını açıkladı. bu karar, abd başkanı donald trump ve diğer dünya liderlerinin de göz diktiği prestijli ödül çevresinde alışılmadık bir çalkantıya işaret etti. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 3 Aralık 2026, 06:41</span>
+        </div>
+        <h3>Nobel Barış Ödülü Komitesi Başkanı ödül törenine günler kala görevden alındı</h3>
+        <p>Norveç&#x27;te iktidardaki İşçi Partisi, çarşamba günü herhangi bir gerekçe göstermeden Nobel Barış Ödülü Komitesi Başkanının ödül kurulunda yeni bir dönem görev yapmayacağını açıkladı. Bu karar, ABD Başkanı Donald Trump ve diğer dünya liderlerinin de göz diktiği prestijli ödül çevresinde alışılmadık bir çalkantıya işaret etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 3 Aralık 2026, 06:41</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/nobel-baris-odulu-komitesi-baskani-odul-torenine-gunler-kala-gorevden-alindi-965274.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="polis, 70 yıldır buzulda mahsur kalan cesedin sırrını çözmek için yardım istedi i̇sviçre polisi, 70 yılı aşkın süredir bir buzulda mahsur kalan erkeğe ait cesedin kimliğini tespit etmek için kamuoyundan yardım istedi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 3 Aralık 2026, 06:37</span>
+        </div>
+        <h3>Polis, 70 yıldır buzulda mahsur kalan cesedin sırrını çözmek için yardım istedi</h3>
+        <p>İsviçre polisi, 70 yılı aşkın süredir bir buzulda mahsur kalan erkeğe ait cesedin kimliğini tespit etmek için kamuoyundan yardım istedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 3 Aralık 2026, 06:37</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/polis-70-yildir-buzulda-mahsur-kalan-cesedin-sirrini-cozmek-icin-yardim-istedi-965273.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="uzayda yapay zeka veri merkezleri: doğa dostu mu, riskli bir deney mi? elon musk&#x27;ın spacex şirketi starmind adı verilen bir proje kapsamında dünya yörüngesine bir milyona kadar uydu yerleştirmeyi planlıyor. bu uydular güneş enerjisi kullanarak yapay zeka için veri işleyecek. bazıları bu merkezlerin çevre dostu bir alternatif olabileceğini savunuyor, ancak uzmanlar temkinli yaklaşıyor. teknoloji bbc türkçe" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">BBC Türkçe · 3 Aralık 2026, 03:35</span>
+        </div>
+        <h3>Uzayda yapay zeka veri merkezleri: Doğa dostu mu, riskli bir deney mi?</h3>
+        <p>Elon Musk&#x27;ın SpaceX şirketi Starmind adı verilen bir proje kapsamında Dünya yörüngesine bir milyona kadar uydu yerleştirmeyi planlıyor. Bu uydular güneş enerjisi kullanarak yapay zeka için veri işleyecek. Bazıları bu merkezlerin çevre dostu bir alternatif olabileceğini savunuyor, ancak uzmanlar temkinli yaklaşıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 3 Aralık 2026, 03:35</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c69q8yv2n1rno?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">2 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="enflasyon rakamları açıklanacak: yeniden %30&#x27;un üzerine çıkması bekleniyor türkiye i̇statistik kurumu (tüi̇k) resmi enflasyon rakamlarını bugün açıklayacak. ekonomi genelinde fiyatların ne kadar yükseldiğini ölçen tüketici fiyat endeksi&#x27;nin (tüfe) kasım ayında yeniden %30&#x27;un üzerine çıkması bekleniyor. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 3 Aralık 2026, 02:44</span>
+        </div>
+        <h3>Enflasyon rakamları açıklanacak: Yeniden %30&#x27;un üzerine çıkması bekleniyor</h3>
+        <p>Türkiye İstatistik Kurumu (TÜİK) resmi enflasyon rakamlarını bugün açıklayacak. Ekonomi genelinde fiyatların ne kadar yükseldiğini ölçen Tüketici Fiyat Endeksi&#x27;nin (TÜFE) kasım ayında yeniden %30&#x27;un üzerine çıkması bekleniyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 3 Aralık 2026, 02:44</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="dmm, &quot;türkiye ile i̇srail arasındaki ticaretin devam ettiği&quot; iddiasını yalanladı cumhurbaşkanlığı i̇letişim başkanlığı dezenformasyonla mücadele merkezi (dmm), bazı basın yayın organlarında yer alan &quot;türkiye ile i̇srail arasındaki ticaretin devam ettiği ve arttığı&quot; yönündeki iddiaların doğru olmadığını bildirdi. ekonomi anadolu ajansı" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">Anadolu Ajansı · 2 Aralık 2026, 17:57</span>
+        </div>
+        <h3>DMM, &quot;Türkiye ile İsrail arasındaki ticaretin devam ettiği&quot; iddiasını yalanladı</h3>
+        <p>Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), bazı basın yayın organlarında yer alan &quot;Türkiye ile İsrail arasındaki ticaretin devam ettiği ve arttığı&quot; yönündeki iddiaların doğru olmadığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 2 Aralık 2026, 17:57</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/dmm-turkiye-ile-israil-arasindaki-ticaretin-devam-ettigi-iddiasini-yalanladi/4145688" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">16 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="erdoğan ve özel arasında sosyal medyada &#x27;diploma polemiği&#x27; tutuklandıktan sonra görevden uzaklaştırılan i̇bb başkanı ekrem i̇mamoğlu&#x27;nun belçika&#x27;daki vrije universiteit brussel&#x27;den (vub) diploma aldığının duyurulması siyasette tartışma yaratmayı sürdürüyor. erdoğan, özel&#x27;i hedef alarak &quot;hangi renge boyarsanız boyayın, soyguncuları bu millete okutamazsınız&quot; dedi. özel ise &quot;fatma betül sayan kaya&#x27;yı, i̇stanbul büyükşehir belediyesi&#x27;nin bursuyla, milletin parasıyla okuttunuz&quot; diyerek yanıt verdi genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 2 Aralık 2026, 22:15</span>
+        </div>
+        <h3>Erdoğan ve Özel arasında sosyal medyada &#x27;diploma polemiği&#x27;</h3>
+        <p>Tutuklandıktan sonra görevden uzaklaştırılan İBB Başkanı Ekrem İmamoğlu&#x27;nun Belçika&#x27;daki Vrije Universiteit Brussel&#x27;den (VUB) diploma aldığının duyurulması siyasette tartışma yaratmayı sürdürüyor. Erdoğan, Özel&#x27;i hedef alarak &quot;Hangi renge boyarsanız boyayın, soyguncuları bu millete okutamazsınız&quot; dedi. Özel ise &quot;Fatma Betül Sayan Kaya&#x27;yı, İstanbul Büyükşehir Belediyesi&#x27;nin bursuyla, milletin parasıyla okuttunuz&quot; diyerek yanıt verdi</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 2 Aralık 2026, 22:15</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqd014398859o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="dem parti heyeti erdoğan ile görüştü: &#x27;öneri ve beklentilerimizi ilettik&#x27; cumhurbaşkanı recep tayyip erdoğan, 4 aralık&#x27;ta gerçekleşecek ilk i̇zleme komisyonu toplantısı öncesi tbmm başkanvekili ve dem parti van milletvekili pervin buldan, dem parti eş genel başkanı tuncer bakırhan ve dem parti sözcüsü ayşegül doğan ile görüştü. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 2 Aralık 2026, 18:42</span>
+        </div>
+        <h3>DEM Parti heyeti Erdoğan ile görüştü: &#x27;Öneri ve beklentilerimizi ilettik&#x27;</h3>
+        <p>Cumhurbaşkanı Recep Tayyip Erdoğan, 4 Aralık&#x27;ta gerçekleşecek ilk İzleme Komisyonu toplantısı öncesi TBMM Başkanvekili ve DEM Parti Van Milletvekili Pervin Buldan, DEM Parti Eş Genel Başkanı Tuncer Bakırhan ve DEM Parti Sözcüsü Ayşegül Doğan ile görüştü.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 2 Aralık 2026, 18:42</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cwy7rv1e5eymo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ulaştırma ve altyapı bakanı uraloğlu: bir sonraki yıl trenle inşallah şam&#x27;a kadar ulaşmış olacağız bakan uraloğlu, şam&#x27;da gerçekleştirilen 3&#x27;lü koordinasyon toplantısının ardından yaptığı açıklamada, &quot;süreci doğru yönetirsek önümüzdeki yılın sonuna yetişmese bile bir sonraki yıl trenle inşallah şam&#x27;a kadar ulaşmış olacağız.&quot; dedi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 2 Aralık 2026, 17:55</span>
+        </div>
+        <h3>Ulaştırma ve Altyapı Bakanı Uraloğlu: Bir sonraki yıl trenle inşallah Şam&#x27;a kadar ulaşmış olacağız</h3>
+        <p>Bakan Uraloğlu, Şam&#x27;da gerçekleştirilen 3&#x27;lü koordinasyon toplantısının ardından yaptığı açıklamada, &quot;Süreci doğru yönetirsek önümüzdeki yılın sonuna yetişmese bile bir sonraki yıl trenle inşallah Şam&#x27;a kadar ulaşmış olacağız.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 2 Aralık 2026, 17:55</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ulastirma-ve-altyapi-bakani-uraloglu-bir-sonraki-yil-trenle-insallah-sama-kadar-ulasmis-olacagiz/4145683" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="türkiye, suriye ve ürdün ulaştırma bakanları üçlü koordinasyon toplantısının karar tutanağını imzaladı türkiye, suriye ve ürdün ulaştırma bakanları, bölgesel işbirliğini genişletmek ve demir yolu ile kara yolu bağlantılarını güçlendirmek amacıyla şam&#x27;da bir araya gelerek üçlü koordinasyon toplantısının karar tutanağını imzaladı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 2 Aralık 2026, 17:38</span>
+        </div>
+        <h3>Türkiye, Suriye ve Ürdün ulaştırma bakanları üçlü koordinasyon toplantısının karar tutanağını imzaladı</h3>
+        <p>Türkiye, Suriye ve Ürdün ulaştırma bakanları, bölgesel işbirliğini genişletmek ve demir yolu ile kara yolu bağlantılarını güçlendirmek amacıyla Şam&#x27;da bir araya gelerek üçlü koordinasyon toplantısının karar tutanağını imzaladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 2 Aralık 2026, 17:38</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/turkiye-suriye-ve-urdun-ulastirma-bakanlari-uclu-koordinasyon-toplantisinin-karar-tutanagini-imzaladi/4145661" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="2 yaşındaki kızının serumuna tuvalet suyu enjekte etmekle suçlanan anne tutuklandı avustralya&#x27;nın sidney şehri banliyölerinde yaşayan bir anne, hastanede tedavi gören 2 yaşındaki kızının damar içi serumuna tuvalet suyu ve hava enjekte ederek çocuğunu zehirlediği iddiasıyla aile içi şiddet kapsamında 18 ayrı suçlamayla karşı karşıya kaldı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 3 Aralık 2026, 06:32</span>
+        </div>
+        <h3>2 yaşındaki kızının serumuna tuvalet suyu enjekte etmekle suçlanan anne tutuklandı</h3>
+        <p>Avustralya&#x27;nın Sidney şehri banliyölerinde yaşayan bir anne, hastanede tedavi gören 2 yaşındaki kızının damar içi serumuna tuvalet suyu ve hava enjekte ederek çocuğunu zehirlediği iddiasıyla aile içi şiddet kapsamında 18 ayrı suçlamayla karşı karşıya kaldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 3 Aralık 2026, 06:32</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/2-yasindaki-kizinin-serumuna-tuvalet-suyu-enjekte-etmekle-suclanan-anne-tutuklandi-965271.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ak parti&#x27;li zorlu, özbekistan&#x27;ın sırderya vilayetinin adının &quot;turan&quot; olarak değiştirilme sürecini değerlendirdi ak parti genel başkan yardımcısı zorlu, özbekistan&#x27;ın sırderya vilayetinin &quot;turan&quot; olarak değiştirilmesi sürecine ilişkin, &quot;coğrafyaya vurulan her milli mühür, yarınlarımıza bırakılan en sağlam emanettir.&quot; dedi. mirziyoyev&#x27;i ve özbek halkını kutladı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 2 Aralık 2026, 21:27</span>
+        </div>
+        <h3>AK Parti&#x27;li Zorlu, Özbekistan&#x27;ın Sırderya vilayetinin adının &quot;Turan&quot; olarak değiştirilme sürecini değerlendirdi</h3>
+        <p>AK Parti Genel Başkan Yardımcısı Zorlu, Özbekistan&#x27;ın Sırderya vilayetinin &quot;Turan&quot; olarak değiştirilmesi sürecine ilişkin, &quot;Coğrafyaya vurulan her milli mühür, yarınlarımıza bırakılan en sağlam emanettir.&quot; dedi. Mirziyoyev&#x27;i ve Özbek halkını kutladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 2 Aralık 2026, 21:27</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ak-partili-zorlu-ozbekistanin-sirderya-vilayetinin-adinin-turan-olarak-degistirilme-surecini-degerlendirdi/4145888" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ekrem i̇mamoğlu hakkında hangi soruşturma ve davalar var? görevinden uzaklaştırılan i̇stanbul büyükşehir belediye başkanı ekrem i̇mamoğlu hakkında birçok soruşturma ve dava görülmeye devam ediyor genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 3 Aralık 2026, 03:00</span>
+        </div>
+        <h3>Ekrem İmamoğlu hakkında hangi soruşturma ve davalar var?</h3>
+        <p>Görevinden uzaklaştırılan İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu hakkında birçok soruşturma ve dava görülmeye devam ediyor</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 3 Aralık 2026, 03:00</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cgj5gq387wlo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="antik mısır şehrinin altında gizemli bir yapı tespit edildi arkeologlar, mısır&#x27;ın kuzeybatısındaki nil deltası&#x27;nda yeni tarama ekipmanlarını test ederken antik bir şehrin kalıntılarının altında gizemli bir yapıyla karşılaştı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 3 Aralık 2026, 07:07</span>
+        </div>
+        <h3>Antik Mısır şehrinin altında gizemli bir yapı tespit edildi</h3>
+        <p>Arkeologlar, Mısır&#x27;ın kuzeybatısındaki Nil Deltası&#x27;nda yeni tarama ekipmanlarını test ederken antik bir şehrin kalıntılarının altında gizemli bir yapıyla karşılaştı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 3 Aralık 2026, 07:07</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/antik-misir-sehrinin-altinda-gizemli-bir-yapi-tespit-edildi-965277.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="deniz ulaşımına hava engeli: çok sayıda sefer iptal hava koşulları nedeniyle, bursa deniz otobüsleri (budo) ile gökçeada ve bozcaada hatlarında bazı seferler iptal edildi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 3 Aralık 2026, 06:35</span>
+        </div>
+        <h3>Deniz ulaşımına hava engeli: Çok sayıda sefer iptal</h3>
+        <p>Hava koşulları nedeniyle, Bursa Deniz Otobüsleri (BUDO) ile Gökçeada ve Bozcaada hatlarında bazı seferler iptal edildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 3 Aralık 2026, 06:35</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/deniz-ulasimina-hava-engeli-cok-sayida-sefer-iptal-965272.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="otomobil karda oynayanların arasına daldı edirne&#x27;de kar yağışı nedeniyle kayganlaşan yolda kontrolden çıkan otomobil, karda kayan ve oynayan vatandaşların arasına daldı. olayda yaralanan olmazken araçta hasar oluştu. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 3 Aralık 2026, 06:48</span>
+        </div>
+        <h3>Otomobil karda oynayanların arasına daldı</h3>
+        <p>Edirne&#x27;de kar yağışı nedeniyle kayganlaşan yolda kontrolden çıkan otomobil, karda kayan ve oynayan vatandaşların arasına daldı. Olayda yaralanan olmazken araçta hasar oluştu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 3 Aralık 2026, 06:48</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/otomobil-karda-oynayanlarin-arasina-daldi-965270.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="122 ceset bulundu, cenaze evi dolandırıcılığı soruşturması açıldı güney afrika polisi, cenaze evi dolandırıcılığı şüphesiyle yürütülen çalışmalar kapsamında cape town&#x27;ın çeşitli noktalarında 122 ceset bulunmasının ardından soruşturma başlattı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 3 Aralık 2026, 06:23</span>
+        </div>
+        <h3>122 ceset bulundu, cenaze evi dolandırıcılığı soruşturması açıldı</h3>
+        <p>Güney Afrika polisi, cenaze evi dolandırıcılığı şüphesiyle yürütülen çalışmalar kapsamında Cape Town&#x27;ın çeşitli noktalarında 122 ceset bulunmasının ardından soruşturma başlattı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 3 Aralık 2026, 06:23</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/122-ceset-bulundu-cenaze-evi-dolandiriciligi-sorusturmasi-acildi-965269.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ford, karbonmonoksit sızıntısı riski nedeniyle 700 binden fazla aracı geri çağırdı otomobil üreticisi ford, bu yıl yaşanan iki ölümle bağlantılı olabileceği belirtilen karbonmonoksit sızıntısı riski nedeniyle 700 binden fazla aracı geri çağırdı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 3 Aralık 2026, 06:21</span>
+        </div>
+        <h3>Ford, karbonmonoksit sızıntısı riski nedeniyle 700 binden fazla aracı geri çağırdı</h3>
+        <p>Otomobil üreticisi Ford, bu yıl yaşanan iki ölümle bağlantılı olabileceği belirtilen karbonmonoksit sızıntısı riski nedeniyle 700 binden fazla aracı geri çağırdı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 3 Aralık 2026, 06:21</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/ford-karbonmonoksit-sizintisi-riski-nedeniyle-700-binden-fazla-araci-geri-cagirdi-965268.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bazı illerde kar etkili oluyor yurdun bazı bölgelerinde soğuk hava ve kar yağışı etkili oluyor. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 2 Aralık 2026, 19:55</span>
+        </div>
+        <h3>Bazı illerde kar etkili oluyor</h3>
+        <p>Yurdun bazı bölgelerinde soğuk hava ve kar yağışı etkili oluyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 2 Aralık 2026, 19:55</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bazi-illerde-kar-etkili-oluyor/4145816" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="boğaziçi üniversitesi, belçika&#x27;daki vrije universiteit brussel ile tüm ikili işbirliklerini askıya aldı boğaziçi üniversitesi, belçika&#x27;daki vrije universiteit brussel (vub) ile yürüttüğü tüm ikili işbirliği faaliyetlerini tek taraflı olarak askıya aldığını bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 2 Aralık 2026, 19:06</span>
+        </div>
+        <h3>Boğaziçi Üniversitesi, Belçika&#x27;daki Vrije Universiteit Brussel ile tüm ikili işbirliklerini askıya aldı</h3>
+        <p>Boğaziçi Üniversitesi, Belçika&#x27;daki Vrije Universiteit Brussel (VUB) ile yürüttüğü tüm ikili işbirliği faaliyetlerini tek taraflı olarak askıya aldığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 2 Aralık 2026, 19:06</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bogazici-universitesi-belcikadaki-vrije-universiteit-brussel-ile-tum-ikili-isbirliklerini-askiya-aldi/4145777" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="şişli&#x27;de otomobil ile özel halk otobüsünün çarpıştığı kazada 11 kişi yaralandı şişli mecidiyeköy&#x27;de otomobil ile özel halk otobüsünün çarpışması sonucu 11 kişi yaralandı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 2 Aralık 2026, 18:57</span>
+        </div>
+        <h3>Şişli&#x27;de otomobil ile özel halk otobüsünün çarpıştığı kazada 11 kişi yaralandı</h3>
+        <p>Şişli Mecidiyeköy&#x27;de otomobil ile özel halk otobüsünün çarpışması sonucu 11 kişi yaralandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 2 Aralık 2026, 18:57</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/sislide-otomobil-ile-ozel-halk-otobusunun-carpistigi-kazada-11-kisi-yaralandi/4145768" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bazı il ve ilçelerde eğitime 1 gün ara verildi yoğun kar yağışı ve olumsuz hava koşulları nedeniyle bazı il ve ilçelerde eğitime ara verildi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 2 Aralık 2026, 17:44</span>
+        </div>
+        <h3>Bazı il ve ilçelerde eğitime 1 gün ara verildi</h3>
+        <p>Yoğun kar yağışı ve olumsuz hava koşulları nedeniyle bazı il ve ilçelerde eğitime ara verildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 2 Aralık 2026, 17:44</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bazi-il-ve-ilcelerde-egitime-1-gun-ara-verildi/4145668" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
