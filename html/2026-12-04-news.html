@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">4 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">4 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 20</span><span class="stat-item"><strong>teknoloji</strong> 4</span><span class="stat-item"><strong>genel</strong> 7</span><span class="stat-item"><strong>ekonomi</strong> 3</span><span class="stat-item"><strong>dünya</strong> 6</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">TEKNOLOJI</span>
+        </div>
+        <h3>Panik yapmayın ama bu bir tatbikat değil: Teknoloji dünyasında şifre alarmı</h3>
+        <p>Şifreleriniz, banka hesap bilgileriniz, bilgisayar dosyalarınız ve hassas iletişimleriniz şimdilik güvende. Ancak ABD Ulusal Güvenlik Ajansının yeni uyarısı bir alarm niteliğinde. Yapay zeka modellerindeki hızlı ilerlemeler, en değerli bilgilerimizi korumak için kullanılan karmaşık matematik problemlerine dayalı kriptografiyi kırabilir.</p>
+        <div class="card-footer">
+            <span class="source">TRT Haber · 4 Aralık 2026, 06:51</span>
+            <a class="read-link" href="https://www.trthaber.com/haber/dunya/panik-yapmayin-ama-bu-bir-tatbikat-degil-teknoloji-dunyasinda-sifre-alarmi-965396.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">TEKNOLOJI</span>
+                <span class="source">BBC Türkçe · 4 Aralık 2026, 03:43</span>
+            </div>
+            <h3>Nvidia CEO&#x27;su Huang: Yapay zeka çipleri Çin&#x27;e kaçak yollarla sokulmuş olabilir</h3>
+            <p>ABD Senatosu Bankacılık Komitesi&#x27;nin sorularına 3 Aralık&#x27;ta yanıt veren Huang, yapay zeka çiplerinin büyük olasılıkla Çin&#x27;e kaçak yollarla sokulduğuna inandığını söyledi. Huang bu sorunu &quot;çok karmaşık&quot; bir tedarik zincirine bağladı ve şirketin doğrudan müdahalesi olmadığını söyledi</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cr782vzz720wo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">BBC Türkçe · 3 Aralık 2026, 22:07</span>
+            </div>
+            <h3>Çorum&#x27;da 5,5 büyüklüğünde deprem: Bu fayla ilgili ne biliniyor?</h3>
+            <p>Afet ve Acil Durum Yönetimi Başkanlığı, Çorum&#x27;un İskilip ilçesinde 5,5 büyüklüğünde bir deprem meydana geldiğini duyurdu. Deprem çevre illerde de hissedildi. İçişleri Bakanı Mustafa Çiftçi, herhangi bir olumsuz durumun olmadığını söyledi.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cj62prkl9536o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">TEKNOLOJI</span>
+                <span class="source">BBC Türkçe · 4 Aralık 2026, 03:42</span>
+            </div>
+            <h3>Çin&#x27;de insanların robotlara aşık olmasını önlemek için yeni tasarı</h3>
+            <p>Çin, kullanıcıların insansı robotlara duygusal olarak bağımlı hâle gelmesini önlemek için robotların insan olmadıklarını düzenli olarak hatırlatmasını ve fiziksel temas öncesinde kullanıcıdan onay alınmasını öngören bir taslak hazırladı.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c6qx5ygr88j2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">TEKNOLOJI</span>
+                <span class="source">BBC Türkçe · 3 Aralık 2026, 14:08</span>
+            </div>
+            <h3>Teknoloji devlerinden, yapay zeka tehdidine yönelik gelişmiş önlem çağrısı: &#x27;Bu bir tatbikat değil&#x27;</h3>
+            <p>OpenAI, Anthropic, Microsoft ve Google, kuruluşların ve organizasyonların şifreleme standartlarını güçlendirmesi çağrısında bulunan teknoloji devleri arasında yer alıyor.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cmqlq45p4l1do?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">4 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="panik yapmayın ama bu bir tatbikat değil: teknoloji dünyasında şifre alarmı şifreleriniz, banka hesap bilgileriniz, bilgisayar dosyalarınız ve hassas iletişimleriniz şimdilik güvende. ancak abd ulusal güvenlik ajansının yeni uyarısı bir alarm niteliğinde. yapay zeka modellerindeki hızlı ilerlemeler, en değerli bilgilerimizi korumak için kullanılan karmaşık matematik problemlerine dayalı kriptografiyi kırabilir. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 4 Aralık 2026, 06:51</span>
+        </div>
+        <h3>Panik yapmayın ama bu bir tatbikat değil: Teknoloji dünyasında şifre alarmı</h3>
+        <p>Şifreleriniz, banka hesap bilgileriniz, bilgisayar dosyalarınız ve hassas iletişimleriniz şimdilik güvende. Ancak ABD Ulusal Güvenlik Ajansının yeni uyarısı bir alarm niteliğinde. Yapay zeka modellerindeki hızlı ilerlemeler, en değerli bilgilerimizi korumak için kullanılan karmaşık matematik problemlerine dayalı kriptografiyi kırabilir.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 4 Aralık 2026, 06:51</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/panik-yapmayin-ama-bu-bir-tatbikat-degil-teknoloji-dunyasinda-sifre-alarmi-965396.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="nvidia ceo&#x27;su huang: yapay zeka çipleri çin&#x27;e kaçak yollarla sokulmuş olabilir abd senatosu bankacılık komitesi&#x27;nin sorularına 3 aralık&#x27;ta yanıt veren huang, yapay zeka çiplerinin büyük olasılıkla çin&#x27;e kaçak yollarla sokulduğuna inandığını söyledi. huang bu sorunu &quot;çok karmaşık&quot; bir tedarik zincirine bağladı ve şirketin doğrudan müdahalesi olmadığını söyledi teknoloji bbc türkçe" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">BBC Türkçe · 4 Aralık 2026, 03:43</span>
+        </div>
+        <h3>Nvidia CEO&#x27;su Huang: Yapay zeka çipleri Çin&#x27;e kaçak yollarla sokulmuş olabilir</h3>
+        <p>ABD Senatosu Bankacılık Komitesi&#x27;nin sorularına 3 Aralık&#x27;ta yanıt veren Huang, yapay zeka çiplerinin büyük olasılıkla Çin&#x27;e kaçak yollarla sokulduğuna inandığını söyledi. Huang bu sorunu &quot;çok karmaşık&quot; bir tedarik zincirine bağladı ve şirketin doğrudan müdahalesi olmadığını söyledi</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 4 Aralık 2026, 03:43</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cr782vzz720wo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="çin&#x27;de insanların robotlara aşık olmasını önlemek için yeni tasarı çin, kullanıcıların insansı robotlara duygusal olarak bağımlı hâle gelmesini önlemek için robotların insan olmadıklarını düzenli olarak hatırlatmasını ve fiziksel temas öncesinde kullanıcıdan onay alınmasını öngören bir taslak hazırladı. teknoloji bbc türkçe" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">BBC Türkçe · 4 Aralık 2026, 03:42</span>
+        </div>
+        <h3>Çin&#x27;de insanların robotlara aşık olmasını önlemek için yeni tasarı</h3>
+        <p>Çin, kullanıcıların insansı robotlara duygusal olarak bağımlı hâle gelmesini önlemek için robotların insan olmadıklarını düzenli olarak hatırlatmasını ve fiziksel temas öncesinde kullanıcıdan onay alınmasını öngören bir taslak hazırladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 4 Aralık 2026, 03:42</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6qx5ygr88j2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="teknoloji devlerinden, yapay zeka tehdidine yönelik gelişmiş önlem çağrısı: &#x27;bu bir tatbikat değil&#x27; openai, anthropic, microsoft ve google, kuruluşların ve organizasyonların şifreleme standartlarını güçlendirmesi çağrısında bulunan teknoloji devleri arasında yer alıyor. teknoloji bbc türkçe" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">BBC Türkçe · 3 Aralık 2026, 14:08</span>
+        </div>
+        <h3>Teknoloji devlerinden, yapay zeka tehdidine yönelik gelişmiş önlem çağrısı: &#x27;Bu bir tatbikat değil&#x27;</h3>
+        <p>OpenAI, Anthropic, Microsoft ve Google, kuruluşların ve organizasyonların şifreleme standartlarını güçlendirmesi çağrısında bulunan teknoloji devleri arasında yer alıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 3 Aralık 2026, 14:08</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmqlq45p4l1do?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">7 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="çorum&#x27;da 5,5 büyüklüğünde deprem: bu fayla ilgili ne biliniyor? afet ve acil durum yönetimi başkanlığı, çorum&#x27;un i̇skilip ilçesinde 5,5 büyüklüğünde bir deprem meydana geldiğini duyurdu. deprem çevre illerde de hissedildi. i̇çişleri bakanı mustafa çiftçi, herhangi bir olumsuz durumun olmadığını söyledi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 3 Aralık 2026, 22:07</span>
+        </div>
+        <h3>Çorum&#x27;da 5,5 büyüklüğünde deprem: Bu fayla ilgili ne biliniyor?</h3>
+        <p>Afet ve Acil Durum Yönetimi Başkanlığı, Çorum&#x27;un İskilip ilçesinde 5,5 büyüklüğünde bir deprem meydana geldiğini duyurdu. Deprem çevre illerde de hissedildi. İçişleri Bakanı Mustafa Çiftçi, herhangi bir olumsuz durumun olmadığını söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 3 Aralık 2026, 22:07</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cj62prkl9536o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tbmm i̇zleme komisyonu ilk toplantısını yapacak i̇ktidarın &quot;terörsüz türkiye&quot;, dem parti&#x27;nin &quot;barış ve demokratik&quot; toplum olarak adlandırdığı çözüm süreci kapsamında türkiye büyük millet meclisi&#x27;nde (tbmm) kurulan i̇zleme komisyonu ilk toplantısını bugün saat 14.00&#x27;te yapacak. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 4 Aralık 2026, 03:44</span>
+        </div>
+        <h3>TBMM İzleme Komisyonu ilk toplantısını yapacak</h3>
+        <p>İktidarın &quot;Terörsüz Türkiye&quot;, DEM Parti&#x27;nin &quot;Barış ve Demokratik&quot; toplum olarak adlandırdığı çözüm süreci kapsamında Türkiye Büyük Millet Meclisi&#x27;nde (TBMM) kurulan İzleme Komisyonu ilk toplantısını bugün saat 14.00&#x27;te yapacak.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 4 Aralık 2026, 03:44</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ckx28dd9j54zo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇srail&#x27;de eisenkot&#x27;a koalisyon ültimatomu i̇srail başbakanı benjamin netanyahu&#x27;nun yerine yeni bir hükümet koalisyonu kurma çabaları, eski başbakanlardan naftali benett&#x27;in çıkışı nedeniyle sekteye uğradı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 3 Aralık 2026, 18:27</span>
+        </div>
+        <h3>İsrail&#x27;de Eisenkot&#x27;a koalisyon ültimatomu</h3>
+        <p>İsrail Başbakanı Benjamin Netanyahu&#x27;nun yerine yeni bir hükümet koalisyonu kurma çabaları, eski başbakanlardan Naftali Benett&#x27;in çıkışı nedeniyle sekteye uğradı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 3 Aralık 2026, 18:27</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmd91el2vl73o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="rekor kıran el nino, küresel sıcaklıkları yeni zirvelere taşıyor birleşmiş milletler&#x27;in (bm) hava ve iklim kuruluşu, bu yılki el niño&#x27;nun kayıtların tutulmaya başlamasından bu yana görülen en güçlü el niño olduğunu açıkladı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 4 Aralık 2026, 03:51</span>
+        </div>
+        <h3>Rekor kıran El Nino, küresel sıcaklıkları yeni zirvelere taşıyor</h3>
+        <p>Birleşmiş Milletler&#x27;in (BM) hava ve iklim kuruluşu, bu yılki El Niño&#x27;nun kayıtların tutulmaya başlamasından bu yana görülen en güçlü El Niño olduğunu açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 4 Aralık 2026, 03:51</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmn908rprpj9o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="gazze&#x27;de sel: yüzbinlerce filistinlinin kaldığı çadır kentler sular altında kaldı i̇srail&#x27;in gazze şeridi&#x27;ndeki saldırıları nedeniyle yerinden edilen yüz binlerce filistinlinin yaşadığı çadırları su bastı. hamas, 20 binden fazla çadırın su altında kaldığını açıkladı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 3 Aralık 2026, 15:52</span>
+        </div>
+        <h3>Gazze&#x27;de sel: Yüzbinlerce Filistinlinin kaldığı çadır kentler sular altında kaldı</h3>
+        <p>İsrail&#x27;in Gazze Şeridi&#x27;ndeki saldırıları nedeniyle yerinden edilen yüz binlerce Filistinlinin yaşadığı çadırları su bastı. Hamas, 20 binden fazla çadırın su altında kaldığını açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 3 Aralık 2026, 15:52</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cm868v3qpw5yo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="sarıgül soruşturmasında 9 gözaltı daha sarıgül soruşturmasında yeni gözaltılar... gözaltı kararı verilen 11 kişiden 9&#x27;u gözaltına alındı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 4 Aralık 2026, 08:31</span>
+        </div>
+        <h3>Sarıgül soruşturmasında 9 gözaltı daha</h3>
+        <p>Sarıgül soruşturmasında yeni gözaltılar... Gözaltı kararı verilen 11 kişiden 9&#x27;u gözaltına alındı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 4 Aralık 2026, 08:31</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/sarigul-sorusturmasinda-9-gozalti-daha-965404.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="national geographic kaşifleri 2 antik maya mezarı keşfetti arkeologlardan birinin yaptığı açıklamaya göre national geographic kaşifleri, guatemala ormanlarında maya tarihini yeniden yazabilecek dokunulmamış iki mezar keşfetti. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 4 Aralık 2026, 07:32</span>
+        </div>
+        <h3>National Geographic kaşifleri 2 antik Maya mezarı keşfetti</h3>
+        <p>Arkeologlardan birinin yaptığı açıklamaya göre National Geographic kaşifleri, Guatemala ormanlarında Maya tarihini yeniden yazabilecek dokunulmamış iki mezar keşfetti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 4 Aralık 2026, 07:32</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/national-geographic-kasifleri-2-antik-maya-mezari-kesfetti-965400.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">3 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="kasım ayı enflasyonu tüi̇k&#x27;e göre %30,08; enag&#x27;a göre %44,57 türkiye i̇statistik kurumu (tüi̇k) kasım ayında yıllık enflasyonu %30,08 olarak açıkladı. akademisyenlerden oluşan bağımsız enflasyon araştırma grubu (enag) ise yıllık enflasyonu ise %44,57 olarak hesapladı. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 3 Aralık 2026, 14:09</span>
+        </div>
+        <h3>Kasım ayı enflasyonu TÜİK&#x27;e göre %30,08; ENAG&#x27;a göre %44,57</h3>
+        <p>Türkiye İstatistik Kurumu (TÜİK) kasım ayında yıllık enflasyonu %30,08 olarak açıkladı. Akademisyenlerden oluşan bağımsız Enflasyon Araştırma Grubu (ENAG) ise yıllık enflasyonu ise %44,57 olarak hesapladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 3 Aralık 2026, 14:09</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="milyarderlerin sayısı 3 bini aşarken toplam servetleri yaklaşık 20 trilyon dolara ulaştı i̇sviçreli bir bankanın perşembe günü yayımladığı rapora göre elon musk, jeff bezos ve jensen huang&#x27;ın arasına yeni isimler katıldı. milyarderlerin sayısı bu yıl ilk kez 3 bini aşarken toplam servetleri yaklaşık 20 trilyon dolara ulaştı. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 4 Aralık 2026, 07:36</span>
+        </div>
+        <h3>Milyarderlerin sayısı 3 bini aşarken toplam servetleri yaklaşık 20 trilyon dolara ulaştı</h3>
+        <p>İsviçreli bir bankanın perşembe günü yayımladığı rapora göre Elon Musk, Jeff Bezos ve Jensen Huang&#x27;ın arasına yeni isimler katıldı. Milyarderlerin sayısı bu yıl ilk kez 3 bini aşarken toplam servetleri yaklaşık 20 trilyon dolara ulaştı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 4 Aralık 2026, 07:36</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/milyarderlerin-sayisi-3-bini-asarken-toplam-servetleri-yaklasik-20-trilyon-dolara-ulasti-965401.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tarihin en güçlü el nino olayı küresel sıcaklıkları yeni bir rekora taşıdı kayıtlara geçen en güçlü el nino, küresel sıcaklıkları ilk kez bir ay boyunca sanayi öncesi seviyelerin 2 santigrat dereceden fazla üzerine çıkardı. bilim insanları daha fazla rekorun kırılabileceği konusunda uyarıyor. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 4 Aralık 2026, 06:38</span>
+        </div>
+        <h3>Tarihin en güçlü El Nino olayı küresel sıcaklıkları yeni bir rekora taşıdı</h3>
+        <p>Kayıtlara geçen en güçlü El Nino, küresel sıcaklıkları ilk kez bir ay boyunca sanayi öncesi seviyelerin 2 santigrat dereceden fazla üzerine çıkardı. Bilim insanları daha fazla rekorun kırılabileceği konusunda uyarıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 4 Aralık 2026, 06:38</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/tarihin-en-guclu-el-nino-olayi-kuresel-sicakliklari-yeni-bir-rekora-tasidi-965394.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">6 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="tesla ve spacex tarihin en büyük birleşmesi için görüşmeleri hızlandırdı konuya yakın kaynakların perşembe günü cnbc&#x27;ye yaptığı açıklamaya göre tesla ve spacex, elon musk&#x27;a ait iki şirketin birleşme şartları konusunda noel&#x27;den önce anlaşmaya varmak amacıyla müzakereleri hızlandırdı. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 4 Aralık 2026, 07:43</span>
+        </div>
+        <h3>Tesla ve SpaceX tarihin en büyük birleşmesi için görüşmeleri hızlandırdı</h3>
+        <p>Konuya yakın kaynakların perşembe günü CNBC&#x27;ye yaptığı açıklamaya göre Tesla ve SpaceX, Elon Musk&#x27;a ait iki şirketin birleşme şartları konusunda Noel&#x27;den önce anlaşmaya varmak amacıyla müzakereleri hızlandırdı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 4 Aralık 2026, 07:43</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/tesla-ve-spacex-tarihin-en-buyuk-birlesmesi-icin-gorusmeleri-hizlandirdi-965402.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="vatikan raporu rahibe ve rahiplerin üstleri tarafından istismara uğradığını ortaya koydu vatikan&#x27;daki bir komisyon perşembe günü yayımladığı raporda, dünyadaki birçok rahibe ve rahibin üstleri tarafından cinsel veya manevi istismara maruz kaldığına dair açık kanıtlar bulunduğunu bildirdi. yalnızca geçen yıl vatikan&#x27;a yaklaşık 24 bin ihbarın ulaştığını açıklayan komisyon, bu suçlarla mücadele için yasal önlemler alınmasını talep etti. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 4 Aralık 2026, 07:27</span>
+        </div>
+        <h3>Vatikan raporu rahibe ve rahiplerin üstleri tarafından istismara uğradığını ortaya koydu</h3>
+        <p>Vatikan&#x27;daki bir komisyon perşembe günü yayımladığı raporda, dünyadaki birçok rahibe ve rahibin üstleri tarafından cinsel veya manevi istismara maruz kaldığına dair açık kanıtlar bulunduğunu bildirdi. Yalnızca geçen yıl Vatikan&#x27;a yaklaşık 24 bin ihbarın ulaştığını açıklayan komisyon, bu suçlarla mücadele için yasal önlemler alınmasını talep etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 4 Aralık 2026, 07:27</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/vatikan-raporu-rahibe-ve-rahiplerin-ustleri-tarafindan-istismara-ugradigini-ortaya-koydu-965399.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="oscar törenleri disney&#x27;den youtube&#x27;a geçiyor sinema sanatları ve bilimleri akademisinin perşembe günü yayımladığı mali rapora göre akademi, oscar törenlerinin yayını için google&#x27;a ait youtube&#x27;dan, halihazırda disney&#x27;den aldığı yıllık yayın hakkı ücretinden daha az gelir elde edecek. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 4 Aralık 2026, 07:10</span>
+        </div>
+        <h3>Oscar törenleri Disney&#x27;den YouTube&#x27;a geçiyor</h3>
+        <p>Sinema Sanatları ve Bilimleri Akademisinin perşembe günü yayımladığı mali rapora göre Akademi, Oscar törenlerinin yayını için Google&#x27;a ait YouTube&#x27;dan, halihazırda Disney&#x27;den aldığı yıllık yayın hakkı ücretinden daha az gelir elde edecek.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 4 Aralık 2026, 07:10</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/oscar-torenleri-disneyden-youtubea-geciyor-965398.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="samanyolu&#x27;nun yeni haritası milyarlarca yıldızı ve olası gezegenleri benzeri görülmemiş ayrıntılarla ortaya çıkardı avrupa uzay ajansı (esa) tarafından çarşamba günü yayımlanan yeni samanyolu haritasında binlerce olası yeni ötegezegen, 23 uyuyan kara delik ve birden fazla yıldıza ev sahipliği yapan 33 milyon sistem yer alıyor. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 4 Aralık 2026, 07:03</span>
+        </div>
+        <h3>Samanyolu&#x27;nun yeni haritası milyarlarca yıldızı ve olası gezegenleri benzeri görülmemiş ayrıntılarla ortaya çıkardı</h3>
+        <p>Avrupa Uzay Ajansı (ESA) tarafından çarşamba günü yayımlanan yeni Samanyolu haritasında binlerce olası yeni ötegezegen, 23 uyuyan kara delik ve birden fazla yıldıza ev sahipliği yapan 33 milyon sistem yer alıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 4 Aralık 2026, 07:03</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/samanyolunun-yeni-haritasi-milyarlarca-yildizi-ve-olasi-gezegenleri-benzeri-gorulmemis-ayrintilarla-ortaya-cikardi-965397.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="rusya, burnham ile macron arasındaki sahte görüşme metnine neden bu kadar tepki gösteriyor? i̇ngiltere ve fransa’nın sahte olduğunu açıkladığı görüşme dökümü kremlin ve rus devlet medyasında geniş yer buldu. peki bunun arka planında neler olabilir? dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 4 Aralık 2026, 03:42</span>
+        </div>
+        <h3>Rusya, Burnham ile Macron arasındaki sahte görüşme metnine neden bu kadar tepki gösteriyor?</h3>
+        <p>İngiltere ve Fransa’nın sahte olduğunu açıkladığı görüşme dökümü Kremlin ve Rus devlet medyasında geniş yer buldu. Peki bunun arka planında neler olabilir?</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 4 Aralık 2026, 03:42</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c51k9lz12r8eo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="abd filistinlilere kış yardımı sağlamadan gazze&#x27;ye 500 uluslararası asker göndermeyi planlıyor abd ordusu, saldırılar altında yerinden edilmenin dördüncü kışını yaşayan filistinlilere anlamlı bir rahatlama sunmayan belirsiz ve sınırlı bir görev tanımıyla, ocak ayı sonuna kadar gazze&#x27;nin işgalci i̇srail kontrolündeki bölgelerine 500 uluslararası asker konuşlandırmaya yönelik olası planlarını duyurdu. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 4 Aralık 2026, 06:42</span>
+        </div>
+        <h3>ABD Filistinlilere kış yardımı sağlamadan Gazze&#x27;ye 500 uluslararası asker göndermeyi planlıyor</h3>
+        <p>ABD ordusu, saldırılar altında yerinden edilmenin dördüncü kışını yaşayan Filistinlilere anlamlı bir rahatlama sunmayan belirsiz ve sınırlı bir görev tanımıyla, ocak ayı sonuna kadar Gazze&#x27;nin işgalci İsrail kontrolündeki bölgelerine 500 uluslararası asker konuşlandırmaya yönelik olası planlarını duyurdu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 4 Aralık 2026, 06:42</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/abd-filistinlilere-kis-yardimi-saglamadan-gazzeye-500-uluslararasi-asker-gondermeyi-planliyor-965395.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
