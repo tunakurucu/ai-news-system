@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">5 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">5 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 29</span><span class="stat-item"><strong>ekonomi</strong> 3</span><span class="stat-item"><strong>teknoloji</strong> 2</span><span class="stat-item"><strong>dünya</strong> 8</span><span class="stat-item"><strong>genel</strong> 16</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">EKONOMI</span>
+        </div>
+        <h3>Bakan Bolat: Savaş krizlerinin olumsuz etkilerini ekonomimize fazla yansıtmamayı başardık</h3>
+        <p>Ticaret Bakanı Ömer Bolat, Türkiye&#x27;nin önemli bir imalat, üretim ve tedarik üssü olduğunu belirterek, &quot;Bunların getirdiği avantajlarla, karşılaştığımız sıcak savaş krizlerinin olumsuz etkilerini, Sayın Cumhurbaşkanı&#x27;mızın liderliğinde ekonomimize ve ticaretimize fazla yansıtmamayı başardık&quot; dedi.</p>
+        <div class="card-footer">
+            <span class="source">TRT Haber · 5 Aralık 2026, 15:24</span>
+            <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-bolat-savas-krizlerinin-olumsuz-etkilerini-ekonomimize-fazla-yansitmamayi-basardik-965553.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">TEKNOLOJI</span>
+                <span class="source">BBC Türkçe · 5 Aralık 2026, 14:58</span>
+            </div>
+            <h3>Anthropic yatırımcısı: Yapay zeka sınırlanmazsa yaşanabilecekleri hiçbir hükümet kavramış değil</h3>
+            <p>Anthropic&#x27;in önde gelen yatırımcılarından biri olan Jaan Tallinn, yapay zeka geliştirilmesini düzenlemeye yönelik adımlar atılmadığı takdirde önümüzdeki birkaç yıl içinde neler yaşanacağının &quot;hiçbir hükümet tarafından gerçekten kavranmadığını&quot; söyledi.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cq8e0g6e6w7jo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">BBC Türkçe · 5 Aralık 2026, 13:27</span>
+            </div>
+            <h3>Naomi Klein: Teknoloji balonu patladığında 2008 krizinden daha kötü olacak</h3>
+            <p>Kapitalizmi eleştiren Kanadalı yazar dünyanın, kârı değil insanların temel ihtiyaçlarını karşılamayı önceliklendiren bir ekonomiye ihtiyaç duyduğuna inanıyor.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cwn70jgnk3vvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 5 Aralık 2026, 11:44</span>
+            </div>
+            <h3>Avrupa aşırı sağının Roma buluşması: Meloni, Le Pen, Abascal aynı festivalde</h3>
+            <p>İtalya Başbakanı Giorgia Meloni&#x27;nin partisi İtalya&#x27;nın Kardeşleri (FdI) tarafından her yıl düzenlenen &quot;Atreju&quot; festivali bu yıl Avrupa&#x27;nın büyük ülkelerinde yükselen aşırı sağın buluşmasına sahne oluyor.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cqn0dkdx4y40o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 5 Aralık 2026, 15:09</span>
+            </div>
+            <h3>Hürmüz Boğazı&#x27;nda ABD savaş uçağı düştü: &#x27;Füzeyle vurulduğu düşünülüyor&#x27;</h3>
+            <p>Hürmüz Boğazı&#x27;nda 4 Aralık Cuma akşamı düşen ABD&#x27;ye ait F-16 savaş uçağının pilotu, insansız bir ABD deniz aracıyla kurtarıldı. ABD&#x27;li yetkililer uçağın karadan havaya atılan füzeyle düşürüldüğü değerlendiriyor ancak İran düşen F-16&#x27;nın başka bir ABD jeti tarafından vurulduğunu iddia etti.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cm3wglqe6506o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">3 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="bakan bolat: savaş krizlerinin olumsuz etkilerini ekonomimize fazla yansıtmamayı başardık ticaret bakanı ömer bolat, türkiye&#x27;nin önemli bir imalat, üretim ve tedarik üssü olduğunu belirterek, &quot;bunların getirdiği avantajlarla, karşılaştığımız sıcak savaş krizlerinin olumsuz etkilerini, sayın cumhurbaşkanı&#x27;mızın liderliğinde ekonomimize ve ticaretimize fazla yansıtmamayı başardık&quot; dedi. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 5 Aralık 2026, 15:24</span>
+        </div>
+        <h3>Bakan Bolat: Savaş krizlerinin olumsuz etkilerini ekonomimize fazla yansıtmamayı başardık</h3>
+        <p>Ticaret Bakanı Ömer Bolat, Türkiye&#x27;nin önemli bir imalat, üretim ve tedarik üssü olduğunu belirterek, &quot;Bunların getirdiği avantajlarla, karşılaştığımız sıcak savaş krizlerinin olumsuz etkilerini, Sayın Cumhurbaşkanı&#x27;mızın liderliğinde ekonomimize ve ticaretimize fazla yansıtmamayı başardık&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 5 Aralık 2026, 15:24</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-bolat-savas-krizlerinin-olumsuz-etkilerini-ekonomimize-fazla-yansitmamayi-basardik-965553.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="naomi klein: teknoloji balonu patladığında 2008 krizinden daha kötü olacak kapitalizmi eleştiren kanadalı yazar dünyanın, kârı değil insanların temel ihtiyaçlarını karşılamayı önceliklendiren bir ekonomiye ihtiyaç duyduğuna inanıyor. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 5 Aralık 2026, 13:27</span>
+        </div>
+        <h3>Naomi Klein: Teknoloji balonu patladığında 2008 krizinden daha kötü olacak</h3>
+        <p>Kapitalizmi eleştiren Kanadalı yazar dünyanın, kârı değil insanların temel ihtiyaçlarını karşılamayı önceliklendiren bir ekonomiye ihtiyaç duyduğuna inanıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 5 Aralık 2026, 13:27</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cwn70jgnk3vvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇letişim başkanı duran: yatırımların değerini bölgesel kalkınma üzerinden değerlendirmeliyiz cumhurbaşkanlığı i̇letişim başkanı duran, &quot;yatırımların değerini bölgesel kalkınma, insani koşullarda üretim ve doğal kaynakların dikkatli kullanılması üzerinden değerlendirmeliyiz.&quot; dedi. ekonomi anadolu ajansı" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">Anadolu Ajansı · 5 Aralık 2026, 13:43</span>
+        </div>
+        <h3>İletişim Başkanı Duran: Yatırımların değerini bölgesel kalkınma üzerinden değerlendirmeliyiz</h3>
+        <p>Cumhurbaşkanlığı İletişim Başkanı Duran, &quot;Yatırımların değerini bölgesel kalkınma, insani koşullarda üretim ve doğal kaynakların dikkatli kullanılması üzerinden değerlendirmeliyiz.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 5 Aralık 2026, 13:43</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-yatirimlarin-degerini-bolgesel-kalkinma-uzerinden-degerlendirmeliyiz/4148799" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">2 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="anthropic yatırımcısı: yapay zeka sınırlanmazsa yaşanabilecekleri hiçbir hükümet kavramış değil anthropic&#x27;in önde gelen yatırımcılarından biri olan jaan tallinn, yapay zeka geliştirilmesini düzenlemeye yönelik adımlar atılmadığı takdirde önümüzdeki birkaç yıl içinde neler yaşanacağının &quot;hiçbir hükümet tarafından gerçekten kavranmadığını&quot; söyledi. teknoloji bbc türkçe" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">BBC Türkçe · 5 Aralık 2026, 14:58</span>
+        </div>
+        <h3>Anthropic yatırımcısı: Yapay zeka sınırlanmazsa yaşanabilecekleri hiçbir hükümet kavramış değil</h3>
+        <p>Anthropic&#x27;in önde gelen yatırımcılarından biri olan Jaan Tallinn, yapay zeka geliştirilmesini düzenlemeye yönelik adımlar atılmadığı takdirde önümüzdeki birkaç yıl içinde neler yaşanacağının &quot;hiçbir hükümet tarafından gerçekten kavranmadığını&quot; söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 5 Aralık 2026, 14:58</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cq8e0g6e6w7jo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="göktürk1 uydusu 10 yılda dünya&#x27;nın etrafında 53 bin 400 tur attı milli savunma bakanlığı, göktürk-1 uydusunun uzaydaki görevi esnasında 10 yılda dünya&#x27;nın etrafında 53 bin 400 tur atarak 127 bin 536 adet görüntü çektiğini açıkladı. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 5 Aralık 2026, 15:34</span>
+        </div>
+        <h3>GÖKTÜRK1 uydusu 10 yılda Dünya&#x27;nın etrafında 53 bin 400 tur attı</h3>
+        <p>Milli Savunma Bakanlığı, GÖKTÜRK-1 uydusunun uzaydaki görevi esnasında 10 yılda Dünya&#x27;nın etrafında 53 bin 400 tur atarak 127 bin 536 adet görüntü çektiğini açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 5 Aralık 2026, 15:34</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/gokturk-1-uydusu-10-yilda-dunyanin-etrafinda-53-bin-400-tur-atti-965554.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">8 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="avrupa aşırı sağının roma buluşması: meloni, le pen, abascal aynı festivalde i̇talya başbakanı giorgia meloni&#x27;nin partisi i̇talya&#x27;nın kardeşleri (fdi) tarafından her yıl düzenlenen &quot;atreju&quot; festivali bu yıl avrupa&#x27;nın büyük ülkelerinde yükselen aşırı sağın buluşmasına sahne oluyor. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 5 Aralık 2026, 11:44</span>
+        </div>
+        <h3>Avrupa aşırı sağının Roma buluşması: Meloni, Le Pen, Abascal aynı festivalde</h3>
+        <p>İtalya Başbakanı Giorgia Meloni&#x27;nin partisi İtalya&#x27;nın Kardeşleri (FdI) tarafından her yıl düzenlenen &quot;Atreju&quot; festivali bu yıl Avrupa&#x27;nın büyük ülkelerinde yükselen aşırı sağın buluşmasına sahne oluyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 5 Aralık 2026, 11:44</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqn0dkdx4y40o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="hürmüz boğazı&#x27;nda abd savaş uçağı düştü: &#x27;füzeyle vurulduğu düşünülüyor&#x27; hürmüz boğazı&#x27;nda 4 aralık cuma akşamı düşen abd&#x27;ye ait f-16 savaş uçağının pilotu, insansız bir abd deniz aracıyla kurtarıldı. abd&#x27;li yetkililer uçağın karadan havaya atılan füzeyle düşürüldüğü değerlendiriyor ancak i̇ran düşen f-16&#x27;nın başka bir abd jeti tarafından vurulduğunu iddia etti. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 5 Aralık 2026, 15:09</span>
+        </div>
+        <h3>Hürmüz Boğazı&#x27;nda ABD savaş uçağı düştü: &#x27;Füzeyle vurulduğu düşünülüyor&#x27;</h3>
+        <p>Hürmüz Boğazı&#x27;nda 4 Aralık Cuma akşamı düşen ABD&#x27;ye ait F-16 savaş uçağının pilotu, insansız bir ABD deniz aracıyla kurtarıldı. ABD&#x27;li yetkililer uçağın karadan havaya atılan füzeyle düşürüldüğü değerlendiriyor ancak İran düşen F-16&#x27;nın başka bir ABD jeti tarafından vurulduğunu iddia etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 5 Aralık 2026, 15:09</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cm3wglqe6506o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kıbrıslı türkler milletvekili ve belediye seçimleri için sandık başına gidiyor kıbrıs&#x27;ın kuzeyindeki türk yönetiminde 6 aralık pazar günü milletvekilliği ve belediye seçimleri yapılacak. seçmenin gündeminde ne var? hangi partiler yarışa girecek? uzmanlar ve siyasetçiler seçimlere dair merak edilenleri bbc türkçe&#x27;ye anlattı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 5 Aralık 2026, 14:26</span>
+        </div>
+        <h3>Kıbrıslı Türkler milletvekili ve belediye seçimleri için sandık başına gidiyor</h3>
+        <p>Kıbrıs&#x27;ın kuzeyindeki Türk yönetiminde 6 Aralık Pazar günü milletvekilliği ve belediye seçimleri yapılacak. Seçmenin gündeminde ne var? Hangi partiler yarışa girecek? Uzmanlar ve siyasetçiler seçimlere dair merak edilenleri BBC Türkçe&#x27;ye anlattı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 5 Aralık 2026, 14:26</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="diyanet vakfı&#x27;na başlatılan inceleme hakkında ne biliniyor? vakıflar genel müdürlüğü, türkiye diyanet vakfı&#x27;nın (tdv) gazze ve filistin&#x27;deki ihtiyaç sahipleri için vatandaşlardan topladığı bağışları yatırım fonlarında değerlendirdiği ve bu işlemler nedeniyle zarar ettiği iddiaları üzerine inceleme başlattı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 4 Aralık 2026, 17:38</span>
+        </div>
+        <h3>Diyanet Vakfı&#x27;na başlatılan inceleme hakkında ne biliniyor?</h3>
+        <p>Vakıflar Genel Müdürlüğü, Türkiye Diyanet Vakfı&#x27;nın (TDV) Gazze ve Filistin&#x27;deki ihtiyaç sahipleri için vatandaşlardan topladığı bağışları yatırım fonlarında değerlendirdiği ve bu işlemler nedeniyle zarar ettiği iddiaları üzerine inceleme başlattı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 4 Aralık 2026, 17:38</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c539g4e8wzdko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇çişleri bakanlığından bazı iller için &quot;sarı&quot; kodlu meteorolojik uyarı i̇çişleri bakanlığı, yarın bazı iller için &quot;sarı&quot; kodlu meteorolojik uyarıda bulundu. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 5 Aralık 2026, 16:21</span>
+        </div>
+        <h3>İçişleri Bakanlığından bazı iller için &quot;sarı&quot; kodlu meteorolojik uyarı</h3>
+        <p>İçişleri Bakanlığı, yarın bazı iller için &quot;sarı&quot; kodlu meteorolojik uyarıda bulundu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 5 Aralık 2026, 16:21</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-bazi-iller-icin-sari-kodlu-meteorolojik-uyari/4148915" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kış kaşıntınız mı var? i̇şte nedenleri ve tedavisi uzmanlar, kış aylarında cildin kaşıntılı ve kuru hissetmesinin nedenlerini ve belirtileri hafifletmek için neler yapabileceğinizi açıklıyor. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 5 Aralık 2026, 12:13</span>
+        </div>
+        <h3>Kış kaşıntınız mı var? İşte nedenleri ve tedavisi</h3>
+        <p>Uzmanlar, kış aylarında cildin kaşıntılı ve kuru hissetmesinin nedenlerini ve belirtileri hafifletmek için neler yapabileceğinizi açıklıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 5 Aralık 2026, 12:13</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqdr1e5drek3o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="meteorolojiden denizlerde fırtına uyarısı meteoroloji genel müdürlüğü, batı karadeniz, marmara, ege ve batı akdeniz için fırtına uyarısı yaptı. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 5 Aralık 2026, 15:08</span>
+        </div>
+        <h3>Meteorolojiden denizlerde fırtına uyarısı</h3>
+        <p>Meteoroloji Genel Müdürlüğü, Batı Karadeniz, Marmara, Ege ve Batı Akdeniz için fırtına uyarısı yaptı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 5 Aralık 2026, 15:08</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/meteorolojiden-denizlerde-firtina-uyarisi-965551.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="nidal hasan kimdir? abd ordusunun 1961&#x27;den bu yana ilk infazı hakkında bilinenler abd yüksek mahkemesi&#x27;nin infazı durdurma yönündeki acil talebi reddetmesinin ardından, infazın cumartesi günü gerçekleştirilmesi planlanıyor. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 5 Aralık 2026, 03:01</span>
+        </div>
+        <h3>Nidal Hasan kimdir? ABD ordusunun 1961&#x27;den bu yana ilk infazı hakkında bilinenler</h3>
+        <p>ABD Yüksek Mahkemesi&#x27;nin infazı durdurma yönündeki acil talebi reddetmesinin ardından, infazın Cumartesi günü gerçekleştirilmesi planlanıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 5 Aralık 2026, 03:01</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ckjwjzdlvd05o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">16 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="suriye cumhurbaşkanı şara: bm&#x27;de, golan tepeleri&#x27;nin suriye toprağı olduğuna destek veren ülke sayısı 138&#x27;e çıktı suriye cumhurbaşkanı ahmed şara, birleşmiş milletler (bm) genel kurulu&#x27;ndaki oylamada, i̇srail&#x27;in işgal altında tuttuğu golan tepeleri’nin suriye toprağı olduğuna destek veren ülke sayısının 138’e yükseldiğini açıkladı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 5 Aralık 2026, 16:51</span>
+        </div>
+        <h3>Suriye Cumhurbaşkanı Şara: BM&#x27;de, Golan Tepeleri&#x27;nin Suriye toprağı olduğuna destek veren ülke sayısı 138&#x27;e çıktı</h3>
+        <p>Suriye Cumhurbaşkanı Ahmed Şara, Birleşmiş Milletler (BM) Genel Kurulu&#x27;ndaki oylamada, İsrail&#x27;in işgal altında tuttuğu Golan Tepeleri’nin Suriye toprağı olduğuna destek veren ülke sayısının 138’e yükseldiğini açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 5 Aralık 2026, 16:51</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/suriye-cumhurbaskani-sara-bmde-golan-tepelerinin-suriye-topragi-olduguna-destek-veren-ulke-sayisi-138e-cikti-965556.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="24 ilde göçmen kaçakçılarına operasyon: 121 organizatör yakalandı i̇çişleri bakanlığı, 24 ilde jandarma ekiplerince düzenlenen &quot;göçmen kaçakçılığı ile mücadele&quot; operasyonlarında 121 organizatör ile yurt dışına çıkmaya çalışan 3 bin 167 düzensiz göçmenin yakalandığını bildirdi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 5 Aralık 2026, 14:13</span>
+        </div>
+        <h3>24 ilde göçmen kaçakçılarına operasyon: 121 organizatör yakalandı</h3>
+        <p>İçişleri Bakanlığı, 24 ilde jandarma ekiplerince düzenlenen &quot;Göçmen Kaçakçılığı ile Mücadele&quot; operasyonlarında 121 organizatör ile yurt dışına çıkmaya çalışan 3 bin 167 düzensiz göçmenin yakalandığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 5 Aralık 2026, 14:13</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/24-ilde-gocmen-kacakcilarina-operasyon-121-organizator-yakalandi-965549.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇ngiltere&#x27;ye botla geçmeye çalışırken ölen 11 yaşındaki kız çocuğunun türk olduğu açıklandı i̇ngiliz polisi, i̇ngiltere ve fransa arasındaki manş denizi&#x27;ni botlarla geçmeye çalışan göçmenler arasında yer alan 11 yaşındaki bir türk kız çocuğunun hayatını kaybettiğini açıkladı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 5 Aralık 2026, 16:55</span>
+        </div>
+        <h3>İngiltere&#x27;ye botla geçmeye çalışırken ölen 11 yaşındaki kız çocuğunun Türk olduğu açıklandı</h3>
+        <p>İngiliz polisi, İngiltere ve Fransa arasındaki Manş Denizi&#x27;ni botlarla geçmeye çalışan göçmenler arasında yer alan 11 yaşındaki bir Türk kız çocuğunun hayatını kaybettiğini açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 5 Aralık 2026, 16:55</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6x29rq4pnl1o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="eski i̇zmir büyükşehir belediye başkanı tunç soyer tahliye oldu eski i̇zmir büyükşehir belediye başkanı tunç soyer hakkında tutuklu yargılandığı gaziemir konut yapı kooperatifi davasında tahliye kararı verildi. soyer 4 aralık akşam saatlerinde 4 temmuz 2025&#x27;ten beri tutuklu bulunduğu buca kırıklar cezaevi&#x27;nden tahliye edildi genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 5 Aralık 2026, 15:57</span>
+        </div>
+        <h3>Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer tahliye oldu</h3>
+        <p>Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer hakkında tutuklu yargılandığı Gaziemir Konut Yapı Kooperatifi davasında tahliye kararı verildi. Soyer 4 Aralık akşam saatlerinde 4 Temmuz 2025&#x27;ten beri tutuklu bulunduğu Buca Kırıklar Cezaevi&#x27;nden tahliye edildi</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 5 Aralık 2026, 15:57</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cq8e05ekw5y3o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="nefes merkezlerine edevlet üzerinden başvuru dönemi başladı aile ve sosyal hizmetler bakanı mahinur özdemir göktaş, 59 noktada engelli vatandaşların ve ailelerinin yanında olan nefes merkezlerine, e-devlet üzerinden başvuru döneminin başladığını açıkladı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 5 Aralık 2026, 14:12</span>
+        </div>
+        <h3>Nefes Merkezlerine eDevlet üzerinden başvuru dönemi başladı</h3>
+        <p>Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, 59 noktada engelli vatandaşların ve ailelerinin yanında olan Nefes Merkezlerine, e-Devlet üzerinden başvuru döneminin başladığını açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 5 Aralık 2026, 14:12</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/nefes-merkezlerine-e-devlet-uzerinden-basvuru-donemi-basladi-965548.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="uzmanından baldıran otu uyarısı: pişirseniz de zehri gitmiyor maydanozdan, kötü kokusu ve parçalı, iğneli yaprak yapısıyla ayrılan baldıran otunun ülke genelinde yetiştiğini vurgulayan uzmanlar, doğadan toplanan ve türü bilinmeyen bitkilerin pişirilse dahi zehrinin geçmediğine dikkat çekti. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 5 Aralık 2026, 14:01</span>
+        </div>
+        <h3>Uzmanından baldıran otu uyarısı: Pişirseniz de zehri gitmiyor</h3>
+        <p>Maydanozdan, kötü kokusu ve parçalı, iğneli yaprak yapısıyla ayrılan baldıran otunun ülke genelinde yetiştiğini vurgulayan uzmanlar, doğadan toplanan ve türü bilinmeyen bitkilerin pişirilse dahi zehrinin geçmediğine dikkat çekti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 5 Aralık 2026, 14:01</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/saglik/uzmanindan-baldiran-otu-uyarisi-pisirseniz-de-zehri-gitmiyor-965547.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇lk kadın milletvekillerinden satıkadın, türk kadınına seçme ve seçilme hakkı tanınmasının 92. yılında anıldı türkiye büyük millet meclisinin (tbmm) ilk kadın milletvekillerinden satıkadın, türk kadınına seçme ve seçilme hakkı tanınmasının 92. yıl dönümünde ankara&#x27;nın kahramankazan ilçesinde mezarı başında anıldı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 5 Aralık 2026, 14:57</span>
+        </div>
+        <h3>İlk kadın milletvekillerinden Satıkadın, Türk kadınına seçme ve seçilme hakkı tanınmasının 92. yılında anıldı</h3>
+        <p>Türkiye Büyük Millet Meclisinin (TBMM) ilk kadın milletvekillerinden Satıkadın, Türk kadınına seçme ve seçilme hakkı tanınmasının 92. yıl dönümünde Ankara&#x27;nın Kahramankazan ilçesinde mezarı başında anıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 5 Aralık 2026, 14:57</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ilk-kadin-milletvekillerinden-satikadin-turk-kadinina-secme-ve-secilme-hakki-taninmasinin-92-yilinda-anildi/4148858" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="24 ildeki göçmen kaçakçılığı operasyonlarında yakalanan 105 şüpheli tutuklandı i̇çişleri bakanlığı, 24 ilde göçmen kaçakçılığıyla mücadele kapsamında jandarma tarafından düzenlenen operasyonlarda yakalanan 105 şüphelinin tutuklandığını bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 5 Aralık 2026, 14:52</span>
+        </div>
+        <h3>24 ildeki göçmen kaçakçılığı operasyonlarında yakalanan 105 şüpheli tutuklandı</h3>
+        <p>İçişleri Bakanlığı, 24 ilde göçmen kaçakçılığıyla mücadele kapsamında jandarma tarafından düzenlenen operasyonlarda yakalanan 105 şüphelinin tutuklandığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 5 Aralık 2026, 14:52</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/24-ildeki-gocmen-kacakciligi-operasyonlarinda-yakalanan-105-supheli-tutuklandi/4148856" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan göktaş: nefes merkezlerine e-devlet üzerinden başvuru dönemi başladı aile ve sosyal hizmetler bakanı mahinur özdemir göktaş, 59 noktada engelli vatandaşların ve ailelerinin yanında olan nefes merkezlerine, e-devlet üzerinden başvuru döneminin başladığını bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 5 Aralık 2026, 14:11</span>
+        </div>
+        <h3>Bakan Göktaş: Nefes Merkezlerine e-Devlet üzerinden başvuru dönemi başladı</h3>
+        <p>Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, 59 noktada engelli vatandaşların ve ailelerinin yanında olan Nefes Merkezlerine, e-Devlet üzerinden başvuru döneminin başladığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 5 Aralık 2026, 14:11</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bakan-goktas-nefes-merkezlerine-e-devlet-uzerinden-basvuru-donemi-basladi/4148829" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="dışişleri bakanı fidan 24. doha forumu kapsamında temaslarda bulunuyor dışişleri bakanı hakan fidan, 24. doha forumu kapsamında ikili görüşmelerde bulunuyor. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 5 Aralık 2026, 13:26</span>
+        </div>
+        <h3>Dışişleri Bakanı Fidan 24. Doha Forumu kapsamında temaslarda bulunuyor</h3>
+        <p>Dışişleri Bakanı Hakan Fidan, 24. Doha Forumu kapsamında ikili görüşmelerde bulunuyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 5 Aralık 2026, 13:26</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-24-doha-forumu-kapsaminda-temaslarda-bulunuyor/4148789" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="k2 kamikaze i̇ha kamikaze kullanımına yeni bir boyut kattı baykar tarafından geliştirilen k2 kamikaze i̇ha, azak e6 mühimmatıyla gerçekleştirdiği başarılı testle yeniden kullanım konseptini ilk kez sahada başarıyla sergiledi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 5 Aralık 2026, 16:28</span>
+        </div>
+        <h3>K2 Kamikaze İHA kamikaze kullanımına yeni bir boyut kattı</h3>
+        <p>Baykar tarafından geliştirilen K2 Kamikaze İHA, AZAK E6 mühimmatıyla gerçekleştirdiği başarılı testle yeniden kullanım konseptini ilk kez sahada başarıyla sergiledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 5 Aralık 2026, 16:28</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/k2-kamikaze-iha-kamikaze-kullanimina-yeni-bir-boyut-katti-965555.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kuzey ege&#x27;de deniz ulaşımına fırtına engeli ege denizi&#x27;nin kuzeyindeki hava koşulları nedeniyle gökçeada ve bozcaada hatlarında yarın yapılacak bazı feribot seferleri iptal edildi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 5 Aralık 2026, 15:22</span>
+        </div>
+        <h3>Kuzey Ege&#x27;de deniz ulaşımına fırtına engeli</h3>
+        <p>Ege Denizi&#x27;nin kuzeyindeki hava koşulları nedeniyle Gökçeada ve Bozcaada hatlarında yarın yapılacak bazı feribot seferleri iptal edildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 5 Aralık 2026, 15:22</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/kuzey-egede-deniz-ulasimina-firtina-engeli-965552.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="hamas: yakıt girişinin engellenmesi gazzede sağlık sistemini çöküşe sürüklüyor hamas, i̇srail’in gazze şeridi’ne uyguladığı ablukayı sürdürmesinin ve bölgeye yakıt, insani yardım ve barınma malzemesi girişini engellemesinin insani felaketi derinleştirdiğini açıkladı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 5 Aralık 2026, 14:37</span>
+        </div>
+        <h3>Hamas: Yakıt girişinin engellenmesi Gazzede sağlık sistemini çöküşe sürüklüyor</h3>
+        <p>Hamas, İsrail’in Gazze Şeridi’ne uyguladığı ablukayı sürdürmesinin ve bölgeye yakıt, insani yardım ve barınma malzemesi girişini engellemesinin insani felaketi derinleştirdiğini açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 5 Aralık 2026, 14:37</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/hamas-yakit-girisinin-engellenmesi-gazzede-saglik-sistemini-cokuse-surukluyor-965550.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="anadolu otoyolu&#x27;nun bolu dağı geçişi kışa hazır anadolu otoyolu&#x27;nun bolu dağı geçişinde kış mevsimine yönelik tedbirler alındı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 5 Aralık 2026, 16:33</span>
+        </div>
+        <h3>Anadolu Otoyolu&#x27;nun Bolu Dağı geçişi kışa hazır</h3>
+        <p>Anadolu Otoyolu&#x27;nun Bolu Dağı geçişinde kış mevsimine yönelik tedbirler alındı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 5 Aralık 2026, 16:33</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/anadolu-otoyolunun-bolu-dagi-gecisi-kisa-hazir/4148927" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇stanbul&#x27;da 12 ayrı kurşunlama olayına ilişkin 13 şüpheli yakalandı i̇stanbul&#x27;da &quot;yeni nesil silahlı suç örgütleri&quot;ne yönelik yürütülen soruşturma kapsamında, 12 ayrı kurşunlama olayına karıştıkları belirlenen 18 şüpheliden 13&#x27;ü gözaltına alındı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 5 Aralık 2026, 13:12</span>
+        </div>
+        <h3>İstanbul&#x27;da 12 ayrı kurşunlama olayına ilişkin 13 şüpheli yakalandı</h3>
+        <p>İstanbul&#x27;da &quot;yeni nesil silahlı suç örgütleri&quot;ne yönelik yürütülen soruşturma kapsamında, 12 ayrı kurşunlama olayına karıştıkları belirlenen 18 şüpheliden 13&#x27;ü gözaltına alındı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 5 Aralık 2026, 13:12</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/istanbulda-12-ayri-kursunlama-olayina-iliskin-13-supheli-yakalandi/4148775" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="hukukçular derneğinin 9. hukuk okulu i̇stanbul&#x27;da başladı hukukçular derneği tarafından bu yıl 9&#x27;uncusu düzenlenen &quot;hukuk okulu&quot; üsküdar&#x27;daki bağlarbaşı kültür merkezi&#x27;nde başladı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 5 Aralık 2026, 15:01</span>
+        </div>
+        <h3>Hukukçular Derneğinin 9. Hukuk Okulu İstanbul&#x27;da başladı</h3>
+        <p>Hukukçular Derneği tarafından bu yıl 9&#x27;uncusu düzenlenen &quot;Hukuk Okulu&quot; Üsküdar&#x27;daki Bağlarbaşı Kültür Merkezi&#x27;nde başladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 5 Aralık 2026, 15:01</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/hukukcular-derneginin-9-hukuk-okulu-istanbulda-basladi/4148861" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
