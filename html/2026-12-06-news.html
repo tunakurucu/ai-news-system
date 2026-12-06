@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">6 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">6 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 30</span><span class="stat-item"><strong>ekonomi</strong> 3</span><span class="stat-item"><strong>dünya</strong> 12</span><span class="stat-item"><strong>genel</strong> 14</span><span class="stat-item"><strong>teknoloji</strong> 1</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">EKONOMI</span>
+        </div>
+        <h3>Çin&#x27;in kökleri Soğuk Savaş&#x27;a uzanan nadir element stratejisi</h3>
+        <p>Gündelik hayatta kullandığımız pek çok yüksek teknoloji ürünlerinin üretimi nadir toprak metallerine bağlı. Çin, bu nadir toprak elementlerinin ve onlarla üretilen ürünlerin küresel tedarik zincirini kontrol altında tutmak için, ABD&#x27;nin 1950&#x27;lerde Sovyetler Birliği&#x27;ne karşı geliştirdiği bir stratejik silahı kullanabilir.</p>
+        <div class="card-footer">
+            <span class="source">BBC Türkçe · 6 Aralık 2026, 12:12</span>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cv4gn97nej1wo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 6 Aralık 2026, 16:19</span>
+            </div>
+            <h3>Kavala&#x27;nın avukatlarından HSK&#x27;ya suç duyurusu, Adalet Bakanlığı&#x27;na kanun yararına bozma başvurusu</h3>
+            <p>Osman Kavala&#x27;nın avukatları, Avrupa İnsan Hakları Mahkemesi (AİHM) kararına rağmen yargılamanın yenilenmesi ve tahliye taleplerini reddeden mahkemelerin başkan ve üyeleri hakkında HSK&#x27;ya şikâyet ve suç duyurusunda bulundu. Avukatlar ayrıca Adalet Bakanlığı&#x27;na kanun yararına bozma başvurusu yaptı.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cxnv46v0n2jzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">BBC Türkçe · 5 Aralık 2026, 13:27</span>
+            </div>
+            <h3>Naomi Klein: Teknoloji balonu patladığında 2008 krizinden daha kötü olacak</h3>
+            <p>Kapitalizmi eleştiren Kanadalı yazar dünyanın, kârı değil insanların temel ihtiyaçlarını karşılamayı önceliklendiren bir ekonomiye ihtiyaç duyduğuna inanıyor.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cwn70jgnk3vvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 5 Aralık 2026, 11:44</span>
+            </div>
+            <h3>Avrupa aşırı sağının Roma buluşması: Meloni, Le Pen, Abascal aynı festivalde</h3>
+            <p>İtalya Başbakanı Giorgia Meloni&#x27;nin partisi İtalya&#x27;nın Kardeşleri (FdI) tarafından her yıl düzenlenen &quot;Atreju&quot; festivali bu yıl Avrupa&#x27;nın büyük ülkelerinde yükselen aşırı sağın buluşmasına sahne oluyor.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cqn0dkdx4y40o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">TRT Haber · 6 Aralık 2026, 16:45</span>
+            </div>
+            <h3>Meteorolojiden 49 ile fırtına, sağanak ve yoğun kar alarmı</h3>
+            <p>Meteoroloji Genel Müdürlüğü; Ordu, Giresun, Erzincan, Malatya, Bingöl ve Düzce için yoğun kar yağışı nedeniyle 6 ile turuncu, 43 il için ise sarı kodlu uyarı verdi. İçişleri Bakanı Mustafa Çiftçi, vatandaşlara sel, su baskını ve buzlanmaya karşı tedbirli olma çağrısında bulundu.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/turkiye/meteorolojiden-49-ile-firtina-saganak-ve-yogun-kar-alarmi-965619.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">3 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="çin&#x27;in kökleri soğuk savaş&#x27;a uzanan nadir element stratejisi gündelik hayatta kullandığımız pek çok yüksek teknoloji ürünlerinin üretimi nadir toprak metallerine bağlı. çin, bu nadir toprak elementlerinin ve onlarla üretilen ürünlerin küresel tedarik zincirini kontrol altında tutmak için, abd&#x27;nin 1950&#x27;lerde sovyetler birliği&#x27;ne karşı geliştirdiği bir stratejik silahı kullanabilir. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 6 Aralık 2026, 12:12</span>
+        </div>
+        <h3>Çin&#x27;in kökleri Soğuk Savaş&#x27;a uzanan nadir element stratejisi</h3>
+        <p>Gündelik hayatta kullandığımız pek çok yüksek teknoloji ürünlerinin üretimi nadir toprak metallerine bağlı. Çin, bu nadir toprak elementlerinin ve onlarla üretilen ürünlerin küresel tedarik zincirini kontrol altında tutmak için, ABD&#x27;nin 1950&#x27;lerde Sovyetler Birliği&#x27;ne karşı geliştirdiği bir stratejik silahı kullanabilir.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 6 Aralık 2026, 12:12</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cv4gn97nej1wo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="naomi klein: teknoloji balonu patladığında 2008 krizinden daha kötü olacak kapitalizmi eleştiren kanadalı yazar dünyanın, kârı değil insanların temel ihtiyaçlarını karşılamayı önceliklendiren bir ekonomiye ihtiyaç duyduğuna inanıyor. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 5 Aralık 2026, 13:27</span>
+        </div>
+        <h3>Naomi Klein: Teknoloji balonu patladığında 2008 krizinden daha kötü olacak</h3>
+        <p>Kapitalizmi eleştiren Kanadalı yazar dünyanın, kârı değil insanların temel ihtiyaçlarını karşılamayı önceliklendiren bir ekonomiye ihtiyaç duyduğuna inanıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 5 Aralık 2026, 13:27</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cwn70jgnk3vvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="asya kalkınma bankası&#x27;ndan türkiye&#x27;ye 3,1 milyar dolar finansman asya kalkınma bankası türkiye direktörü keiju mitsuhashi, türkiye&#x27;ye sağladıkları finansmana ilişkin, &quot;şu ana kadar kamu ve özel sektörleri içeren 3,1 milyar dolar finansman sağladık&quot; dedi. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 6 Aralık 2026, 15:40</span>
+        </div>
+        <h3>Asya Kalkınma Bankası&#x27;ndan Türkiye&#x27;ye 3,1 milyar dolar finansman</h3>
+        <p>Asya Kalkınma Bankası Türkiye Direktörü Keiju Mitsuhashi, Türkiye&#x27;ye sağladıkları finansmana ilişkin, &quot;Şu ana kadar kamu ve özel sektörleri içeren 3,1 milyar dolar finansman sağladık&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 6 Aralık 2026, 15:40</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/asya-kalkinma-bankasindan-turkiyeye-31-milyar-dolar-finansman-965615.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">12 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="kavala&#x27;nın avukatlarından hsk&#x27;ya suç duyurusu, adalet bakanlığı&#x27;na kanun yararına bozma başvurusu osman kavala&#x27;nın avukatları, avrupa i̇nsan hakları mahkemesi (ai̇hm) kararına rağmen yargılamanın yenilenmesi ve tahliye taleplerini reddeden mahkemelerin başkan ve üyeleri hakkında hsk&#x27;ya şikâyet ve suç duyurusunda bulundu. avukatlar ayrıca adalet bakanlığı&#x27;na kanun yararına bozma başvurusu yaptı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 6 Aralık 2026, 16:19</span>
+        </div>
+        <h3>Kavala&#x27;nın avukatlarından HSK&#x27;ya suç duyurusu, Adalet Bakanlığı&#x27;na kanun yararına bozma başvurusu</h3>
+        <p>Osman Kavala&#x27;nın avukatları, Avrupa İnsan Hakları Mahkemesi (AİHM) kararına rağmen yargılamanın yenilenmesi ve tahliye taleplerini reddeden mahkemelerin başkan ve üyeleri hakkında HSK&#x27;ya şikâyet ve suç duyurusunda bulundu. Avukatlar ayrıca Adalet Bakanlığı&#x27;na kanun yararına bozma başvurusu yaptı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 6 Aralık 2026, 16:19</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cxnv46v0n2jzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="avrupa aşırı sağının roma buluşması: meloni, le pen, abascal aynı festivalde i̇talya başbakanı giorgia meloni&#x27;nin partisi i̇talya&#x27;nın kardeşleri (fdi) tarafından her yıl düzenlenen &quot;atreju&quot; festivali bu yıl avrupa&#x27;nın büyük ülkelerinde yükselen aşırı sağın buluşmasına sahne oluyor. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 5 Aralık 2026, 11:44</span>
+        </div>
+        <h3>Avrupa aşırı sağının Roma buluşması: Meloni, Le Pen, Abascal aynı festivalde</h3>
+        <p>İtalya Başbakanı Giorgia Meloni&#x27;nin partisi İtalya&#x27;nın Kardeşleri (FdI) tarafından her yıl düzenlenen &quot;Atreju&quot; festivali bu yıl Avrupa&#x27;nın büyük ülkelerinde yükselen aşırı sağın buluşmasına sahne oluyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 5 Aralık 2026, 11:44</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqn0dkdx4y40o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="meteorolojiden 49 ile fırtına, sağanak ve yoğun kar alarmı meteoroloji genel müdürlüğü; ordu, giresun, erzincan, malatya, bingöl ve düzce için yoğun kar yağışı nedeniyle 6 ile turuncu, 43 il için ise sarı kodlu uyarı verdi. i̇çişleri bakanı mustafa çiftçi, vatandaşlara sel, su baskını ve buzlanmaya karşı tedbirli olma çağrısında bulundu. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 6 Aralık 2026, 16:45</span>
+        </div>
+        <h3>Meteorolojiden 49 ile fırtına, sağanak ve yoğun kar alarmı</h3>
+        <p>Meteoroloji Genel Müdürlüğü; Ordu, Giresun, Erzincan, Malatya, Bingöl ve Düzce için yoğun kar yağışı nedeniyle 6 ile turuncu, 43 il için ise sarı kodlu uyarı verdi. İçişleri Bakanı Mustafa Çiftçi, vatandaşlara sel, su baskını ve buzlanmaya karşı tedbirli olma çağrısında bulundu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 6 Aralık 2026, 16:45</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/meteorolojiden-49-ile-firtina-saganak-ve-yogun-kar-alarmi-965619.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kıbrıslı türkler milletvekili ve belediye seçimleri için sandık başında kıbrıs&#x27;ın kuzeyindeki türk yönetiminde seçmenler milletvekilliği ve yerel seçimler için bugün sandık başında. seçmenin gündeminde ne var? hangi partiler yarışıyor? uzmanlar ve siyasetçiler seçimlere dair merak edilenleri bbc türkçe&#x27;ye anlattı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 6 Aralık 2026, 11:04</span>
+        </div>
+        <h3>Kıbrıslı Türkler milletvekili ve belediye seçimleri için sandık başında</h3>
+        <p>Kıbrıs&#x27;ın kuzeyindeki Türk yönetiminde seçmenler milletvekilliği ve yerel seçimler için bugün sandık başında. Seçmenin gündeminde ne var? Hangi partiler yarışıyor? Uzmanlar ve siyasetçiler seçimlere dair merak edilenleri BBC Türkçe&#x27;ye anlattı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 6 Aralık 2026, 11:04</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="nazi liderlerinin zihinlerini inceleyen ve buldukları karşısında dehşete düşen psikiyatrist 80 yıl önce bir amerikalı doktor, adolf hitler&#x27;i destekleyenlerin işlediği dehşet verici suçlara bilimsel bir açıklama bulmaya çalıştı. ulaştığı sonuçlar onu derinden sarstı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 6 Aralık 2026, 13:50</span>
+        </div>
+        <h3>Nazi liderlerinin zihinlerini inceleyen ve buldukları karşısında dehşete düşen psikiyatrist</h3>
+        <p>80 yıl önce bir Amerikalı doktor, Adolf Hitler&#x27;i destekleyenlerin işlediği dehşet verici suçlara bilimsel bir açıklama bulmaya çalıştı. Ulaştığı sonuçlar onu derinden sarstı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 6 Aralık 2026, 13:50</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqvg2rld1m7no?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="beyin cerrahları çok dilli hastaların dil becerilerini nasıl koruyor? çok dilli hastalar beyin ameliyatı sırasında dillerini kaybetme riskiyle karşı karşıya. ancak cerrahlar, bu hastaların dil yetilerini korumak için bazı yöntemler geliştirdiler. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 6 Aralık 2026, 12:57</span>
+        </div>
+        <h3>Beyin cerrahları çok dilli hastaların dil becerilerini nasıl koruyor?</h3>
+        <p>Çok dilli hastalar beyin ameliyatı sırasında dillerini kaybetme riskiyle karşı karşıya. Ancak cerrahlar, bu hastaların dil yetilerini korumak için bazı yöntemler geliştirdiler.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 6 Aralık 2026, 12:57</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cm0qj4ww45jno?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ukrayna devlet başkanı zelenski: ukrayna, cephede sağlam duruyor ukrayna devlet başkanı volodimir zelenski, cephe hattında rusya&#x27;nın saldırılarına karşılık vermeye devam ettiklerini belirterek, &quot;ukrayna, cephede sağlam duruyor.&quot; dedi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 6 Aralık 2026, 15:56</span>
+        </div>
+        <h3>Ukrayna Devlet Başkanı Zelenski: Ukrayna, cephede sağlam duruyor</h3>
+        <p>Ukrayna Devlet Başkanı Volodimir Zelenski, cephe hattında Rusya&#x27;nın saldırılarına karşılık vermeye devam ettiklerini belirterek, &quot;Ukrayna, cephede sağlam duruyor.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 6 Aralık 2026, 15:56</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/ukrayna-devlet-baskani-zelenski-ukrayna-cephede-saglam-duruyor-965618.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇stanbul için fırtına uyarısı i̇stanbul valiliği, marmara denizi&#x27;nde görülecek fırtınanın yarın öğle saatlerine kadar etkili olacağını açıkladı. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 6 Aralık 2026, 15:22</span>
+        </div>
+        <h3>İstanbul için fırtına uyarısı</h3>
+        <p>İstanbul Valiliği, Marmara Denizi&#x27;nde görülecek fırtınanın yarın öğle saatlerine kadar etkili olacağını açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 6 Aralık 2026, 15:22</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/istanbul-icin-firtina-uyarisi-965614.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇ran: abd&#x27;ye sunduğumuz barış teklifi hala masada i̇ran dışişleri bakan yardımcısı said hatibzade, tahran&#x27;ın, abd ara seçimleri öncesinde katar ve pakistan&#x27;ın girişimleriyle washington&#x27;a sunduğu barış teklifine henüz yanıt alamadığını bildirdi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 6 Aralık 2026, 15:11</span>
+        </div>
+        <h3>İran: ABD&#x27;ye sunduğumuz barış teklifi hala masada</h3>
+        <p>İran Dışişleri Bakan Yardımcısı Said Hatibzade, Tahran&#x27;ın, ABD ara seçimleri öncesinde Katar ve Pakistan&#x27;ın girişimleriyle Washington&#x27;a sunduğu barış teklifine henüz yanıt alamadığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 6 Aralık 2026, 15:11</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/iran-abdye-sundugumuz-baris-teklifi-hala-masada-965611.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kars&#x27;ta ebeler anne ve bebek sağlığı için karlı yolları aşıyor kars&#x27;ta etkili olan soğuk hava ve kar yağışına rağmen görevlerini sürdüren ebeler, karlı dağ yollarını aşarak köylerde yaşayan anne adaylarının ayağına sağlık hizmeti götürüyor. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 6 Aralık 2026, 13:55</span>
+        </div>
+        <h3>Kars&#x27;ta ebeler anne ve bebek sağlığı için karlı yolları aşıyor</h3>
+        <p>Kars&#x27;ta etkili olan soğuk hava ve kar yağışına rağmen görevlerini sürdüren ebeler, karlı dağ yollarını aşarak köylerde yaşayan anne adaylarının ayağına sağlık hizmeti götürüyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 6 Aralık 2026, 13:55</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/karsta-ebeler-anne-ve-bebek-sagligi-icin-karli-yollari-asiyor/4149455" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="abd ordusunda 65 yıl sonra ilk infaz: nidal hasan kurşuna dizilerek idam edildi abd yüksek mahkemesi&#x27;nin infazı durdurma yönündeki acil talebi reddetmesinin ardından, nidal hasan 5 aralık cumartesi günü kurşuna dizilerek idam edildi. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 6 Aralık 2026, 11:40</span>
+        </div>
+        <h3>ABD ordusunda 65 yıl sonra ilk infaz: Nidal Hasan kurşuna dizilerek idam edildi</h3>
+        <p>ABD Yüksek Mahkemesi&#x27;nin infazı durdurma yönündeki acil talebi reddetmesinin ardından, Nidal Hasan 5 Aralık Cumartesi günü kurşuna dizilerek idam edildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 6 Aralık 2026, 11:40</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ckjwjzdlvd05o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="abd&#x27;deki yunan lobisinde f35 telaşı abd başkanı donald trump’ın &quot;türkiye&#x27;ye f-35&#x27;leri vereceğiz&quot; mesajı yunanistan&#x27;ı telaşlandırdı; abd&#x27;deki yunan lobisi kongre üyelerine mektup gönderdi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 6 Aralık 2026, 15:14</span>
+        </div>
+        <h3>ABD&#x27;deki Yunan lobisinde F35 telaşı</h3>
+        <p>ABD Başkanı Donald Trump’ın &quot;Türkiye&#x27;ye F-35&#x27;leri vereceğiz&quot; mesajı Yunanistan&#x27;ı telaşlandırdı; ABD&#x27;deki Yunan lobisi Kongre üyelerine mektup gönderdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 6 Aralık 2026, 15:14</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/abddeki-yunan-lobisinde-f-35-telasi-965613.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">14 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="i̇ngiltere&#x27;ye botla geçmeye çalışırken ölen kız çocuğunun türk olduğu açıklandı i̇ngiliz polisi, i̇ngiltere ve fransa arasındaki manş denizi&#x27;ni botlarla geçmeye çalışan göçmenler arasında yer alan 11 yaşındaki bir türk kız çocuğunun yanı sıra iki erkeğin de hayatını kaybettiğini açıkladı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 6 Aralık 2026, 14:38</span>
+        </div>
+        <h3>İngiltere&#x27;ye botla geçmeye çalışırken ölen kız çocuğunun Türk olduğu açıklandı</h3>
+        <p>İngiliz polisi, İngiltere ve Fransa arasındaki Manş Denizi&#x27;ni botlarla geçmeye çalışan göçmenler arasında yer alan 11 yaşındaki bir Türk kız çocuğunun yanı sıra iki erkeğin de hayatını kaybettiğini açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 6 Aralık 2026, 14:38</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6x29rq4pnl1o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="türkiye&#x27;den halep&#x27;e kesintisiz elektrik enerji ve tabii kaynaklar bakanı alparslan bayraktar ile suriye enerji bakanı muhammed el-beşir&#x27;in katılımıyla halep&#x27;te düzenlenen törenle yeni iletim hattı devreye alındı. bakan bayraktar, 1 milyondan fazla hanenin ihtiyacını karşılayacak projeyle halep&#x27;te 7/24 kesintisiz elektrik sağlanacağını söyledi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 6 Aralık 2026, 16:20</span>
+        </div>
+        <h3>Türkiye&#x27;den Halep&#x27;e kesintisiz elektrik</h3>
+        <p>Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar ile Suriye Enerji Bakanı Muhammed el-Beşir&#x27;in katılımıyla Halep&#x27;te düzenlenen törenle yeni iletim hattı devreye alındı. Bakan Bayraktar, 1 milyondan fazla hanenin ihtiyacını karşılayacak projeyle Halep&#x27;te 7/24 kesintisiz elektrik sağlanacağını söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 6 Aralık 2026, 16:20</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/turkiyeden-halepe-kesintisiz-elektrik-965617.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="dışişleri bakanı fidan: gazze barış planı&#x27;nın tam anlamıyla uygulanmasını istiyoruz dışişleri bakanı hakan fidan, &quot;biz, gazze barış planı&#x27;nın tam anlamıyla uygulanmasını istiyoruz. herhangi bir tarafı kayırmayacak bir biçimde uygulanmalı. tarafsız olmalı, çok etkin bir biçimde uygulanmalı.&quot; dedi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 6 Aralık 2026, 14:20</span>
+        </div>
+        <h3>Dışişleri Bakanı Fidan: Gazze Barış Planı&#x27;nın tam anlamıyla uygulanmasını istiyoruz</h3>
+        <p>Dışişleri Bakanı Hakan Fidan, &quot;Biz, Gazze Barış Planı&#x27;nın tam anlamıyla uygulanmasını istiyoruz. Herhangi bir tarafı kayırmayacak bir biçimde uygulanmalı. Tarafsız olmalı, çok etkin bir biçimde uygulanmalı.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 6 Aralık 2026, 14:20</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-gazze-baris-planinin-tam-anlamiyla-uygulanmasini-istiyoruz/4149481" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="hakim ve savcıların enabız hesaplarına erişebileceği iddiasına yalanlama i̇letişim başkanlığı dezenformasyonla mücadele merkezi (dmm), bazı basın yayın organlarında ve sosyal medya mecralarında yer alan, “uyap ile e-nabız entegrasyonu sayesinde hakim ve savcıların vatandaşların tüm kişisel sağlık verilerine doğrudan ve sınırsız erişebileceği” yönündeki iddialar gerçeği yansıtmadığını açıkladı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 6 Aralık 2026, 16:05</span>
+        </div>
+        <h3>Hakim ve savcıların eNabız hesaplarına erişebileceği iddiasına yalanlama</h3>
+        <p>İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), bazı basın yayın organlarında ve sosyal medya mecralarında yer alan, “UYAP ile e-Nabız entegrasyonu sayesinde hakim ve savcıların vatandaşların tüm kişisel sağlık verilerine doğrudan ve sınırsız erişebileceği” yönündeki iddialar gerçeği yansıtmadığını açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 6 Aralık 2026, 16:05</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/hakim-ve-savcilarin-e-nabiz-hesaplarina-erisebilecegi-iddiasina-yalanlama-965616.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="dmm, &quot;hakim ve savcıların uyap üzerinden sağlık verilerine erişebileceği&quot; iddialarını yalanladı cumhurbaşkanlığı i̇letişim başkanlığı dezenformasyonla mücadele merkezi (dmm), uyap&#x27;ın e-nabız&#x27;la entegrasyonu sonucunda hakim ve savcıların, vatandaşların tüm kişisel sağlık verilerine erişebileceği iddialarını yalanladı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 6 Aralık 2026, 16:51</span>
+        </div>
+        <h3>DMM, &quot;hakim ve savcıların UYAP üzerinden sağlık verilerine erişebileceği&quot; iddialarını yalanladı</h3>
+        <p>Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), UYAP&#x27;ın e-Nabız&#x27;la entegrasyonu sonucunda hakim ve savcıların, vatandaşların tüm kişisel sağlık verilerine erişebileceği iddialarını yalanladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 6 Aralık 2026, 16:51</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/dmm-hakim-ve-savcilarin-uyap-uzerinden-saglik-verilerine-erisebilecegi-iddialarini-yalanladi/4149590" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="türkiye, pakistan&#x27;da dün meydana gelen terör saldırısını en güçlü biçimde kınadı dışişleri bakanlığı, pakistan&#x27;ın belucistan eyaletinde maden çalışanlarının kaldığı kampı hedef alan dünkü terör saldırısını en güçlü biçimde kınadı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 6 Aralık 2026, 16:31</span>
+        </div>
+        <h3>Türkiye, Pakistan&#x27;da dün meydana gelen terör saldırısını en güçlü biçimde kınadı</h3>
+        <p>Dışişleri Bakanlığı, Pakistan&#x27;ın Belucistan eyaletinde maden çalışanlarının kaldığı kampı hedef alan dünkü terör saldırısını en güçlü biçimde kınadı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 6 Aralık 2026, 16:31</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/turkiye-pakistanda-dun-meydana-gelen-teror-saldirisini-en-guclu-bicimde-kinadi/4149576" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ezidilerin kutsal mekânı &#x27;şeyh hevinda ziyareti&#x27; yeniden açıldı batman&#x27;da restore edilen ve ezidilerin kutsal mekânlarından biri olan tarihi şeyh hevinda ziyaretgahı yeniden ziyarete açıldı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 6 Aralık 2026, 12:42</span>
+        </div>
+        <h3>Ezidilerin kutsal mekânı &#x27;Şeyh Hevinda Ziyareti&#x27; yeniden açıldı</h3>
+        <p>Batman&#x27;da restore edilen ve Ezidilerin kutsal mekânlarından biri olan tarihi Şeyh Hevinda Ziyaretgahı yeniden ziyarete açıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 6 Aralık 2026, 12:42</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cm0qj3kv780yo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="meteoroloji uzmanından kritik uyarı: oldukça soğuk günler bizi bekliyor hava sıcaklıklarının mevsim normallerinin altında seyredeceği yeni haftada yurt genelinde dondurucu soğuklar bekleniyor. haftanın ilk gününde i̇stanbul ve ankara&#x27;da yer yer kar görülecek. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 6 Aralık 2026, 15:17</span>
+        </div>
+        <h3>Meteoroloji uzmanından kritik uyarı: Oldukça soğuk günler bizi bekliyor</h3>
+        <p>Hava sıcaklıklarının mevsim normallerinin altında seyredeceği yeni haftada yurt genelinde dondurucu soğuklar bekleniyor. Haftanın ilk gününde İstanbul ve Ankara&#x27;da yer yer kar görülecek.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 6 Aralık 2026, 15:17</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/meteoroloji-uzmanindan-kritik-uyari-oldukca-soguk-gunler-bizi-bekliyor-965612.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="60 saniyede bugün (06 aralık 2026) türkiye ve dünya gündeminin 60 saniyelik özeti. ajet’in katkılarıyla... genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 6 Aralık 2026, 15:52</span>
+        </div>
+        <h3>60 saniyede bugün (06 Aralık 2026)</h3>
+        <p>Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet’in katkılarıyla...</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 6 Aralık 2026, 15:52</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-06-aralik-2026/4149542" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kars&#x27;ta atlı kızakçılar mesaiye başladı türkiye&#x27;nin önemli kış turizm merkezlerinden sarıkamış kayak merkezi&#x27;nde karın ardından atlı kızakçılar mesaiye başladı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 6 Aralık 2026, 16:13</span>
+        </div>
+        <h3>Kars&#x27;ta atlı kızakçılar mesaiye başladı</h3>
+        <p>Türkiye&#x27;nin önemli kış turizm merkezlerinden Sarıkamış Kayak Merkezi&#x27;nde karın ardından atlı kızakçılar mesaiye başladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 6 Aralık 2026, 16:13</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/karsta-atli-kizakcilar-mesaiye-basladi/4149561" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="soğuk ve yağışlı hava bu hafta da etkisini sürdürecek türkiye genelinde etkili olan soğuk ve yağışlı havanın bu hafta da etkisini sürdürmesi, haftanın ilk gününde i̇stanbul ve ankara&#x27;da yer yer kar yağışının görülmesi bekleniyor. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 6 Aralık 2026, 14:46</span>
+        </div>
+        <h3>Soğuk ve yağışlı hava bu hafta da etkisini sürdürecek</h3>
+        <p>Türkiye genelinde etkili olan soğuk ve yağışlı havanın bu hafta da etkisini sürdürmesi, haftanın ilk gününde İstanbul ve Ankara&#x27;da yer yer kar yağışının görülmesi bekleniyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 6 Aralık 2026, 14:46</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/soguk-ve-yagisli-hava-bu-hafta-da-etkisini-surdurecek/4149496" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="erciyes kayak merkezi kış sezonuna hazır kayseri büyükşehir belediye başkanı memduh büyükkılıç, erciyes kayak merkezi&#x27;nin kış sezonuna hazır olduğunu bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 6 Aralık 2026, 14:25</span>
+        </div>
+        <h3>Erciyes Kayak Merkezi kış sezonuna hazır</h3>
+        <p>Kayseri Büyükşehir Belediye Başkanı Memduh Büyükkılıç, Erciyes Kayak Merkezi&#x27;nin kış sezonuna hazır olduğunu bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 6 Aralık 2026, 14:25</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/erciyes-kayak-merkezi-kis-sezonuna-hazir/4149485" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ak parti&#x27;li yenişehirlioğlu&#x27;nun &quot;hünkarım&quot; romanı malaycaya çevrildi ak parti grup başkanvekili bahadır yenişehirlioğlu&#x27;nun tahsin paşa&#x27;yı konu alan &quot;hünkarım&quot; romanı, güneydoğu asya&#x27;da konuşulan &quot;malayca&quot; diline çevrildi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 6 Aralık 2026, 13:57</span>
+        </div>
+        <h3>AK Parti&#x27;li Yenişehirlioğlu&#x27;nun &quot;Hünkarım&quot; romanı Malaycaya çevrildi</h3>
+        <p>AK Parti Grup Başkanvekili Bahadır Yenişehirlioğlu&#x27;nun Tahsin Paşa&#x27;yı konu alan &quot;Hünkarım&quot; romanı, Güneydoğu Asya&#x27;da konuşulan &quot;Malayca&quot; diline çevrildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 6 Aralık 2026, 13:57</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ak-partili-yenisehirlioglunun-hunkarim-romani-malaycaya-cevrildi/4149456" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇zmir&#x27;de yoldan çıkan belediye otobüsünün yokuştan aşağı kayması güvenlik kamerasında i̇zmir&#x27;in çiğli ilçesinde yoldan çıkan belediye otobüsünün yokuştan aşağı kayması sonucu 2 kişi yaralandı, park halindeki 3 araçta hasar oluştu. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 6 Aralık 2026, 13:41</span>
+        </div>
+        <h3>İzmir&#x27;de yoldan çıkan belediye otobüsünün yokuştan aşağı kayması güvenlik kamerasında</h3>
+        <p>İzmir&#x27;in Çiğli ilçesinde yoldan çıkan belediye otobüsünün yokuştan aşağı kayması sonucu 2 kişi yaralandı, park halindeki 3 araçta hasar oluştu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 6 Aralık 2026, 13:41</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/izmirde-yoldan-cikan-belediye-otobusunun-yokustan-asagi-kaymasi-guvenlik-kamerasinda-/4149444" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="yunanistan siber saldırıların hedefinde: vergi sistemine sızdılar yunanistan son günlerde peş peşe yapılan siber saldırıların hedefi haline geldi. son saldırı devletin bilgi sistemleri ve dijital hizmet alt yapısını hedef aldı. yunan basınında, vergi hesaplarına ait bilgilerin ele geçirildiği iddiaları yer alıyor. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 6 Aralık 2026, 16:50</span>
+        </div>
+        <h3>Yunanistan siber saldırıların hedefinde: Vergi sistemine sızdılar</h3>
+        <p>Yunanistan son günlerde peş peşe yapılan siber saldırıların hedefi haline geldi. Son saldırı devletin bilgi sistemleri ve dijital hizmet alt yapısını hedef aldı. Yunan basınında, vergi hesaplarına ait bilgilerin ele geçirildiği iddiaları yer alıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 6 Aralık 2026, 16:50</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/yunanistan-siber-saldirilarin-hedefinde-vergi-sistemine-sizdilar-965620.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
