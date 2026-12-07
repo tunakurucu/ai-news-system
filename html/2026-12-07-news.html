@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">7 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">7 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 30</span><span class="stat-item"><strong>dünya</strong> 5</span><span class="stat-item"><strong>ekonomi</strong> 6</span><span class="stat-item"><strong>genel</strong> 18</span><span class="stat-item"><strong>gümrük</strong> 1</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">DÜNYA</span>
+        </div>
+        <h3>Netanyahusuz yeni hükümet açıklamasına İsrailliler ne diyor?</h3>
+        <p>İsrail&#x27;de Yashar Partisi lideri Gadi Eisenkot&#x27;un yeni bir hükümet kurmak için yeterliliğe sahip olduğunu açıklaması dünya diplomasisini de hareketlendirdi. İsrail Dışişleri Bakanlığı, ülkedeki hükümet değişiklinin kendileri için bir fark yaratmadığını söyledi. Bakanlık &quot;iç çekişmeleri bizi ilgilendirmiyor&quot; dedi.</p>
+        <div class="card-footer">
+            <span class="source">BBC Türkçe · 7 Aralık 2026, 15:01</span>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c6d71j43pgjwo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 6 Aralık 2026, 16:19</span>
+            </div>
+            <h3>Kavala&#x27;nın avukatlarından HSK&#x27;ya suç duyurusu, Adalet Bakanlığı&#x27;na kanun yararına bozma başvurusu</h3>
+            <p>Osman Kavala&#x27;nın avukatları, Avrupa İnsan Hakları Mahkemesi (AİHM) kararına rağmen yargılamanın yenilenmesi ve tahliye taleplerini reddeden mahkemelerin başkan ve üyeleri hakkında HSK&#x27;ya şikâyet ve suç duyurusunda bulundu. Avukatlar ayrıca Adalet Bakanlığı&#x27;na kanun yararına bozma başvurusu yaptı.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cxnv46v0n2jzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">TRT Haber · 7 Aralık 2026, 16:58</span>
+            </div>
+            <h3>Türk Üniversiteler Birliğinin 9. Genel Kurulu İstanbul&#x27;da yapıldı</h3>
+            <p>AK Parti Genel Başkan Yardımcısı ve Türk Devletleri ile İlişkiler Başkanı Kürşad Zorlu, &quot;Türkiye olarak, Cumhurbaşkanımızın liderliğinde başardığımız savunma sanayi hamlesi, bütün Türk dünyası için bir kazanım, bir gurur kaynağı olarak tarihe geçmiştir” dedi.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/turk-dunyasi/turk-universiteler-birliginin-9-genel-kurulu-istanbulda-yapildi-965731.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 7 Aralık 2026, 15:20</span>
+            </div>
+            <h3>Kıbrıs&#x27;ın kuzeyindeki seçimde Sıla Usar İncirli liderliğindeki CTP zafer ilan etti</h3>
+            <p>Kıbrıs&#x27;ın kuzeyinde yapılan genel seçimlerde ana muhalefet Cumhuriyetçi Türk Partisi (CTP) %40&#x27;tan fazla oy olarak birinci parti oldu. İktidardaki Ulusal Birlik Partisi ise (UBP) muhalefete geçti. CTP, tek başına iktidar olmak için gerekli koltuk sayısına ulaşamadı. Bu durumda koalisyon hükümeti kurulması bekleniyor.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/ck8dvley4dj2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">TRT Haber · 7 Aralık 2026, 18:03</span>
+            </div>
+            <h3>Cumhurbaşkanı Erdoğan: Türkiye&#x27;yi hayal dahi edilemeyecek bir konuma ulaştırdık</h3>
+            <p>Savunma sanayii olmak üzere askeri alanda güçlü ve caydırıcı olmanın tercihten öte bir zorunluluk olduğunu söyleyen Cumhurbaşkanı Erdoğan, &quot;Büyük uğraşlar, mücadeleler, fedakarlıklar neticesinde Türkiye&#x27;yi bundan 24 sene önce hayal dahi edilemeyecek bir konuma ulaştırdık&quot; açıklamasını yaptı.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-hayal-dahi-edilemeyecek-bir-konuma-ulastirdik-965734.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">5 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="netanyahusuz yeni hükümet açıklamasına i̇srailliler ne diyor? i̇srail&#x27;de yashar partisi lideri gadi eisenkot&#x27;un yeni bir hükümet kurmak için yeterliliğe sahip olduğunu açıklaması dünya diplomasisini de hareketlendirdi. i̇srail dışişleri bakanlığı, ülkedeki hükümet değişiklinin kendileri için bir fark yaratmadığını söyledi. bakanlık &quot;iç çekişmeleri bizi ilgilendirmiyor&quot; dedi. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 7 Aralık 2026, 15:01</span>
+        </div>
+        <h3>Netanyahusuz yeni hükümet açıklamasına İsrailliler ne diyor?</h3>
+        <p>İsrail&#x27;de Yashar Partisi lideri Gadi Eisenkot&#x27;un yeni bir hükümet kurmak için yeterliliğe sahip olduğunu açıklaması dünya diplomasisini de hareketlendirdi. İsrail Dışişleri Bakanlığı, ülkedeki hükümet değişiklinin kendileri için bir fark yaratmadığını söyledi. Bakanlık &quot;iç çekişmeleri bizi ilgilendirmiyor&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 7 Aralık 2026, 15:01</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6d71j43pgjwo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kavala&#x27;nın avukatlarından hsk&#x27;ya suç duyurusu, adalet bakanlığı&#x27;na kanun yararına bozma başvurusu osman kavala&#x27;nın avukatları, avrupa i̇nsan hakları mahkemesi (ai̇hm) kararına rağmen yargılamanın yenilenmesi ve tahliye taleplerini reddeden mahkemelerin başkan ve üyeleri hakkında hsk&#x27;ya şikâyet ve suç duyurusunda bulundu. avukatlar ayrıca adalet bakanlığı&#x27;na kanun yararına bozma başvurusu yaptı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 6 Aralık 2026, 16:19</span>
+        </div>
+        <h3>Kavala&#x27;nın avukatlarından HSK&#x27;ya suç duyurusu, Adalet Bakanlığı&#x27;na kanun yararına bozma başvurusu</h3>
+        <p>Osman Kavala&#x27;nın avukatları, Avrupa İnsan Hakları Mahkemesi (AİHM) kararına rağmen yargılamanın yenilenmesi ve tahliye taleplerini reddeden mahkemelerin başkan ve üyeleri hakkında HSK&#x27;ya şikâyet ve suç duyurusunda bulundu. Avukatlar ayrıca Adalet Bakanlığı&#x27;na kanun yararına bozma başvurusu yaptı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 6 Aralık 2026, 16:19</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cxnv46v0n2jzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kıbrıs&#x27;ın kuzeyindeki seçimde sıla usar i̇ncirli liderliğindeki ctp zafer ilan etti kıbrıs&#x27;ın kuzeyinde yapılan genel seçimlerde ana muhalefet cumhuriyetçi türk partisi (ctp) %40&#x27;tan fazla oy olarak birinci parti oldu. i̇ktidardaki ulusal birlik partisi ise (ubp) muhalefete geçti. ctp, tek başına iktidar olmak için gerekli koltuk sayısına ulaşamadı. bu durumda koalisyon hükümeti kurulması bekleniyor. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 7 Aralık 2026, 15:20</span>
+        </div>
+        <h3>Kıbrıs&#x27;ın kuzeyindeki seçimde Sıla Usar İncirli liderliğindeki CTP zafer ilan etti</h3>
+        <p>Kıbrıs&#x27;ın kuzeyinde yapılan genel seçimlerde ana muhalefet Cumhuriyetçi Türk Partisi (CTP) %40&#x27;tan fazla oy olarak birinci parti oldu. İktidardaki Ulusal Birlik Partisi ise (UBP) muhalefete geçti. CTP, tek başına iktidar olmak için gerekli koltuk sayısına ulaşamadı. Bu durumda koalisyon hükümeti kurulması bekleniyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 7 Aralık 2026, 15:20</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ck8dvley4dj2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="öğrenci affı başvurularında son gün 9 aralık yükseköğretim kurulu (yök), çeşitli nedenlerle öğrencilik hakkını kaybeden ve aftan yararlanmak isteyenler için başvuru süresinin 9 aralık&#x27;ta sona ereceği uyarısında bulundu. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 7 Aralık 2026, 17:18</span>
+        </div>
+        <h3>Öğrenci affı başvurularında son gün 9 Aralık</h3>
+        <p>Yükseköğretim Kurulu (YÖK), çeşitli nedenlerle öğrencilik hakkını kaybeden ve aftan yararlanmak isteyenler için başvuru süresinin 9 Aralık&#x27;ta sona ereceği uyarısında bulundu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 7 Aralık 2026, 17:18</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/egitim/ogrenci-affi-basvurularinda-son-gun-9-aralik-965732.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="öğrenci affı için başvurular 9 aralık&#x27;ta sona eriyor yükseköğretim kurulu (yök), çeşitli nedenlerle öğrencilik hakkını kaybeden ve aftan yararlanmak isteyenler için başvuru süresinin 9 aralık&#x27;ta sona ereceği uyarısında bulundu. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 7 Aralık 2026, 17:12</span>
+        </div>
+        <h3>Öğrenci affı için başvurular 9 Aralık&#x27;ta sona eriyor</h3>
+        <p>Yükseköğretim Kurulu (YÖK), çeşitli nedenlerle öğrencilik hakkını kaybeden ve aftan yararlanmak isteyenler için başvuru süresinin 9 Aralık&#x27;ta sona ereceği uyarısında bulundu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 7 Aralık 2026, 17:12</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ogrenci-affi-icin-basvurular-9-aralikta-sona-eriyor/4150629" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">6 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="türk üniversiteler birliğinin 9. genel kurulu i̇stanbul&#x27;da yapıldı ak parti genel başkan yardımcısı ve türk devletleri ile i̇lişkiler başkanı kürşad zorlu, &quot;türkiye olarak, cumhurbaşkanımızın liderliğinde başardığımız savunma sanayi hamlesi, bütün türk dünyası için bir kazanım, bir gurur kaynağı olarak tarihe geçmiştir” dedi. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 7 Aralık 2026, 16:58</span>
+        </div>
+        <h3>Türk Üniversiteler Birliğinin 9. Genel Kurulu İstanbul&#x27;da yapıldı</h3>
+        <p>AK Parti Genel Başkan Yardımcısı ve Türk Devletleri ile İlişkiler Başkanı Kürşad Zorlu, &quot;Türkiye olarak, Cumhurbaşkanımızın liderliğinde başardığımız savunma sanayi hamlesi, bütün Türk dünyası için bir kazanım, bir gurur kaynağı olarak tarihe geçmiştir” dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 7 Aralık 2026, 16:58</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turk-dunyasi/turk-universiteler-birliginin-9-genel-kurulu-istanbulda-yapildi-965731.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı erdoğan: türkiye&#x27;yi hayal dahi edilemeyecek bir konuma ulaştırdık savunma sanayii olmak üzere askeri alanda güçlü ve caydırıcı olmanın tercihten öte bir zorunluluk olduğunu söyleyen cumhurbaşkanı erdoğan, &quot;büyük uğraşlar, mücadeleler, fedakarlıklar neticesinde türkiye&#x27;yi bundan 24 sene önce hayal dahi edilemeyecek bir konuma ulaştırdık&quot; açıklamasını yaptı. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 7 Aralık 2026, 18:03</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan: Türkiye&#x27;yi hayal dahi edilemeyecek bir konuma ulaştırdık</h3>
+        <p>Savunma sanayii olmak üzere askeri alanda güçlü ve caydırıcı olmanın tercihten öte bir zorunluluk olduğunu söyleyen Cumhurbaşkanı Erdoğan, &quot;Büyük uğraşlar, mücadeleler, fedakarlıklar neticesinde Türkiye&#x27;yi bundan 24 sene önce hayal dahi edilemeyecek bir konuma ulaştırdık&quot; açıklamasını yaptı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 7 Aralık 2026, 18:03</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-hayal-dahi-edilemeyecek-bir-konuma-ulastirdik-965734.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="türk pilotun ilk eurofighter uçuşu milli savunma bakanlığı (msb), i̇ngiltere&#x27;de eurofighter typhoon eğitimi alan türk pilotunun ilk yalnız uçuşunu başarıyla gerçekleştirdiğini açıkladı. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 7 Aralık 2026, 16:28</span>
+        </div>
+        <h3>Türk pilotun ilk Eurofighter uçuşu</h3>
+        <p>Milli Savunma Bakanlığı (MSB), İngiltere&#x27;de Eurofighter Typhoon eğitimi alan Türk pilotunun ilk yalnız uçuşunu başarıyla gerçekleştirdiğini açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 7 Aralık 2026, 16:28</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/turk-pilotun-ilk-eurofighter-ucusu-965729.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ak parti genel başkan yardımcısı zorlu: türk devletleriyle dış ticarette hedefimiz 60 milyar dolar ak parti genel başkan yardımcısı zorlu, türkiye&#x27;nin türk devletleriyle dış ticaretinde 60 milyar dolarlık hedefin yüzde 40&#x27;ının gerçekleştiğini belirterek orta vadede bu hedefe rahatlıkla ulaşabileceklerine inandıklarını söyledi. ekonomi anadolu ajansı" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">Anadolu Ajansı · 7 Aralık 2026, 18:00</span>
+        </div>
+        <h3>AK Parti Genel Başkan Yardımcısı Zorlu: Türk devletleriyle dış ticarette hedefimiz 60 milyar dolar</h3>
+        <p>AK Parti Genel Başkan Yardımcısı Zorlu, Türkiye&#x27;nin Türk devletleriyle dış ticaretinde 60 milyar dolarlık hedefin yüzde 40&#x27;ının gerçekleştiğini belirterek orta vadede bu hedefe rahatlıkla ulaşabileceklerine inandıklarını söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 7 Aralık 2026, 18:00</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-turk-devletleriyle-dis-ticarette-hedefimiz-60-milyar-dolar/4150690" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="eurofighter typhoon eğitimine devam eden türk pilot, ilk yalnız uçuşunu başarıyla tamamladı milli savunma bakanlığı (msb), birleşik krallık&#x27;ta eurofighter typhoon eğitimine devam eden türk pilotun ilk yalnız uçuşunu başarıyla tamamladığını bildirdi. ekonomi anadolu ajansı" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">Anadolu Ajansı · 7 Aralık 2026, 16:48</span>
+        </div>
+        <h3>Eurofighter Typhoon eğitimine devam eden Türk pilot, ilk yalnız uçuşunu başarıyla tamamladı</h3>
+        <p>Milli Savunma Bakanlığı (MSB), Birleşik Krallık&#x27;ta Eurofighter Typhoon eğitimine devam eden Türk pilotun ilk yalnız uçuşunu başarıyla tamamladığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 7 Aralık 2026, 16:48</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/eurofighter-typhoon-egitimine-devam-eden-turk-pilot-ilk-yalniz-ucusunu-basariyla-tamamladi/4150596" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı erdoğan: yerli üretime öncelik vererek ülkemizin caydırıcılık kapasitesini ileriye taşımakta kararlıyız cumhurbaşkanı erdoğan, &quot;önümüzdeki dönemde daha bütüncül bir yaklaşımla yerli üretime öncelik vererek ülkemizin caydırıcılık kapasitesini ileriye taşımakta kararlıyız.&quot; dedi. ekonomi anadolu ajansı" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">Anadolu Ajansı · 7 Aralık 2026, 17:20</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan: Yerli üretime öncelik vererek ülkemizin caydırıcılık kapasitesini ileriye taşımakta kararlıyız</h3>
+        <p>Cumhurbaşkanı Erdoğan, &quot;Önümüzdeki dönemde daha bütüncül bir yaklaşımla yerli üretime öncelik vererek ülkemizin caydırıcılık kapasitesini ileriye taşımakta kararlıyız.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 7 Aralık 2026, 17:20</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-yerli-uretime-oncelik-vererek-ulkemizin-caydiricilik-kapasitesini-ileriye-tasimakta-kararliyiz/4150642" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">18 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="filistin&#x27;den gazze&#x27;de kış şartlarının ağırlaşması uyarısı ve konteyner ev talebi filistin dışişleri bakanı varsen ağabekyan, soğuk hava koşullarının şiddetlenmesi ve yerinden edilenlerin çadırlarının su altında kalmasıyla gazze şeridi&#x27;ndeki insani durumun giderek kötüleştiği uyarısında bulunarak sınır kapılarının açılmasını, bölgeye konteyner evler (karavanlar) ve insani yardımların engelsiz şekilde sokulmasını talep etti. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 7 Aralık 2026, 16:33</span>
+        </div>
+        <h3>Filistin&#x27;den Gazze&#x27;de kış şartlarının ağırlaşması uyarısı ve konteyner ev talebi</h3>
+        <p>Filistin Dışişleri Bakanı Varsen Ağabekyan, soğuk hava koşullarının şiddetlenmesi ve yerinden edilenlerin çadırlarının su altında kalmasıyla Gazze Şeridi&#x27;ndeki insani durumun giderek kötüleştiği uyarısında bulunarak sınır kapılarının açılmasını, bölgeye konteyner evler (karavanlar) ve insani yardımların engelsiz şekilde sokulmasını talep etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 7 Aralık 2026, 16:33</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/filistinden-gazzede-kis-sartlarinin-agirlasmasi-uyarisi-ve-konteyner-ev-talebi-965730.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇srail&#x27;de gadi eisenkot koalisyonunu genişletmeye çalışıyor i̇srail&#x27;de yashar partisi lideri gadi eisenkot, parlamentoda yapılacak kritik güven oylaması öncesinde koalisyon hükümetini genişletmeye çalışıyor. oylamanın 14 aralık tarihine kadar gerçekleştirilmesi gerekiyor. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 7 Aralık 2026, 18:58</span>
+        </div>
+        <h3>İsrail&#x27;de Gadi Eisenkot koalisyonunu genişletmeye çalışıyor</h3>
+        <p>İsrail&#x27;de Yashar Partisi lideri Gadi Eisenkot, parlamentoda yapılacak kritik güven oylaması öncesinde koalisyon hükümetini genişletmeye çalışıyor. Oylamanın 14 Aralık tarihine kadar gerçekleştirilmesi gerekiyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 7 Aralık 2026, 18:58</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cw772mjmmn1ro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="konya&#x27;daki bakımevinde oğlunu kaybeden baba: &#x27;evladımı boynundan bağlamışlar&#x27; konya&#x27;nın akşehir ilçesinde bulunan özel bir bakımevinde 16 yaşındaki umut erol&#x27;un ölümüyle ilgili soruşturma başlatıldı. erol&#x27;un babası bbc türkçe&#x27;ye yaptığı açıklamada oğlunun boynundan bağlandığını söyledi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 7 Aralık 2026, 13:04</span>
+        </div>
+        <h3>Konya&#x27;daki bakımevinde oğlunu kaybeden baba: &#x27;Evladımı boynundan bağlamışlar&#x27;</h3>
+        <p>Konya&#x27;nın Akşehir ilçesinde bulunan özel bir bakımevinde 16 yaşındaki Umut Erol&#x27;un ölümüyle ilgili soruşturma başlatıldı. Erol&#x27;un babası BBC Türkçe&#x27;ye yaptığı açıklamada oğlunun boynundan bağlandığını söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 7 Aralık 2026, 13:04</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cm2kl3n305xlo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="&#x27;oscar&#x27;ın habercisi&#x27; altın küre adayları açıklandı: the odyssey&#x27;e dokuz adaylık christopher nolan&#x27;ın gişe rekortmeni filmi &quot;the odyssey&quot;, altın küre ödülleri&#x27;nde dokuz dalda aday gösterildi. böylece film mart ayındaki oscar töreni öncesinde iddialı bir konuma geldi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 7 Aralık 2026, 17:45</span>
+        </div>
+        <h3>&#x27;Oscar&#x27;ın habercisi&#x27; Altın Küre adayları açıklandı: The Odyssey&#x27;e dokuz adaylık</h3>
+        <p>Christopher Nolan&#x27;ın gişe rekortmeni filmi &quot;The Odyssey&quot;, Altın Küre Ödülleri&#x27;nde dokuz dalda aday gösterildi. Böylece film Mart ayındaki Oscar töreni öncesinde iddialı bir konuma geldi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 7 Aralık 2026, 17:45</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6792jrg718qo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="harry potter&#x27;ın dizi versiyonu film serisinden nasıl farklılaşıyor? i̇lk harry potter filminden çeyrek asır ve ilk kitabın yayınlanmasından neredeyse 30 yıl sonra, dünyanın en ünlü büyücüsünün hikayesi yeniden anlatılıyor. jk rowling&#x27;in yedi öyküsünün her biri, felsefe taşı ile başlayarak televizyon dizisine dönüştürülüyor. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 7 Aralık 2026, 13:53</span>
+        </div>
+        <h3>Harry Potter&#x27;ın dizi versiyonu film serisinden nasıl farklılaşıyor?</h3>
+        <p>İlk Harry Potter filminden çeyrek asır ve ilk kitabın yayınlanmasından neredeyse 30 yıl sonra, dünyanın en ünlü büyücüsünün hikayesi yeniden anlatılıyor. JK Rowling&#x27;in yedi öyküsünün her biri, Felsefe Taşı ile başlayarak televizyon dizisine dönüştürülüyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 7 Aralık 2026, 13:53</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cm8x0711p9pxo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="türkiye genelinde 11 ilde; i̇stanbul&#x27;da üç ilçede eğitime ara verildi i̇çişleri bakanı mustafa çiftçi, türkiye genelinde etkili olan hava koşulları nedeniyle 11 ilin tamamında ve 19 ilin çeşitli ilçelerinde 7 aralık pazartesi günü eğitime ara verildiğini açıkladı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 7 Aralık 2026, 14:55</span>
+        </div>
+        <h3>Türkiye genelinde 11 ilde; İstanbul&#x27;da üç ilçede eğitime ara verildi</h3>
+        <p>İçişleri Bakanı Mustafa Çiftçi, Türkiye genelinde etkili olan hava koşulları nedeniyle 11 ilin tamamında ve 19 ilin çeşitli ilçelerinde 7 Aralık Pazartesi günü eğitime ara verildiğini açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 7 Aralık 2026, 14:55</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqwy4d9x1ewro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="gazze&#x27;deki sivil savunma: çadırlardaki yüz binlerce kişinin hayatı tehlike altında gazze&#x27;deki sivil savunma müdürlüğü, alçak basınç dalgalarının etkisi altındaki gazze şeridi&#x27;nde sağanak, rüzgar ve soğuğa karşı koruma sağlayamayan yıpranmış çadırlardaki yüz binlerce filistinlinin hayatının tehlike altında olduğu uyarısında bulundu. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 7 Aralık 2026, 17:51</span>
+        </div>
+        <h3>Gazze&#x27;deki Sivil Savunma: Çadırlardaki yüz binlerce kişinin hayatı tehlike altında</h3>
+        <p>Gazze&#x27;deki Sivil Savunma Müdürlüğü, alçak basınç dalgalarının etkisi altındaki Gazze Şeridi&#x27;nde sağanak, rüzgar ve soğuğa karşı koruma sağlayamayan yıpranmış çadırlardaki yüz binlerce Filistinlinin hayatının tehlike altında olduğu uyarısında bulundu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 7 Aralık 2026, 17:51</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/gazzedeki-sivil-savunma-cadirlardaki-yuz-binlerce-kisinin-hayati-tehlike-altinda-965735.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇ngiltere&#x27;de çocukların sosyal medya hesapları, diğer kullanıcıların arkadaş listelerinde görünmeyecek i̇ngiltere&#x27;de facebook ve instagram kullanan 13-17 yaş arası çocukların hesapları, diğer kullanıcılara arkadaş olarak önerilmeyecek, çocuk hesapları bağlantılı oldukları kişilerin arkadaş listelerinde görüntülenmeyecek ve diğer kullanıcılar çocukların takip listelerine ulaşamayacak. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 7 Aralık 2026, 17:32</span>
+        </div>
+        <h3>İngiltere&#x27;de çocukların sosyal medya hesapları, diğer kullanıcıların arkadaş listelerinde görünmeyecek</h3>
+        <p>İngiltere&#x27;de Facebook ve Instagram kullanan 13-17 yaş arası çocukların hesapları, diğer kullanıcılara arkadaş olarak önerilmeyecek, çocuk hesapları bağlantılı oldukları kişilerin arkadaş listelerinde görüntülenmeyecek ve diğer kullanıcılar çocukların takip listelerine ulaşamayacak.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 7 Aralık 2026, 17:32</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/ingilterede-cocuklarin-sosyal-medya-hesaplari-diger-kullanicilarin-arkadas-listelerinde-gorunmeyecek-965733.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tdt genel sekreteri azimov, türk dünyasında akademik hareketliliği artırmayı hedeflediklerini söyledi türk devletleri teşkilatı (tdt) genel sekreteri mirvahid azimov, türk dünyasında öğrenci ve akademisyen hareketliliğini sağlayan orhun değişim programı&#x27;ndaki katılımcı sayısını 10 bine çıkarmayı hedeflediklerini bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 7 Aralık 2026, 18:02</span>
+        </div>
+        <h3>TDT Genel Sekreteri Azimov, Türk dünyasında akademik hareketliliği artırmayı hedeflediklerini söyledi</h3>
+        <p>Türk Devletleri Teşkilatı (TDT) Genel Sekreteri Mirvahid Azimov, Türk dünyasında öğrenci ve akademisyen hareketliliğini sağlayan Orhun Değişim Programı&#x27;ndaki katılımcı sayısını 10 bine çıkarmayı hedeflediklerini bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 7 Aralık 2026, 18:02</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/tdt-genel-sekreteri-azimov-turk-dunyasinda-akademik-hareketliligi-artirmayi-hedeflediklerini-soyledi/4150692" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanlığı kabinesi toplandı cumhurbaşkanlığı kabinesi, cumhurbaşkanı recep tayyip erdoğan başkanlığında toplandı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 7 Aralık 2026, 16:11</span>
+        </div>
+        <h3>Cumhurbaşkanlığı Kabinesi toplandı</h3>
+        <p>Cumhurbaşkanlığı Kabinesi, Cumhurbaşkanı Recep Tayyip Erdoğan başkanlığında toplandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 7 Aralık 2026, 16:11</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-kabinesi-toplandi/4150538" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇ran&#x27;da başörtü koşuluyla kadınlara motosiklet ehliyeti hakkı i̇ran&#x27;da kadınların başörtüsü kuralına uyması ve belirlenen motor hacminde araç kullanması durumunda motor ehliyeti almasına izin verildi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 7 Aralık 2026, 12:10</span>
+        </div>
+        <h3>İran&#x27;da başörtü koşuluyla kadınlara motosiklet ehliyeti hakkı</h3>
+        <p>İran&#x27;da kadınların başörtüsü kuralına uyması ve belirlenen motor hacminde araç kullanması durumunda motor ehliyeti almasına izin verildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 7 Aralık 2026, 12:10</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ckjwj8778x3vo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="anayasa mahkemesi&#x27;nde yeni başkan 9 aralık&#x27;ta belirlenecek anayasa mahkemesi&#x27;nde (aym) başkan kadir özkaya&#x27;nın görev süresinin dolacak olması nedeniyle yeni başkanın belirleneceği seçim 9 aralık çarşamba günü yapılacak. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 7 Aralık 2026, 10:53</span>
+        </div>
+        <h3>Anayasa Mahkemesi&#x27;nde yeni başkan 9 Aralık&#x27;ta belirlenecek</h3>
+        <p>Anayasa Mahkemesi&#x27;nde (AYM) Başkan Kadir Özkaya&#x27;nın görev süresinin dolacak olması nedeniyle yeni başkanın belirleneceği seçim 9 Aralık Çarşamba günü yapılacak.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 7 Aralık 2026, 10:53</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/crd93kgqgjpvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="birçok ilde eğitime kar molası yoğun kar yağışı ve soğuk hava nedeniyle birçok ilde eğitim öğretime yarın ara verildi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 7 Aralık 2026, 19:23</span>
+        </div>
+        <h3>Birçok ilde eğitime kar molası</h3>
+        <p>Yoğun kar yağışı ve soğuk hava nedeniyle birçok ilde eğitim öğretime yarın ara verildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 7 Aralık 2026, 19:23</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-molasi-965737.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇ran ordusu: hürmüz boğazının doğusunda mayına çarpan petrol tankeri alev aldı i̇ran ordusu, hürmüz boğazı&#x27;nın doğusunda izin verilmeyen bölgede ilerleyen bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 7 Aralık 2026, 18:23</span>
+        </div>
+        <h3>İran ordusu: Hürmüz Boğazının doğusunda mayına çarpan petrol tankeri alev aldı</h3>
+        <p>İran ordusu, Hürmüz Boğazı&#x27;nın doğusunda izin verilmeyen bölgede ilerleyen bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 7 Aralık 2026, 18:23</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-petrol-tankeri-alev-aldi-965736.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="polatlı&#x27;da 53 bin 400 sentetik uyuşturucu ele geçirildi ankara&#x27;nın polatlı ilçesinde düzenlenen uyuşturucu operasyonunda 53 bin 400 sentetik ecza maddesi ele geçirildi, 2 şüpheli tutuklandı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 7 Aralık 2026, 16:17</span>
+        </div>
+        <h3>Polatlı&#x27;da 53 bin 400 sentetik uyuşturucu ele geçirildi</h3>
+        <p>Ankara&#x27;nın Polatlı ilçesinde düzenlenen uyuşturucu operasyonunda 53 bin 400 sentetik ecza maddesi ele geçirildi, 2 şüpheli tutuklandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 7 Aralık 2026, 16:17</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/polatlida-53-bin-400-sentetik-uyusturucu-ele-gecirildi-965728.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="üç ilde eğitime kar engeli ardahan genelinde, ordu&#x27;nun 18 ve bingöl&#x27;ün 2 ilçesinde kar yağışı ve olumsuz hava koşulları nedeniyle eğitime bir gün ara verildi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 7 Aralık 2026, 18:40</span>
+        </div>
+        <h3>Üç ilde eğitime kar engeli</h3>
+        <p>Ardahan genelinde, Ordu&#x27;nun 18 ve Bingöl&#x27;ün 2 ilçesinde kar yağışı ve olumsuz hava koşulları nedeniyle eğitime bir gün ara verildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 7 Aralık 2026, 18:40</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/uc-ilde-egitime-kar-engeli/4150741" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="60 saniyede bugün (07 aralık 2026) türkiye ve dünya gündeminin 60 saniyelik özeti. ajet’in katkılarıyla... genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 7 Aralık 2026, 15:14</span>
+        </div>
+        <h3>60 saniyede bugün (07 Aralık 2026)</h3>
+        <p>Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet’in katkılarıyla...</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 7 Aralık 2026, 15:14</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-07-aralik-2026/4150469" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="çanakkale boğazı&#x27;nda petrol kaynaklı kirliliğe ilişkin temizlik çalışması yapılıyor çanakkale&#x27;nin lapseki ilçesinde meydana gelen gemi arızası sonrası denizde yaşanan petrol kaynaklı kirlilik nedeniyle temizlik çalışması yürütülüyor. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 7 Aralık 2026, 16:34</span>
+        </div>
+        <h3>Çanakkale Boğazı&#x27;nda petrol kaynaklı kirliliğe ilişkin temizlik çalışması yapılıyor</h3>
+        <p>Çanakkale&#x27;nin Lapseki ilçesinde meydana gelen gemi arızası sonrası denizde yaşanan petrol kaynaklı kirlilik nedeniyle temizlik çalışması yürütülüyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 7 Aralık 2026, 16:34</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/canakkale-bogazinda-petrol-kaynakli-kirlilige-iliskin-temizlik-calismasi-yapiliyor/4150565" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GÜMRÜK</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="kocaeli&#x27;de lojistik deposunda çıkan yangına müdahale ediliyor kocaeli&#x27;nin çayırova ilçesinde bir lojistik deposunda çıkan yangına ekipler müdahale ediyor. gümrük anadolu ajansı" data-category="gümrük">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GÜMRÜK</span>
+            <span class="source source-inline">Anadolu Ajansı · 7 Aralık 2026, 17:15</span>
+        </div>
+        <h3>Kocaeli&#x27;de lojistik deposunda çıkan yangına müdahale ediliyor</h3>
+        <p>Kocaeli&#x27;nin Çayırova ilçesinde bir lojistik deposunda çıkan yangına ekipler müdahale ediyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 7 Aralık 2026, 17:15</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/kocaelide-lojistik-deposunda-cikan-yangina-mudahale-ediliyor/4150633" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
