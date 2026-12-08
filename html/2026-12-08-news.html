@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">8 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">8 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 29</span><span class="stat-item"><strong>dünya</strong> 2</span><span class="stat-item"><strong>genel</strong> 18</span><span class="stat-item"><strong>ekonomi</strong> 2</span><span class="stat-item"><strong>teknoloji</strong> 5</span><span class="stat-item"><strong>spor</strong> 2</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">DÜNYA</span>
+        </div>
+        <h3>ABD&#x27;deki Yahudi ve Rum lobisinden, Türkiye&#x27;nin F-35 almasını engellemek için ortak girişim</h3>
+        <p>Amerikan Yahudi Komitesi (AJC) ve Helen-Amerikan Liderlik Konseyinin (HALC), Türkiye&#x27;nin ABD&#x27;den F-35 savaş uçağı satın almasını engellemek için ABD Dışişleri ve Savunma bakanlıklarına mektup yazdığı belirtildi.</p>
+        <div class="card-footer">
+            <span class="source">Anadolu Ajansı · 8 Aralık 2026, 17:45</span>
+            <a class="read-link" href="https://www.aa.com.tr/tr/gundem/abddeki-yahudi-ve-rum-lobisinden-turkiyenin-f-35-almasini-engellemek-icin-ortak-girisim/4152052" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">BBC Türkçe · 8 Aralık 2026, 16:02</span>
+            </div>
+            <h3>Hakan Fidan, Erbil-Bağdat geriliminde Irak&#x27;ta temaslarda bulundu</h3>
+            <p>Dışişleri Bakanı Hakan Fidan, Irak ziyaretinin ilk gününde Cumhurbaşkanı Nizar Ahmedi ve Başbakan Ali el-Zeydi ile görüşmesinin ardından, ikinci gününde de Irak Kürdistan Bölgesel Yönetimi (IKBY) Başbakanı Mesrur Barzani ve KDP lideri Mesud Barzani ile görüştü.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cqgm3pvy0ymxo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">TRT Haber · 8 Aralık 2026, 16:57</span>
+            </div>
+            <h3>AB: Suriye ile siyasi ve ekonomik bağları derinleştirmede kararlıyız</h3>
+            <p>Avrupa Birliği (AB) Dış İlişkiler ve Güvenlik Politikası Yüksek Temsilcisi Kaja Kallas ile AB Komisyonu üyeleri Dubravka Suica ve Hadja Lahbib, Suriye&#x27;de 61 yıllık Baas rejiminin devrilmesinin 2. yılında halkın ülke tarihinde yeni sayfa açtığını belirterek Birliğin bu ülkeyle siyasi ve ekonomik bağlarını derinleştirmede kararlı olduğunu bildirdi.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/dunya/ab-suriye-ile-siyasi-ve-ekonomik-baglari-derinlestirmede-kararliyiz-965864.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">BBC Türkçe · 8 Aralık 2026, 14:52</span>
+            </div>
+            <h3>Almanya&#x27;da aşırı sağcı bir parti 1945&#x27;ten sonra ilk kez eyalet yönetecek</h3>
+            <p>Almanya&#x27;nın Saksonya-Anhalt eyaletinde milletvekilleri yeni eyalet başbakanı olarak AfD&#x27;nin adayı Ulrich Siegmund&#x27;u seçti. AfD&#x27;nin eyaletten başbakan çıkarmasıyla Almanya’da 1945’ten bu yana ilk kez bir eyalette aşırı sağcı bir parti yönetime gelmiş oldu.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c98r78lx0mv5o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">TEKNOLOJI</span>
+                <span class="source">BBC Türkçe · 8 Aralık 2026, 14:46</span>
+            </div>
+            <h3>BBC araştırması: Yapay zeka platformları bomba yapımı ve patlatılması tarifi verdi</h3>
+            <p>BBC&#x27;nin yaptığı sohbet robotlarının güvenliğine ilişkin bir soruşturmada Elon Musk&#x27;ın Grok&#x27;u ve Google&#x27;ın Gemini&#x27;i da dahil yapay zeka platformları, bomba yapımı tarifi verdi.Tarif kontrollü bir alanda uygulandı ve tarifin gerçek bir bombaya dönüştürülebileceği görüldü.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c6regpjy8e7qo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">2 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="abd&#x27;deki yahudi ve rum lobisinden, türkiye&#x27;nin f-35 almasını engellemek için ortak girişim amerikan yahudi komitesi (ajc) ve helen-amerikan liderlik konseyinin (halc), türkiye&#x27;nin abd&#x27;den f-35 savaş uçağı satın almasını engellemek için abd dışişleri ve savunma bakanlıklarına mektup yazdığı belirtildi. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 8 Aralık 2026, 17:45</span>
+        </div>
+        <h3>ABD&#x27;deki Yahudi ve Rum lobisinden, Türkiye&#x27;nin F-35 almasını engellemek için ortak girişim</h3>
+        <p>Amerikan Yahudi Komitesi (AJC) ve Helen-Amerikan Liderlik Konseyinin (HALC), Türkiye&#x27;nin ABD&#x27;den F-35 savaş uçağı satın almasını engellemek için ABD Dışişleri ve Savunma bakanlıklarına mektup yazdığı belirtildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 8 Aralık 2026, 17:45</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/abddeki-yahudi-ve-rum-lobisinden-turkiyenin-f-35-almasini-engellemek-icin-ortak-girisim/4152052" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇stanbul için lodos ve kuvvetli rüzgar uyarısı i̇stanbul valiliği, kentte bu akşam ve gece saatlerinde lodosun etkili olmasının beklendiğini belirterek, soba ve doğal gaz kaynaklı zehirlenmelere karşı dikkatli olunması uyarısında bulundu. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 8 Aralık 2026, 16:24</span>
+        </div>
+        <h3>İstanbul için lodos ve kuvvetli rüzgar uyarısı</h3>
+        <p>İstanbul Valiliği, kentte bu akşam ve gece saatlerinde lodosun etkili olmasının beklendiğini belirterek, soba ve doğal gaz kaynaklı zehirlenmelere karşı dikkatli olunması uyarısında bulundu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 8 Aralık 2026, 16:24</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/istanbul-icin-lodos-ve-kuvvetli-ruzgar-uyarisi-965861.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">18 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="hakan fidan, erbil-bağdat geriliminde irak&#x27;ta temaslarda bulundu dışişleri bakanı hakan fidan, irak ziyaretinin ilk gününde cumhurbaşkanı nizar ahmedi ve başbakan ali el-zeydi ile görüşmesinin ardından, ikinci gününde de irak kürdistan bölgesel yönetimi (ikby) başbakanı mesrur barzani ve kdp lideri mesud barzani ile görüştü. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 8 Aralık 2026, 16:02</span>
+        </div>
+        <h3>Hakan Fidan, Erbil-Bağdat geriliminde Irak&#x27;ta temaslarda bulundu</h3>
+        <p>Dışişleri Bakanı Hakan Fidan, Irak ziyaretinin ilk gününde Cumhurbaşkanı Nizar Ahmedi ve Başbakan Ali el-Zeydi ile görüşmesinin ardından, ikinci gününde de Irak Kürdistan Bölgesel Yönetimi (IKBY) Başbakanı Mesrur Barzani ve KDP lideri Mesud Barzani ile görüştü.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 8 Aralık 2026, 16:02</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqgm3pvy0ymxo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="almanya&#x27;da aşırı sağcı bir parti 1945&#x27;ten sonra ilk kez eyalet yönetecek almanya&#x27;nın saksonya-anhalt eyaletinde milletvekilleri yeni eyalet başbakanı olarak afd&#x27;nin adayı ulrich siegmund&#x27;u seçti. afd&#x27;nin eyaletten başbakan çıkarmasıyla almanya’da 1945’ten bu yana ilk kez bir eyalette aşırı sağcı bir parti yönetime gelmiş oldu. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 8 Aralık 2026, 14:52</span>
+        </div>
+        <h3>Almanya&#x27;da aşırı sağcı bir parti 1945&#x27;ten sonra ilk kez eyalet yönetecek</h3>
+        <p>Almanya&#x27;nın Saksonya-Anhalt eyaletinde milletvekilleri yeni eyalet başbakanı olarak AfD&#x27;nin adayı Ulrich Siegmund&#x27;u seçti. AfD&#x27;nin eyaletten başbakan çıkarmasıyla Almanya’da 1945’ten bu yana ilk kez bir eyalette aşırı sağcı bir parti yönetime gelmiş oldu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 8 Aralık 2026, 14:52</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c98r78lx0mv5o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="eisenkot&#x27;un &#x27;kumarı&#x27; i̇srail&#x27;in yeni başbakanı olmasını sağlayabilir mi? eisenkot&#x27;un, arap partilerinin desteklediği bir azınlık hükümetiyle i̇srail&#x27;in en uzun süre görev yapan başbakanına meydan okuma kararı da oldukça cesur bir hamle olarak görülüyor. bir i̇srailli gazeteci bunun &quot;olağanüstü bir siyasi kumar&quot; olduğunu söyledi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 7 Aralık 2026, 23:36</span>
+        </div>
+        <h3>Eisenkot&#x27;un &#x27;kumarı&#x27; İsrail&#x27;in yeni başbakanı olmasını sağlayabilir mi?</h3>
+        <p>Eisenkot&#x27;un, Arap partilerinin desteklediği bir azınlık hükümetiyle İsrail&#x27;in en uzun süre görev yapan başbakanına meydan okuma kararı da oldukça cesur bir hamle olarak görülüyor. Bir İsrailli gazeteci bunun &quot;olağanüstü bir siyasi kumar&quot; olduğunu söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 7 Aralık 2026, 23:36</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c3vg2ljez1l4o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="dışişleri bakanı fidan&#x27;dan irak ziyaretine ilişkin paylaşım dışişleri bakanı hakan fidan, irak ziyareti kapsamında bağdat ve erbil&#x27;de verimli görüşmeler yaptıklarını belirterek türkiye&#x27;nin, irak&#x27;ın istikrarı, huzuru ve refahına yönelik hassasiyetini ve desteğini vurguladıklarını ifade etti. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 8 Aralık 2026, 18:01</span>
+        </div>
+        <h3>Dışişleri Bakanı Fidan&#x27;dan Irak ziyaretine ilişkin paylaşım</h3>
+        <p>Dışişleri Bakanı Hakan Fidan, Irak ziyareti kapsamında Bağdat ve Erbil&#x27;de verimli görüşmeler yaptıklarını belirterek Türkiye&#x27;nin, Irak&#x27;ın istikrarı, huzuru ve refahına yönelik hassasiyetini ve desteğini vurguladıklarını ifade etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 8 Aralık 2026, 18:01</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidandan-irak-ziyaretine-iliskin-paylasim/4152076" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="suriye&#x27;de rejim değişikliğinin ikinci yılı: türkiye&#x27;yle ilişkiler nasıl gelişti? beşar esad yönetiminin devrilmesinin ardından geçen iki yılda türkiye ile yeni suriye yönetimi arasındaki ilişkiler; güvenlik işbirliği, enerji ve yeniden imar adımları ile bölgesel dengeler ekseninde şekillendi. i̇ki ülke arasında son iki yılda 40&#x27;a yakın ikili anlaşma imzalandı, askeri alanda iş birliği arttı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 8 Aralık 2026, 19:06</span>
+        </div>
+        <h3>Suriye&#x27;de rejim değişikliğinin ikinci yılı: Türkiye&#x27;yle ilişkiler nasıl gelişti?</h3>
+        <p>Beşar Esad yönetiminin devrilmesinin ardından geçen iki yılda Türkiye ile yeni Suriye yönetimi arasındaki ilişkiler; güvenlik işbirliği, enerji ve yeniden imar adımları ile bölgesel dengeler ekseninde şekillendi. İki ülke arasında son iki yılda 40&#x27;a yakın ikili anlaşma imzalandı, askeri alanda iş birliği arttı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 8 Aralık 2026, 19:06</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cklylpv41q9po?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="özgür özel dahil dört milletvekilinin dokunulmazlığının kaldırılması talebiyle fezleke hazırlandı ankara cumhuriyet başsavcılığı, yeni parti genel başkanı özgür özel dahil dört milletvekilinin yasama dokunulmazlıklarının kaldırılması istemiyle hazırlanan fezlekeleri adalet bakanlığı&#x27;na gönderdi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 8 Aralık 2026, 13:31</span>
+        </div>
+        <h3>Özgür Özel dahil dört milletvekilinin dokunulmazlığının kaldırılması talebiyle fezleke hazırlandı</h3>
+        <p>Ankara Cumhuriyet Başsavcılığı, Yeni Parti Genel Başkanı Özgür Özel dahil dört milletvekilinin yasama dokunulmazlıklarının kaldırılması istemiyle hazırlanan fezlekeleri Adalet Bakanlığı&#x27;na gönderdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 8 Aralık 2026, 13:31</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cwy80290m3pdo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="eski adalet bakanı bekir bozdağ hayatını kaybetti eski adalet bakanı ve akp şanlıurfa milletvekili bekir bozdağ, 61 yaşında hayatını kaybetti. bozdağ, 6 ekim 2026&#x27;da sağlık sorunları gerekçesiyle tbmm başkanvekilliği görevinden istifa etmişti. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 8 Aralık 2026, 09:28</span>
+        </div>
+        <h3>Eski Adalet Bakanı Bekir Bozdağ hayatını kaybetti</h3>
+        <p>Eski Adalet Bakanı ve AKP Şanlıurfa Milletvekili Bekir Bozdağ, 61 yaşında hayatını kaybetti. Bozdağ, 6 Ekim 2026&#x27;da sağlık sorunları gerekçesiyle TBMM Başkanvekilliği görevinden istifa etmişti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 8 Aralık 2026, 09:28</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cwzd97dee843o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇bb genel sekreteri dahil 32 kişi hakkında gözaltı kararı i̇stanbul büyükşehir belediyesi&#x27;ne (i̇bb) yönelik soruşturmalar kapsamında yeni bir operasyon düzenlendi. kripto para platformları üzerinden yurtdışına para aktarıldığı iddiasıyla aralarında i̇bb genel sekreteri volkan demir&#x27;in de bulunduğu 32 kişi hakkında gözaltı kararı verildi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 8 Aralık 2026, 16:12</span>
+        </div>
+        <h3>İBB Genel Sekreteri dahil 32 kişi hakkında gözaltı kararı</h3>
+        <p>İstanbul Büyükşehir Belediyesi&#x27;ne (İBB) yönelik soruşturmalar kapsamında yeni bir operasyon düzenlendi. Kripto para platformları üzerinden yurtdışına para aktarıldığı iddiasıyla aralarında İBB Genel Sekreteri Volkan Demir&#x27;in de bulunduğu 32 kişi hakkında gözaltı kararı verildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 8 Aralık 2026, 16:12</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ckedqp1136jwo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="filistin&#x27;de birinci i̇ntifada&#x27;nın 39. yılında batı şeria&#x27;da benzer koşullar yaşanıyor filistin&#x27;de &quot;taş i̇ntifadası&quot; olarak bilinen birinci i̇ntifada&#x27;nın 39. yıl dönümünde işgal altındaki batı şeria&#x27;da i̇srail&#x27;in ihlalleri, filistin topraklarını gasbeden i̇sraillilerin saldırıları, yıkımlar ve zorla yerinden etmelerin arttığı, intifada öncesi siyasi ve sahadaki koşullarla benzer bir dönem yaşanıyor. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 8 Aralık 2026, 16:24</span>
+        </div>
+        <h3>Filistin&#x27;de Birinci İntifada&#x27;nın 39. yılında Batı Şeria&#x27;da benzer koşullar yaşanıyor</h3>
+        <p>Filistin&#x27;de &quot;Taş İntifadası&quot; olarak bilinen Birinci İntifada&#x27;nın 39. yıl dönümünde işgal altındaki Batı Şeria&#x27;da İsrail&#x27;in ihlalleri, Filistin topraklarını gasbeden İsraillilerin saldırıları, yıkımlar ve zorla yerinden etmelerin arttığı, intifada öncesi siyasi ve sahadaki koşullarla benzer bir dönem yaşanıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 8 Aralık 2026, 16:24</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/filistinde-birinci-intifadanin-39-yilinda-bati-seriada-benzer-kosullar-yasaniyor-965863.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan fidan, erbil&#x27;de kyb başkanı talabani ile görüştü dışişleri bakanı hakan fidan, irak ziyareti kapsamında kürdistan yurtseverler birliği (kyb) başkanı bafel talabani ile bir araya geldi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 8 Aralık 2026, 16:22</span>
+        </div>
+        <h3>Bakan Fidan, Erbil&#x27;de KYB Başkanı Talabani ile görüştü</h3>
+        <p>Dışişleri Bakanı Hakan Fidan, Irak ziyareti kapsamında Kürdistan Yurtseverler Birliği (KYB) Başkanı Bafel Talabani ile bir araya geldi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 8 Aralık 2026, 16:22</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bakan-fidan-erbilde-kyb-baskani-talabani-ile-gorustu/4151948" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="esad&#x27;ın devrilmesinin ikinci yılında umut yerini gerçeklere bıraktı: &#x27;günde bir öğün yiyoruz&#x27; beşar esad&#x27;ın devrilmesinin ikinci yıldönümünde suriye daha istikrarlı ve güvenli olabilir, ancak birçok suriyeli, hayatın eskiye kıyasla daha zor olduğunu söylüyor. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 8 Aralık 2026, 16:27</span>
+        </div>
+        <h3>Esad&#x27;ın devrilmesinin ikinci yılında umut yerini gerçeklere bıraktı: &#x27;Günde bir öğün yiyoruz&#x27;</h3>
+        <p>Beşar Esad&#x27;ın devrilmesinin ikinci yıldönümünde Suriye daha istikrarlı ve güvenli olabilir, ancak birçok Suriyeli, hayatın eskiye kıyasla daha zor olduğunu söylüyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 8 Aralık 2026, 16:27</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cw1432l1jpero?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bitlis&#x27;te otobüs devrildi: 1 ölü bitlis&#x27;te yolcu otobüsünün devrilmesi sonucu ilk belirlemelere göre 1 kişi öldü, 10 kişi yaralandı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 8 Aralık 2026, 18:58</span>
+        </div>
+        <h3>Bitlis&#x27;te otobüs devrildi: 1 ölü</h3>
+        <p>Bitlis&#x27;te yolcu otobüsünün devrilmesi sonucu ilk belirlemelere göre 1 kişi öldü, 10 kişi yaralandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 8 Aralık 2026, 18:58</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/bitliste-otobus-devrildi-1-olu-965870.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="katil i̇srail saldırıları altındaki gazze&#x27;de şiddetli yağışlar nedeniyle on binlerce çadır kullanılamaz hale geldi soykırım i̇srail&#x27;in saldırılarını sürdürdüğü gazze şeridi&#x27;nde meydana gelen şiddetli yağışlar nedeniyle çadırların su altında kaldığı ya da kullanılamaz hale geldiği belirtildi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 8 Aralık 2026, 17:29</span>
+        </div>
+        <h3>Katil İsrail saldırıları altındaki Gazze&#x27;de şiddetli yağışlar nedeniyle on binlerce çadır kullanılamaz hale geldi</h3>
+        <p>Soykırım İsrail&#x27;in saldırılarını sürdürdüğü Gazze Şeridi&#x27;nde meydana gelen şiddetli yağışlar nedeniyle çadırların su altında kaldığı ya da kullanılamaz hale geldiği belirtildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 8 Aralık 2026, 17:29</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/katil-israil-saldirilari-altindaki-gazzede-siddetli-yagislar-nedeniyle-on-binlerce-cadir-kullanilamaz-hale-geldi-965867.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ankara&#x27;da kimsesiz vatandaşlar barınma merkezlerine yerleştiriliyor ankara valiliği, &quot;kimsesizlerin kimsesi olma projesi&quot; kapsamında sokakta kalan kimsesiz vatandaşların geçici barınma merkezlerine yerleştirilmesine başlandığını bildirdi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 8 Aralık 2026, 17:23</span>
+        </div>
+        <h3>Ankara&#x27;da kimsesiz vatandaşlar barınma merkezlerine yerleştiriliyor</h3>
+        <p>Ankara Valiliği, &quot;Kimsesizlerin Kimsesi Olma Projesi&quot; kapsamında sokakta kalan kimsesiz vatandaşların geçici barınma merkezlerine yerleştirilmesine başlandığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 8 Aralık 2026, 17:23</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/ankarada-kimsesiz-vatandaslar-barinma-merkezlerine-yerlestiriliyor-965866.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="mersin&#x27;de şiddetli rüzgar nedeniyle bir apartmanın çatısı uçtu mersin&#x27;de etkili olan şiddetli rüzgar nedeniyle bir apartmanın çatısı uçtu, bazı ağaçlar devrildi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 8 Aralık 2026, 19:05</span>
+        </div>
+        <h3>Mersin&#x27;de şiddetli rüzgar nedeniyle bir apartmanın çatısı uçtu</h3>
+        <p>Mersin&#x27;de etkili olan şiddetli rüzgar nedeniyle bir apartmanın çatısı uçtu, bazı ağaçlar devrildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 8 Aralık 2026, 19:05</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/mersinde-siddetli-ruzgar-nedeniyle-bir-apartmanin-catisi-uctu/4152176" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="60 saniyede bugün (08 aralık 2026) türkiye ve dünya gündeminin 60 saniyelik özeti. ajet’in katkılarıyla... genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 8 Aralık 2026, 16:34</span>
+        </div>
+        <h3>60 saniyede bugün (08 Aralık 2026)</h3>
+        <p>Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet’in katkılarıyla...</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 8 Aralık 2026, 16:34</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-08-aralik-2026/4151967" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bandırma&#x27;da jandarma i̇ha filo komutanlığı kuruldu balıkesir&#x27;in bandırma ilçesinde jandarma i̇nsansız hava aracı (i̇ha) filo komutanlığı kurularak ilk uçuş gerçekleştirildi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 8 Aralık 2026, 16:35</span>
+        </div>
+        <h3>Bandırma&#x27;da Jandarma İHA Filo Komutanlığı kuruldu</h3>
+        <p>Balıkesir&#x27;in Bandırma ilçesinde Jandarma İnsansız Hava Aracı (İHA) Filo Komutanlığı kurularak ilk uçuş gerçekleştirildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 8 Aralık 2026, 16:35</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bandirmada-jandarma-iha-filo-komutanligi-kuruldu/4151969" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bartın&#x27;da parlama ve göçük meydana gelen özel maden ocağı sahası dronla görüntülendi bartın&#x27;da parlama ve göçük meydana gelen özel maden ocağı sahası havadan çekilen görüntülerle kayıt altına alındı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 8 Aralık 2026, 10:46</span>
+        </div>
+        <h3>Bartın&#x27;da parlama ve göçük meydana gelen özel maden ocağı sahası dronla görüntülendi</h3>
+        <p>Bartın&#x27;da parlama ve göçük meydana gelen özel maden ocağı sahası havadan çekilen görüntülerle kayıt altına alındı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 8 Aralık 2026, 10:46</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bartinda-parlama-ve-gocuk-meydana-gelen-ozel-maden-ocagi-sahasi-dronla-goruntulendi/4151400" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">2 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="ab: suriye ile siyasi ve ekonomik bağları derinleştirmede kararlıyız avrupa birliği (ab) dış i̇lişkiler ve güvenlik politikası yüksek temsilcisi kaja kallas ile ab komisyonu üyeleri dubravka suica ve hadja lahbib, suriye&#x27;de 61 yıllık baas rejiminin devrilmesinin 2. yılında halkın ülke tarihinde yeni sayfa açtığını belirterek birliğin bu ülkeyle siyasi ve ekonomik bağlarını derinleştirmede kararlı olduğunu bildirdi. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 8 Aralık 2026, 16:57</span>
+        </div>
+        <h3>AB: Suriye ile siyasi ve ekonomik bağları derinleştirmede kararlıyız</h3>
+        <p>Avrupa Birliği (AB) Dış İlişkiler ve Güvenlik Politikası Yüksek Temsilcisi Kaja Kallas ile AB Komisyonu üyeleri Dubravka Suica ve Hadja Lahbib, Suriye&#x27;de 61 yıllık Baas rejiminin devrilmesinin 2. yılında halkın ülke tarihinde yeni sayfa açtığını belirterek Birliğin bu ülkeyle siyasi ve ekonomik bağlarını derinleştirmede kararlı olduğunu bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 8 Aralık 2026, 16:57</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/ab-suriye-ile-siyasi-ve-ekonomik-baglari-derinlestirmede-kararliyiz-965864.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="altın fiyatlarında son durum borsa i̇stanbul kıymetli madenler ve kıymetli taşlar piyasası&#x27;nda (kmktp) standart altının kilogram fiyatı, günün sonunda 6 milyon 227 bin liraya çıktı. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 8 Aralık 2026, 16:33</span>
+        </div>
+        <h3>Altın fiyatlarında son durum</h3>
+        <p>Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası&#x27;nda (KMKTP) standart altının kilogram fiyatı, günün sonunda 6 milyon 227 bin liraya çıktı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 8 Aralık 2026, 16:33</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-965862.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">5 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="bbc araştırması: yapay zeka platformları bomba yapımı ve patlatılması tarifi verdi bbc&#x27;nin yaptığı sohbet robotlarının güvenliğine ilişkin bir soruşturmada elon musk&#x27;ın grok&#x27;u ve google&#x27;ın gemini&#x27;i da dahil yapay zeka platformları, bomba yapımı tarifi verdi.tarif kontrollü bir alanda uygulandı ve tarifin gerçek bir bombaya dönüştürülebileceği görüldü. teknoloji bbc türkçe" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">BBC Türkçe · 8 Aralık 2026, 14:46</span>
+        </div>
+        <h3>BBC araştırması: Yapay zeka platformları bomba yapımı ve patlatılması tarifi verdi</h3>
+        <p>BBC&#x27;nin yaptığı sohbet robotlarının güvenliğine ilişkin bir soruşturmada Elon Musk&#x27;ın Grok&#x27;u ve Google&#x27;ın Gemini&#x27;i da dahil yapay zeka platformları, bomba yapımı tarifi verdi.Tarif kontrollü bir alanda uygulandı ve tarifin gerçek bir bombaya dönüştürülebileceği görüldü.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 8 Aralık 2026, 14:46</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6regpjy8e7qo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="microsoft yöneticisinden yapay zekanın kontrolden çıktığı uyarısı microsoft yönetim kurulu başkan yardımcısı ve şirket başkanı brad smith, yapay zekanın kontrolden çıktığına işaret ederek acilen kanuni önlemler alınması gerektiğini belirtti. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 8 Aralık 2026, 18:53</span>
+        </div>
+        <h3>Microsoft yöneticisinden yapay zekanın kontrolden çıktığı uyarısı</h3>
+        <p>Microsoft Yönetim Kurulu Başkan Yardımcısı ve Şirket Başkanı Brad Smith, yapay zekanın kontrolden çıktığına işaret ederek acilen kanuni önlemler alınması gerektiğini belirtti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 8 Aralık 2026, 18:53</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/microsoft-yoneticisinden-yapay-zekanin-kontrolden-ciktigi-uyarisi-965869.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı erdoğan, şara ile görüştü cumhurbaşkanı erdoğan, suriye cumhurbaşkanı şara ile telefonda görüştü. erdoğan görüşmede, suriye devriminin ikinci yıl dönümünü tebrik etti. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 8 Aralık 2026, 18:01</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan, Şara ile görüştü</h3>
+        <p>Cumhurbaşkanı Erdoğan, Suriye Cumhurbaşkanı Şara ile telefonda görüştü. Erdoğan görüşmede, Suriye devriminin ikinci yıl dönümünü tebrik etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 8 Aralık 2026, 18:01</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-sara-ile-gorustu-965868.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı erdoğan, suriye cumhurbaşkanı şara ile telefonda görüştü cumhurbaşkanı recep tayyip erdoğan, suriye cumhurbaşkanı ahmed şara ile telefonda görüştü. teknoloji anadolu ajansı" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">Anadolu Ajansı · 8 Aralık 2026, 18:00</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan, Suriye Cumhurbaşkanı Şara ile telefonda görüştü</h3>
+        <p>Cumhurbaşkanı Recep Tayyip Erdoğan, Suriye Cumhurbaşkanı Ahmed Şara ile telefonda görüştü.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 8 Aralık 2026, 18:00</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-suriye-cumhurbaskani-sara-ile-telefonda-gorustu/4152072" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="güney kore&#x27;de siber saldırı: 5,7 milyon kullanıcının bilgileri çalındı güney kore&#x27;de dijital cüzdan hizmeti kullanan 5,7 milyon kişiye ait bilgilerin siber saldırı sonucu çalındığı ortaya çıktı. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 8 Aralık 2026, 17:10</span>
+        </div>
+        <h3>Güney Kore&#x27;de siber saldırı: 5,7 milyon kullanıcının bilgileri çalındı</h3>
+        <p>Güney Kore&#x27;de dijital cüzdan hizmeti kullanan 5,7 milyon kişiye ait bilgilerin siber saldırı sonucu çalındığı ortaya çıktı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 8 Aralık 2026, 17:10</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/guney-korede-siber-saldiri-57-milyon-kullanicinin-bilgileri-calindi-965865.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">SPOR</h2>
+        <p class="category-count">2 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="galatasaray, atina deplasmanında aek karşısında galatasaray, uefa şampiyonlar ligi&#x27;nin altıncı hafta maçında yunan temsilcisi aek ile deplasmanda oynayacak spor bbc türkçe" data-category="spor">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">SPOR</span>
+            <span class="source source-inline">BBC Türkçe · 8 Aralık 2026, 14:14</span>
+        </div>
+        <h3>Galatasaray, Atina deplasmanında AEK karşısında</h3>
+        <p>Galatasaray, UEFA Şampiyonlar Ligi&#x27;nin altıncı hafta maçında Yunan temsilcisi AEK ile deplasmanda oynayacak</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 8 Aralık 2026, 14:14</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cr62yxwp5jdyo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kar kalınlığının 60 santimetreye ulaştığı erciyes&#x27;te kayak keyfi yarın başlıyor türkiye&#x27;nin önde gelen kış sporları ve turizm merkezlerinden erciyes, yarından itibaren kayakseverleri ağırlamaya başlayacak. spor anadolu ajansı" data-category="spor">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">SPOR</span>
+            <span class="source source-inline">Anadolu Ajansı · 8 Aralık 2026, 12:23</span>
+        </div>
+        <h3>Kar kalınlığının 60 santimetreye ulaştığı Erciyes&#x27;te kayak keyfi yarın başlıyor</h3>
+        <p>Türkiye&#x27;nin önde gelen kış sporları ve turizm merkezlerinden Erciyes, yarından itibaren kayakseverleri ağırlamaya başlayacak.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 8 Aralık 2026, 12:23</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/kar-kalinliginin-60-santimetreye-ulastigi-erciyeste-kayak-keyfi-yarin-basliyor/4151581" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
