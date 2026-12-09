@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">9 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">9 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 29</span><span class="stat-item"><strong>dünya</strong> 5</span><span class="stat-item"><strong>genel</strong> 17</span><span class="stat-item"><strong>ekonomi</strong> 2</span><span class="stat-item"><strong>teknoloji</strong> 4</span><span class="stat-item"><strong>spor</strong> 1</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">DÜNYA</span>
+        </div>
+        <h3>Aşırı sağcı AfD&#x27;nin eyalet yönetimini almasından sonra Merz&#x27;e sert eleştiriler</h3>
+        <p>Almanya Başbakanı Friedrich Merz, göçmen karşıtı Almanya için Alternatif (AfD) partisinin, ülkenin doğusundaki Saksonya-Anhalt eyaletinde iktidara gelmesinden sonra parlamentoda sert eleştirilerin hedefi oldu.</p>
+        <div class="card-footer">
+            <span class="source">BBC Türkçe · 9 Aralık 2026, 19:57</span>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c98r78lx0mv5o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 9 Aralık 2026, 16:19</span>
+            </div>
+            <h3>Onlar TV&#x27;ye soruşturma ve erişim engeli kararı</h3>
+            <p>Ankara Cumhuriyet Başsavcılığı Onlar TV hakkında &quot;halkı yanıltıcı bilgi alenen yapma&quot; iddiasıyla soruşturma başlattı. Başsavcılığın talebi üzerine kanalın Youtube ile X hesapları için erişim engeli kararı verildi.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cvglrppw1jl3o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">TRT Haber · 9 Aralık 2026, 21:12</span>
+            </div>
+            <h3>26 yıl önce öldürülen Çağla Tuğaltay cinayetinde 7 gözaltı</h3>
+            <p>Adalet Bakanı Akın Gürlek, 5 Haziran 2000&#x27;de lise öğrencisi Çağla Tuğaltay&#x27;ın, Şişli&#x27;deki evinde boğazı kesilerek öldürülmesine ilişkin yürütülen soruşturmada 2 şüphelinin daha gözaltına alındığını açıkladı.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/gundem/26-yil-once-oldurulen-cagla-tugaltay-cinayetinde-7-gozalti-966009.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">Anadolu Ajansı · 9 Aralık 2026, 17:27</span>
+            </div>
+            <h3>AK Parti Sözcüsü Çelik: Kıbrıs Türk davasına sahip çıkmaya devam edeceğiz</h3>
+            <p>AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, Kuzey Kıbrıs Türk Cumhuriyeti&#x27;ndeki seçimlere ilişkin, &quot;Kurulacak yeni hükümetle güçlü bir işbirliği ve dayanışma içinde olarak, Kıbrıs Türk davasına sahip çıkmaya devam edeceğiz.&quot; dedi.</p>
+            <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celik-kibris-turk-davasina-sahip-cikmaya-devam-edecegiz/4153292" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">BBC Türkçe · 9 Aralık 2026, 16:30</span>
+            </div>
+            <h3>CHP&#x27;de mutlak butlan kararı kesinleşti: Genel merkez ve muhaliflerin kurultay hesapları ne?</h3>
+            <p>Yargıtay&#x27;ın, CHP&#x27;nin 38. Olağan Kurultayı&#x27;na ilişkin mutlak butlan kararına yönelik temyiz başvurusunu usulden reddetmesiyle, istinaf mahkemesinin kararı kesinleşti. Kararın ardından CHP&#x27;de gözler yeniden kurultay sürecine çevrildi. Ankara&#x27;dan Ayşe Sayın&#x27;ın haberi.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cq62peed3x7ro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">5 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="aşırı sağcı afd&#x27;nin eyalet yönetimini almasından sonra merz&#x27;e sert eleştiriler almanya başbakanı friedrich merz, göçmen karşıtı almanya için alternatif (afd) partisinin, ülkenin doğusundaki saksonya-anhalt eyaletinde iktidara gelmesinden sonra parlamentoda sert eleştirilerin hedefi oldu. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 9 Aralık 2026, 19:57</span>
+        </div>
+        <h3>Aşırı sağcı AfD&#x27;nin eyalet yönetimini almasından sonra Merz&#x27;e sert eleştiriler</h3>
+        <p>Almanya Başbakanı Friedrich Merz, göçmen karşıtı Almanya için Alternatif (AfD) partisinin, ülkenin doğusundaki Saksonya-Anhalt eyaletinde iktidara gelmesinden sonra parlamentoda sert eleştirilerin hedefi oldu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 9 Aralık 2026, 19:57</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c98r78lx0mv5o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="onlar tv&#x27;ye soruşturma ve erişim engeli kararı ankara cumhuriyet başsavcılığı onlar tv hakkında &quot;halkı yanıltıcı bilgi alenen yapma&quot; iddiasıyla soruşturma başlattı. başsavcılığın talebi üzerine kanalın youtube ile x hesapları için erişim engeli kararı verildi. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 9 Aralık 2026, 16:19</span>
+        </div>
+        <h3>Onlar TV&#x27;ye soruşturma ve erişim engeli kararı</h3>
+        <p>Ankara Cumhuriyet Başsavcılığı Onlar TV hakkında &quot;halkı yanıltıcı bilgi alenen yapma&quot; iddiasıyla soruşturma başlattı. Başsavcılığın talebi üzerine kanalın Youtube ile X hesapları için erişim engeli kararı verildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 9 Aralık 2026, 16:19</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cvglrppw1jl3o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="26 yıl önce öldürülen çağla tuğaltay cinayetinde 7 gözaltı adalet bakanı akın gürlek, 5 haziran 2000&#x27;de lise öğrencisi çağla tuğaltay&#x27;ın, şişli&#x27;deki evinde boğazı kesilerek öldürülmesine ilişkin yürütülen soruşturmada 2 şüphelinin daha gözaltına alındığını açıkladı. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 9 Aralık 2026, 21:12</span>
+        </div>
+        <h3>26 yıl önce öldürülen Çağla Tuğaltay cinayetinde 7 gözaltı</h3>
+        <p>Adalet Bakanı Akın Gürlek, 5 Haziran 2000&#x27;de lise öğrencisi Çağla Tuğaltay&#x27;ın, Şişli&#x27;deki evinde boğazı kesilerek öldürülmesine ilişkin yürütülen soruşturmada 2 şüphelinin daha gözaltına alındığını açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 9 Aralık 2026, 21:12</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/26-yil-once-oldurulen-cagla-tugaltay-cinayetinde-7-gozalti-966009.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ak parti sözcüsü çelik: kıbrıs türk davasına sahip çıkmaya devam edeceğiz ak parti genel başkan yardımcısı ve parti sözcüsü ömer çelik, kuzey kıbrıs türk cumhuriyeti&#x27;ndeki seçimlere ilişkin, &quot;kurulacak yeni hükümetle güçlü bir işbirliği ve dayanışma içinde olarak, kıbrıs türk davasına sahip çıkmaya devam edeceğiz.&quot; dedi. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 9 Aralık 2026, 17:27</span>
+        </div>
+        <h3>AK Parti Sözcüsü Çelik: Kıbrıs Türk davasına sahip çıkmaya devam edeceğiz</h3>
+        <p>AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, Kuzey Kıbrıs Türk Cumhuriyeti&#x27;ndeki seçimlere ilişkin, &quot;Kurulacak yeni hükümetle güçlü bir işbirliği ve dayanışma içinde olarak, Kıbrıs Türk davasına sahip çıkmaya devam edeceğiz.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 9 Aralık 2026, 17:27</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celik-kibris-turk-davasina-sahip-cikmaya-devam-edecegiz/4153292" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bm&#x27;den soykırımın önlenmesi için erken müdahale ve siyasi cesaret çağrısı birleşmiş milletler (bm), soykırım riskinin halen gerçek olduğunu belirterek, uluslararası topluma erken müdahale, önleyici tedbirlere yatırım ve uluslararası hukukun korunması çağrısında bulundu. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 9 Aralık 2026, 20:10</span>
+        </div>
+        <h3>BM&#x27;den soykırımın önlenmesi için erken müdahale ve siyasi cesaret çağrısı</h3>
+        <p>Birleşmiş Milletler (BM), soykırım riskinin halen gerçek olduğunu belirterek, uluslararası topluma erken müdahale, önleyici tedbirlere yatırım ve uluslararası hukukun korunması çağrısında bulundu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 9 Aralık 2026, 20:10</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/bmden-soykirimin-onlenmesi-icin-erken-mudahale-ve-siyasi-cesaret-cagrisi-966003.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">17 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="chp&#x27;de mutlak butlan kararı kesinleşti: genel merkez ve muhaliflerin kurultay hesapları ne? yargıtay&#x27;ın, chp&#x27;nin 38. olağan kurultayı&#x27;na ilişkin mutlak butlan kararına yönelik temyiz başvurusunu usulden reddetmesiyle, istinaf mahkemesinin kararı kesinleşti. kararın ardından chp&#x27;de gözler yeniden kurultay sürecine çevrildi. ankara&#x27;dan ayşe sayın&#x27;ın haberi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 9 Aralık 2026, 16:30</span>
+        </div>
+        <h3>CHP&#x27;de mutlak butlan kararı kesinleşti: Genel merkez ve muhaliflerin kurultay hesapları ne?</h3>
+        <p>Yargıtay&#x27;ın, CHP&#x27;nin 38. Olağan Kurultayı&#x27;na ilişkin mutlak butlan kararına yönelik temyiz başvurusunu usulden reddetmesiyle, istinaf mahkemesinin kararı kesinleşti. Kararın ardından CHP&#x27;de gözler yeniden kurultay sürecine çevrildi. Ankara&#x27;dan Ayşe Sayın&#x27;ın haberi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 9 Aralık 2026, 16:30</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cq62peed3x7ro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇mralı heyeti, özgür özel ile görüştü: &#x27;öcalan&#x27;ın mesajlarını sözlü aktardık&#x27; yeni parti genel başkanı özgür özel, dem parti i̇mralı heyeti ile yeni parti genel merkezi&#x27;nde bir araya geldi. dem parti, toplantıda yeni parti ve özgür özel&#x27;e pkk lideri öcalan&#x27;ın değerlendirmelerini &quot;sözlü olarak aktardıklarını&quot; açıkladı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 9 Aralık 2026, 18:58</span>
+        </div>
+        <h3>İmralı Heyeti, Özgür Özel ile görüştü: &#x27;Öcalan&#x27;ın mesajlarını sözlü aktardık&#x27;</h3>
+        <p>Yeni Parti Genel Başkanı Özgür Özel, DEM Parti İmralı Heyeti ile Yeni Parti Genel Merkezi&#x27;nde bir araya geldi. DEM Parti, toplantıda Yeni Parti ve Özgür Özel&#x27;e PKK lideri Öcalan&#x27;ın değerlendirmelerini &quot;sözlü olarak aktardıklarını&quot; açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 9 Aralık 2026, 18:58</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cq3dg2z111pzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="azerbaycan&#x27;da muhalefet lideri ali kerimli&#x27;ye 17 yıl hapis cezası azerbaycan&#x27;da ana muhalefetteki azerbaycan halk cephesi partisi&#x27;nin (axcp) lideri ali kerimli 17 yıl hapis cezasına çarptırıldı. kerimli, devlet güvenlik servisi tarafından iktidarı devirmeye teşebbüs ile suçlanmış, kasım 2025&#x27;te tutuklanmıştı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 9 Aralık 2026, 14:57</span>
+        </div>
+        <h3>Azerbaycan&#x27;da muhalefet lideri Ali Kerimli&#x27;ye 17 yıl hapis cezası</h3>
+        <p>Azerbaycan&#x27;da ana muhalefetteki Azerbaycan Halk Cephesi Partisi&#x27;nin (AXCP) lideri Ali Kerimli 17 yıl hapis cezasına çarptırıldı. Kerimli, Devlet Güvenlik Servisi tarafından iktidarı devirmeye teşebbüs ile suçlanmış, Kasım 2025&#x27;te tutuklanmıştı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 9 Aralık 2026, 14:57</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cq8j4vkny8d4o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="fransız aday retailleau, cumhurbaşkanı seçilirse fransa&#x27;nın filistin devleti&#x27;ni tanıma kararını iptal etmeyecek fransa&#x27;da merkez sağcı cumhuriyetçiler (lr) partisinin cumhurbaşkanı adayı bruno retailleau, cumhurbaşkanı seçilirse fransa&#x27;nın filistin devleti&#x27;ni tanıma kararını iptal etmeyeceğini ifade etti. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 9 Aralık 2026, 20:13</span>
+        </div>
+        <h3>Fransız aday Retailleau, cumhurbaşkanı seçilirse Fransa&#x27;nın Filistin Devleti&#x27;ni tanıma kararını iptal etmeyecek</h3>
+        <p>Fransa&#x27;da merkez sağcı Cumhuriyetçiler (LR) Partisinin cumhurbaşkanı adayı Bruno Retailleau, cumhurbaşkanı seçilirse Fransa&#x27;nın Filistin Devleti&#x27;ni tanıma kararını iptal etmeyeceğini ifade etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 9 Aralık 2026, 20:13</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/fransiz-aday-retailleau-cumhurbaskani-secilirse-fransanin-filistin-devletini-tanima-kararini-iptal-etmeyecek-966006.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="gazze&#x27;nin han yunus kentindeki belediyeler, kent ve çevresindeki kampları afet bölgesi ilan etti gazze şeridi&#x27;nin güneyindeki han yunus kentinde belediyeler, temel hizmetlerin çökmesi ve yaklaşık 900 bin yerinden edilmiş filistinlinin yaşadığı alanların geniş bölümünün yağmur sularıyla kaplanması nedeniyle kent ve çevresindeki kampları &quot;afet bölgesi&quot; ilan etti. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 9 Aralık 2026, 20:12</span>
+        </div>
+        <h3>Gazze&#x27;nin Han Yunus kentindeki belediyeler, kent ve çevresindeki kampları afet bölgesi ilan etti</h3>
+        <p>Gazze Şeridi&#x27;nin güneyindeki Han Yunus kentinde belediyeler, temel hizmetlerin çökmesi ve yaklaşık 900 bin yerinden edilmiş Filistinlinin yaşadığı alanların geniş bölümünün yağmur sularıyla kaplanması nedeniyle kent ve çevresindeki kampları &quot;afet bölgesi&quot; ilan etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 9 Aralık 2026, 20:12</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/gazzenin-han-yunus-kentindeki-belediyeler-kent-ve-cevresindeki-kamplari-afet-bolgesi-ilan-etti-966004.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı erdoğan, aleksandr stoyanoglo&#x27;yu kutladı cumhurbaşkanı recep tayyip erdoğan, moldova cumhuriyeti&#x27;ne bağlı gagauz özerk yeri&#x27;nde başkanlık seçimini kazanan aleksandr stoyanoglo&#x27;yu tebrik etti. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 9 Aralık 2026, 19:07</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan, Aleksandr Stoyanoglo&#x27;yu kutladı</h3>
+        <p>Cumhurbaşkanı Recep Tayyip Erdoğan, Moldova Cumhuriyeti&#x27;ne bağlı Gagauz Özerk Yeri&#x27;nde başkanlık seçimini kazanan Aleksandr Stoyanoglo&#x27;yu tebrik etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 9 Aralık 2026, 19:07</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-aleksandr-stoyanogloyu-kutladi-966000.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bekir bozdağ&#x27;ın vefatına ilişkin paylaşım yapan 69 sosyal medya hesabına erişim engeli bakırköy cumhuriyet başsavcılığı, eski adalet bakanı ve şanlıurfa milletvekili bekir bozdağ&#x27;ın vefatının ardından sosyal medyada yapılan paylaşımlara ilişkin soruşturma başlatıldığını bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 9 Aralık 2026, 20:35</span>
+        </div>
+        <h3>Bekir Bozdağ&#x27;ın vefatına ilişkin paylaşım yapan 69 sosyal medya hesabına erişim engeli</h3>
+        <p>Bakırköy Cumhuriyet Başsavcılığı, eski Adalet Bakanı ve Şanlıurfa Milletvekili Bekir Bozdağ&#x27;ın vefatının ardından sosyal medyada yapılan paylaşımlara ilişkin soruşturma başlatıldığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 9 Aralık 2026, 20:35</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bekir-bozdagin-vefatina-iliskin-paylasim-yapan-69-sosyal-medya-hesabina-erisim-engeli/4153517" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı erdoğan, gagauz özerk yeri&#x27;nde başkanlık seçimini kazanan stoyanoglo&#x27;yu kutladı cumhurbaşkanı recep tayyip erdoğan, moldova cumhuriyeti&#x27;ne bağlı gagauz özerk yeri&#x27;nde başkanlık seçimini kazanan aleksandr stoyanoglo&#x27;yu tebrik etti. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 9 Aralık 2026, 19:17</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan, Gagauz Özerk Yeri&#x27;nde başkanlık seçimini kazanan Stoyanoglo&#x27;yu kutladı</h3>
+        <p>Cumhurbaşkanı Recep Tayyip Erdoğan, Moldova Cumhuriyeti&#x27;ne bağlı Gagauz Özerk Yeri&#x27;nde başkanlık seçimini kazanan Aleksandr Stoyanoglo&#x27;yu tebrik etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 9 Aralık 2026, 19:17</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-gagauz-ozerk-yerinde-baskanlik-secimini-kazanan-stoyanogloyu-kutladi/4153438" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan fidan, gölbaşı polis akademisi&#x27;nde polis adayları ile bir araya geldi dışişleri bakanı hakan fidan, ankara&#x27;daki gölbaşı polis akademisi&#x27;nde polis adayları ile bir araya geldi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 9 Aralık 2026, 18:03</span>
+        </div>
+        <h3>Bakan Fidan, Gölbaşı Polis Akademisi&#x27;nde polis adayları ile bir araya geldi</h3>
+        <p>Dışişleri Bakanı Hakan Fidan, Ankara&#x27;daki Gölbaşı Polis Akademisi&#x27;nde polis adayları ile bir araya geldi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 9 Aralık 2026, 18:03</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bakan-fidan-golbasi-polis-akademisinde-polis-adaylari-ile-bir-araya-geldi/4153347" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı yardımcısı yılmaz, dünya bankası türkiye ülke direktörü carret&#x27;i kabul etti cumhurbaşkanı yardımcısı cevdet yılmaz, dünya bankası türkiye ülke direktörü jean-christophe carret&#x27;i kabul etti. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 9 Aralık 2026, 17:41</span>
+        </div>
+        <h3>Cumhurbaşkanı Yardımcısı Yılmaz, Dünya Bankası Türkiye Ülke Direktörü Carret&#x27;i kabul etti</h3>
+        <p>Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, Dünya Bankası Türkiye Ülke Direktörü Jean-Christophe Carret&#x27;i kabul etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 9 Aralık 2026, 17:41</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmaz-dunya-bankasi-turkiye-ulke-direktoru-carreti-kabul-etti/4153317" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ak parti genel başkan yardımcısı yalçın: yepyeni bir insan hakları mücadelesine hazırlanmak durumundayız ak parti genel başkan yardımcısı ve i̇nsan hakları başkanı hasan basri yalçın, &quot;dünya eski dünya değil. bu nedenle insan hakları meselesini artık eski gündemlerle ele alamayız. yepyeni bir insan hakları mücadelesine hazırlanmak durumundayız.&quot; dedi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 9 Aralık 2026, 17:44</span>
+        </div>
+        <h3>AK Parti Genel Başkan Yardımcısı Yalçın: Yepyeni bir insan hakları mücadelesine hazırlanmak durumundayız</h3>
+        <p>AK Parti Genel Başkan Yardımcısı ve İnsan Hakları Başkanı Hasan Basri Yalçın, &quot;Dünya eski dünya değil. Bu nedenle insan hakları meselesini artık eski gündemlerle ele alamayız. Yepyeni bir insan hakları mücadelesine hazırlanmak durumundayız.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 9 Aralık 2026, 17:44</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-yalcin-yepyeni-bir-insan-haklari-mucadelesine-hazirlanmak-durumundayiz/4153323" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="sayıştay denetiminde i̇bb&#x27;nin reklam ihalelerindeki usulsüzlükler ortaya çıktı sayıştay&#x27;ın hazırladığı raporda, i̇bb&#x27;nin mülkiyetinde veya tasarrufunda bulunan reklam alanlarının işletme hakkının kiraya verilmesine ilişkin ihalelerde, katılım şartlarının rekabeti kısıtlayıcı sonuçlar doğuracak şekilde belirlendiği tespit edildi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 9 Aralık 2026, 17:22</span>
+        </div>
+        <h3>Sayıştay denetiminde İBB&#x27;nin reklam ihalelerindeki usulsüzlükler ortaya çıktı</h3>
+        <p>Sayıştay&#x27;ın hazırladığı raporda, İBB&#x27;nin mülkiyetinde veya tasarrufunda bulunan reklam alanlarının işletme hakkının kiraya verilmesine ilişkin ihalelerde, katılım şartlarının rekabeti kısıtlayıcı sonuçlar doğuracak şekilde belirlendiği tespit edildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 9 Aralık 2026, 17:22</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/sayistay-denetiminde-ibbnin-reklam-ihalelerindeki-usulsuzlukler-ortaya-cikti/4153285" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇srail&#x27;de gadi eisenkot güven oylaması öncesi koalisyonunu genişletti i̇srail&#x27;de yashar partisi lideri gadi eisenkot, parlamentoda yapılacak kritik güven oylaması öncesinde koalisyon hükümetini genişletti. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 9 Aralık 2026, 18:06</span>
+        </div>
+        <h3>İsrail&#x27;de Gadi Eisenkot güven oylaması öncesi koalisyonunu genişletti</h3>
+        <p>İsrail&#x27;de Yashar Partisi lideri Gadi Eisenkot, parlamentoda yapılacak kritik güven oylaması öncesinde koalisyon hükümetini genişletti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 9 Aralık 2026, 18:06</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cw772mjmmn1ro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="yeni anayasa mahkemesi başkanı muhterem i̇nce oldu anayasa mahkemesi&#x27;nde (aym) başkan kadir özkaya&#x27;nın görev süresinin dolacak olması nedeniyle yapılan seçimde muhterem i̇nce yeni aym başkanı seçildi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 9 Aralık 2026, 14:10</span>
+        </div>
+        <h3>Yeni Anayasa Mahkemesi Başkanı Muhterem İnce oldu</h3>
+        <p>Anayasa Mahkemesi&#x27;nde (AYM) Başkan Kadir Özkaya&#x27;nın görev süresinin dolacak olması nedeniyle yapılan seçimde Muhterem İnce yeni AYM Başkanı seçildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 9 Aralık 2026, 14:10</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/crd93kgqgjpvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="almanya&#x27;da yaklaşık 28 bin kişi sokakta yaşıyor almanya&#x27;da 2026 yılının ilk ayları itibarıyla 520 bin kişinin evsiz olduğu, bunlardan yaklaşık 28 bininin sokaklarda yaşadığı bildirildi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 9 Aralık 2026, 20:22</span>
+        </div>
+        <h3>Almanya&#x27;da yaklaşık 28 bin kişi sokakta yaşıyor</h3>
+        <p>Almanya&#x27;da 2026 yılının ilk ayları itibarıyla 520 bin kişinin evsiz olduğu, bunlardan yaklaşık 28 bininin sokaklarda yaşadığı bildirildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 9 Aralık 2026, 20:22</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/almanyada-yaklasik-28-bin-kisi-sokakta-yasiyor-966007.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bayrampaşa&#x27;da 5 katlı binada kısmi çökme meydana geldi bayrampaşa&#x27;da kısmi çökme yaşanan 5 katlı iş hanında bulunan 35 kişi tahliye edildi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 9 Aralık 2026, 17:30</span>
+        </div>
+        <h3>Bayrampaşa&#x27;da 5 katlı binada kısmi çökme meydana geldi</h3>
+        <p>Bayrampaşa&#x27;da kısmi çökme yaşanan 5 katlı iş hanında bulunan 35 kişi tahliye edildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 9 Aralık 2026, 17:30</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bayrampasada-5-katli-binada-kismi-cokme-meydana-geldi/4153303" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kadem mütevelli heyeti başkanı sümeyye erdoğan bayraktar, diyarbakır&#x27;da gençlerle buluştu kadın ve demokrasi vakfı (kadem) mütevelli heyeti başkanı sümeyye erdoğan bayraktar, diyarbakır&#x27;da gençlerle bir araya geldi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 9 Aralık 2026, 17:10</span>
+        </div>
+        <h3>KADEM Mütevelli Heyeti Başkanı Sümeyye Erdoğan Bayraktar, Diyarbakır&#x27;da gençlerle buluştu</h3>
+        <p>Kadın ve Demokrasi Vakfı (KADEM) Mütevelli Heyeti Başkanı Sümeyye Erdoğan Bayraktar, Diyarbakır&#x27;da gençlerle bir araya geldi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 9 Aralık 2026, 17:10</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/kadem-mutevelli-heyeti-baskani-sumeyye-erdogan-bayraktar-diyarbakirda-genclerle-bulustu/4153266" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">2 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="diana&#x27;nın ikonik &#x27;intikam elbisesi&#x27; 5,8 milyon dolara satıldı galler prensesi diana&#x27;nın ikonik &quot;intikam elbisesi&quot;, new york&#x27;ta düzenlenen bir müzayedede 5,8 milyon dolara (yaklaşık 300 milyon tl) satıldı. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 9 Aralık 2026, 20:56</span>
+        </div>
+        <h3>Diana&#x27;nın ikonik &#x27;intikam elbisesi&#x27; 5,8 milyon dolara satıldı</h3>
+        <p>Galler Prensesi Diana&#x27;nın ikonik &quot;intikam elbisesi&quot;, New York&#x27;ta düzenlenen bir müzayedede 5,8 milyon dolara (yaklaşık 300 milyon TL) satıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 9 Aralık 2026, 20:56</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c9vg2zy06m18o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="prenses diana&#x27;nın ünlü intikam elbisesi 5,8 milyon dolara satıldı prenses diana&#x27;nın 1994&#x27;te giydiği ve &quot;intikam elbisesi&quot; olarak bilinen siyah gece elbisesi, abd&#x27;de düzenlenen müzayedede 5,8 milyon dolara (4,4 milyon sterlin) alıcı buldu. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 9 Aralık 2026, 20:47</span>
+        </div>
+        <h3>Prenses Diana&#x27;nın ünlü intikam elbisesi 5,8 milyon dolara satıldı</h3>
+        <p>Prenses Diana&#x27;nın 1994&#x27;te giydiği ve &quot;intikam elbisesi&quot; olarak bilinen siyah gece elbisesi, ABD&#x27;de düzenlenen müzayedede 5,8 milyon dolara (4,4 milyon sterlin) alıcı buldu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 9 Aralık 2026, 20:47</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/prenses-diananin-unlu-intikam-elbisesi-58-milyon-dolara-satildi-966008.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">4 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="vitamin ve gıda takviyeleri gripte faydalı mı? multivitaminlerden ve vitamin takviyelerinden vitamin spreylerine kadar, takviyeler her zamankinden daha popüler. ancak çoğu insanın bunlara gerçekten ihtiyacı var mı, yoksa sağlıklı bir beslenme vücudunuzun ihtiyaç duyduğu her şeyi sağlayabilir mi? teknoloji bbc türkçe" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">BBC Türkçe · 9 Aralık 2026, 14:41</span>
+        </div>
+        <h3>Vitamin ve gıda takviyeleri gripte faydalı mı?</h3>
+        <p>Multivitaminlerden ve vitamin takviyelerinden vitamin spreylerine kadar, takviyeler her zamankinden daha popüler. Ancak çoğu insanın bunlara gerçekten ihtiyacı var mı, yoksa sağlıklı bir beslenme vücudunuzun ihtiyaç duyduğu her şeyi sağlayabilir mi?</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 9 Aralık 2026, 14:41</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c90k625k38xvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan güler, suudi mevkidaşı ile görüştü milli savunma bakanı yaşar güler, suudi arabistan savunma bakanı prens halid bin selman bin abdulaziz el suud ile bir telefon görüşmesi gerçekleştirdi. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 9 Aralık 2026, 20:15</span>
+        </div>
+        <h3>Bakan Güler, Suudi mevkidaşı ile görüştü</h3>
+        <p>Milli Savunma Bakanı Yaşar Güler, Suudi Arabistan Savunma Bakanı Prens Halid Bin Selman Bin Abdulaziz El Suud ile bir telefon görüşmesi gerçekleştirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 9 Aralık 2026, 20:15</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-guler-suudi-mevkidasi-ile-gorustu-966005.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="almanya, sürücüsüz araçların ticari kullanıma geçişini hızlandıracak yeni yol haritasını belirledi almanya, otonom sürüş teknolojilerinde lider pazar olma hedefi doğrultusunda, sürücüsüz araçların ticari kullanıma geçişini hızlandıracak yeni bir yol haritası belirledi. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 9 Aralık 2026, 20:07</span>
+        </div>
+        <h3>Almanya, sürücüsüz araçların ticari kullanıma geçişini hızlandıracak yeni yol haritasını belirledi</h3>
+        <p>Almanya, otonom sürüş teknolojilerinde lider pazar olma hedefi doğrultusunda, sürücüsüz araçların ticari kullanıma geçişini hızlandıracak yeni bir yol haritası belirledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 9 Aralık 2026, 20:07</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/almanya-surucusuz-araclarin-ticari-kullanima-gecisini-hizlandiracak-yeni-yol-haritasini-belirledi-966002.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı erdoğan&#x27;dan erol sayan&#x27;ın ailesine başsağlığı telefonu cumhurbaşkanı recep tayyip erdoğan, hayatını kaybeden türk sanat müziğinin usta bestekarı erol sayan&#x27;ın eşi zeynep sayan&#x27;a başsağlığı diledi. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 9 Aralık 2026, 19:11</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan&#x27;dan Erol Sayan&#x27;ın ailesine başsağlığı telefonu</h3>
+        <p>Cumhurbaşkanı Recep Tayyip Erdoğan, hayatını kaybeden Türk sanat müziğinin usta bestekarı Erol Sayan&#x27;ın eşi Zeynep Sayan&#x27;a başsağlığı diledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 9 Aralık 2026, 19:11</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-erol-sayanin-ailesine-bassagligi-telefonu-966001.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">SPOR</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="türkiye&#x27;nin takvime döneceği yeni formula 1 sezonunda değişiklikler formula 1&#x27;de 2026 sezonunun sona ermesinin ardından bbc spor, sprint yarışlarının sayısının artması ve portekiz ile i̇stanbul&#x27;un takvime dönmesi dahil, formula 1&#x27;de gelecek yıl neler beklendiğini inceledi. spor bbc türkçe" data-category="spor">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">SPOR</span>
+            <span class="source source-inline">BBC Türkçe · 9 Aralık 2026, 15:30</span>
+        </div>
+        <h3>Türkiye&#x27;nin takvime döneceği yeni Formula 1 sezonunda değişiklikler</h3>
+        <p>Formula 1&#x27;de 2026 sezonunun sona ermesinin ardından BBC Spor, sprint yarışlarının sayısının artması ve Portekiz ile İstanbul&#x27;un takvime dönmesi dahil, Formula 1&#x27;de gelecek yıl neler beklendiğini inceledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 9 Aralık 2026, 15:30</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c3y0x2255000o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
