@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">10 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">10 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 30</span><span class="stat-item"><strong>dünya</strong> 7</span><span class="stat-item"><strong>ekonomi</strong> 3</span><span class="stat-item"><strong>genel</strong> 17</span><span class="stat-item"><strong>teknoloji</strong> 2</span><span class="stat-item"><strong>spor</strong> 1</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">DÜNYA</span>
+        </div>
+        <h3>Almanya&#x27;nın doğusunda ilk kez yönetime gelen aşırı sağcı AfD neleri değiştirebilir?</h3>
+        <p>Almanya&#x27;da İkinci Dünya Savaşı&#x27;ndan bu yana ilk kez aşırı sağcı bir parti, bir eyaletin yönetimini üstlendi. Saksonya-Anhalt&#x27;ta iktidara gelen Almanya için Alternatif (AfD) partisi, kamu yayıncılığından göç ve eğitim politikalarına kadar birçok alanda değişiklik yapmayı planlıyor. Peki eyalet yönetiminin yetkileri, partinin bu hedeflerini hayata geçirmesine ne ölçüde olanak tanıyor?</p>
+        <div class="card-footer">
+            <span class="source">BBC Türkçe · 10 Aralık 2026, 10:50</span>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cwx2e65yevlno?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">TRT Haber · 10 Aralık 2026, 22:31</span>
+            </div>
+            <h3>Bakan Kacır: TÜRKSAT 7A uydumuzun çalışmalarına başladık</h3>
+            <p>Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, &quot;Yüksek hızlı veri iletim kapasitesi ve ek görev yükleriyle afet iletişimi, kamu hizmetleri ve güvenli haberleşme ihtiyaçlarımıza cevap verecek TÜRKSAT 7A uydumuzun çalışmalarına başladık.&quot; dedi.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-kacir-turksat-7a-uydumuzun-calismalarina-basladik-966150.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">TRT Haber · 10 Aralık 2026, 21:27</span>
+            </div>
+            <h3>Bakan Şimşek: 2027&#x27;de çok daha güçlü şekilde reel sektörü önceliklendireceğiz</h3>
+            <p>Hazine ve Maliye Bakanı Mehmet Şimşek, reel sektörün sıkıntılarının farkında olduklarını belirterek, &quot;Bu sıkıntıları hafifletmek için, özellikle finansmana erişimi artırmak için vergi politikalarıyla elimizden geleni yaptık ama 2027&#x27;de çok daha güçlü bir şekilde reel sektörü önceliklendireceğiz, reel sektöre destek vereceğiz.&quot; dedi.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/bakan-simsek-2027de-cok-daha-guclu-sekilde-reel-sektoru-onceliklendirecegiz-966146.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 10 Aralık 2026, 18:36</span>
+            </div>
+            <h3>Putin: Doğu Ukrayna&#x27;nın fethi &#x27;kaçınılmaz&#x27;</h3>
+            <p>Rusya Devlet Başkanı Vladimir Putin, her yıl düzenlenen ve halkın sorularını yanıtladığı uzun soluklu programda, zafere ulaşana kadar Ukrayna&#x27;da savaşa devam edeceğini söyledi.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cklyw8nqp03qo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 10 Aralık 2026, 17:40</span>
+            </div>
+            <h3>NASA&#x27;nın Ay Üssü projesi: İtalya&#x27;da üretilecek &#x27;astronot evi&#x27; hakkında bilinenler</h3>
+            <p>NASA&#x27;nın Ay&#x27;da kurmayı planladığı, astronotların yaşayıp araştırma yapması ve ileride derin uzay keşiflerine yardımcı olması planlanan Ay Üssü&#x27;nde kullanılacak ilk &quot;evin&quot; İtalya&#x27;da yapılması için anlaşmaya varıldı.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c9kgm745nvgvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">7 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="almanya&#x27;nın doğusunda ilk kez yönetime gelen aşırı sağcı afd neleri değiştirebilir? almanya&#x27;da i̇kinci dünya savaşı&#x27;ndan bu yana ilk kez aşırı sağcı bir parti, bir eyaletin yönetimini üstlendi. saksonya-anhalt&#x27;ta iktidara gelen almanya için alternatif (afd) partisi, kamu yayıncılığından göç ve eğitim politikalarına kadar birçok alanda değişiklik yapmayı planlıyor. peki eyalet yönetiminin yetkileri, partinin bu hedeflerini hayata geçirmesine ne ölçüde olanak tanıyor? dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 10 Aralık 2026, 10:50</span>
+        </div>
+        <h3>Almanya&#x27;nın doğusunda ilk kez yönetime gelen aşırı sağcı AfD neleri değiştirebilir?</h3>
+        <p>Almanya&#x27;da İkinci Dünya Savaşı&#x27;ndan bu yana ilk kez aşırı sağcı bir parti, bir eyaletin yönetimini üstlendi. Saksonya-Anhalt&#x27;ta iktidara gelen Almanya için Alternatif (AfD) partisi, kamu yayıncılığından göç ve eğitim politikalarına kadar birçok alanda değişiklik yapmayı planlıyor. Peki eyalet yönetiminin yetkileri, partinin bu hedeflerini hayata geçirmesine ne ölçüde olanak tanıyor?</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 10 Aralık 2026, 10:50</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cwx2e65yevlno?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan şimşek: 2027&#x27;de çok daha güçlü şekilde reel sektörü önceliklendireceğiz hazine ve maliye bakanı mehmet şimşek, reel sektörün sıkıntılarının farkında olduklarını belirterek, &quot;bu sıkıntıları hafifletmek için, özellikle finansmana erişimi artırmak için vergi politikalarıyla elimizden geleni yaptık ama 2027&#x27;de çok daha güçlü bir şekilde reel sektörü önceliklendireceğiz, reel sektöre destek vereceğiz.&quot; dedi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 10 Aralık 2026, 21:27</span>
+        </div>
+        <h3>Bakan Şimşek: 2027&#x27;de çok daha güçlü şekilde reel sektörü önceliklendireceğiz</h3>
+        <p>Hazine ve Maliye Bakanı Mehmet Şimşek, reel sektörün sıkıntılarının farkında olduklarını belirterek, &quot;Bu sıkıntıları hafifletmek için, özellikle finansmana erişimi artırmak için vergi politikalarıyla elimizden geleni yaptık ama 2027&#x27;de çok daha güçlü bir şekilde reel sektörü önceliklendireceğiz, reel sektöre destek vereceğiz.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 10 Aralık 2026, 21:27</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/bakan-simsek-2027de-cok-daha-guclu-sekilde-reel-sektoru-onceliklendirecegiz-966146.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="putin: doğu ukrayna&#x27;nın fethi &#x27;kaçınılmaz&#x27; rusya devlet başkanı vladimir putin, her yıl düzenlenen ve halkın sorularını yanıtladığı uzun soluklu programda, zafere ulaşana kadar ukrayna&#x27;da savaşa devam edeceğini söyledi. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 10 Aralık 2026, 18:36</span>
+        </div>
+        <h3>Putin: Doğu Ukrayna&#x27;nın fethi &#x27;kaçınılmaz&#x27;</h3>
+        <p>Rusya Devlet Başkanı Vladimir Putin, her yıl düzenlenen ve halkın sorularını yanıtladığı uzun soluklu programda, zafere ulaşana kadar Ukrayna&#x27;da savaşa devam edeceğini söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 10 Aralık 2026, 18:36</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cklyw8nqp03qo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="nasa&#x27;nın ay üssü projesi: i̇talya&#x27;da üretilecek &#x27;astronot evi&#x27; hakkında bilinenler nasa&#x27;nın ay&#x27;da kurmayı planladığı, astronotların yaşayıp araştırma yapması ve ileride derin uzay keşiflerine yardımcı olması planlanan ay üssü&#x27;nde kullanılacak ilk &quot;evin&quot; i̇talya&#x27;da yapılması için anlaşmaya varıldı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 10 Aralık 2026, 17:40</span>
+        </div>
+        <h3>NASA&#x27;nın Ay Üssü projesi: İtalya&#x27;da üretilecek &#x27;astronot evi&#x27; hakkında bilinenler</h3>
+        <p>NASA&#x27;nın Ay&#x27;da kurmayı planladığı, astronotların yaşayıp araştırma yapması ve ileride derin uzay keşiflerine yardımcı olması planlanan Ay Üssü&#x27;nde kullanılacak ilk &quot;evin&quot; İtalya&#x27;da yapılması için anlaşmaya varıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 10 Aralık 2026, 17:40</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c9kgm745nvgvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="fazla mı yıkanıyorsunuz? duşla ilgili yanlış inanışlar tiktok&#x27;ta milyarlarca görüntüleme toplayan #showertok etiketi altında, influencer&#x27;lar mütevazı duşu ayrıntılı bir güzellik ritüeline dönüştürüyor. peki tüm bu ekstra adımlar ve ürünler cildimize gerçekten fayda sağlıyor mu? i̇ki dermatolog, duşta temizlenmek için aslında ne yapmanız gerektiğini açıklıyor. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 10 Aralık 2026, 11:55</span>
+        </div>
+        <h3>Fazla mı yıkanıyorsunuz? Duşla ilgili yanlış inanışlar</h3>
+        <p>TikTok&#x27;ta milyarlarca görüntüleme toplayan #ShowerTok etiketi altında, influencer&#x27;lar mütevazı duşu ayrıntılı bir güzellik ritüeline dönüştürüyor. Peki tüm bu ekstra adımlar ve ürünler cildimize gerçekten fayda sağlıyor mu? İki dermatolog, duşta temizlenmek için aslında ne yapmanız gerektiğini açıklıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 10 Aralık 2026, 11:55</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cr5y1zdj4g0po?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="yeni nesil araç muayene dönemi ağustos 2027&#x27;de başlıyor ulaştırma ve altyapı bakanı abdulkadir uraloğlu, yeni nesil araç muayene istasyonlarına ilişkin, &quot;ağustos 2027&#x27;de devreye alıyoruz ve vatandaşın kredi kartı komisyonunu bu vesileyle kaldırmış olacağız. hayırlı, uğurlu olsun.&quot; dedi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 10 Aralık 2026, 20:31</span>
+        </div>
+        <h3>Yeni nesil araç muayene dönemi Ağustos 2027&#x27;de başlıyor</h3>
+        <p>Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, yeni nesil araç muayene istasyonlarına ilişkin, &quot;Ağustos 2027&#x27;de devreye alıyoruz ve vatandaşın kredi kartı komisyonunu bu vesileyle kaldırmış olacağız. Hayırlı, uğurlu olsun.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 10 Aralık 2026, 20:31</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/yeni-nesil-arac-muayene-donemi-agustos-2027de-basliyor-966144.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="meteorolojiden 22 il için sarı kodlu uyarı meteoroloji genel müdürlüğü (mgm), ankara&#x27;nın da aralarında bulunduğu 22 il için sarı kodlu meteorolojik uyarıda bulundu. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 10 Aralık 2026, 17:56</span>
+        </div>
+        <h3>Meteorolojiden 22 il için sarı kodlu uyarı</h3>
+        <p>Meteoroloji Genel Müdürlüğü (MGM), Ankara&#x27;nın da aralarında bulunduğu 22 il için sarı kodlu meteorolojik uyarıda bulundu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 10 Aralık 2026, 17:56</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/meteorolojiden-22-il-icin-sari-kodlu-uyari/4154746" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">3 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="bakan kacır: türksat 7a uydumuzun çalışmalarına başladık sanayi ve teknoloji bakanı mehmet fatih kacır, &quot;yüksek hızlı veri iletim kapasitesi ve ek görev yükleriyle afet iletişimi, kamu hizmetleri ve güvenli haberleşme ihtiyaçlarımıza cevap verecek türksat 7a uydumuzun çalışmalarına başladık.&quot; dedi. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 10 Aralık 2026, 22:31</span>
+        </div>
+        <h3>Bakan Kacır: TÜRKSAT 7A uydumuzun çalışmalarına başladık</h3>
+        <p>Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, &quot;Yüksek hızlı veri iletim kapasitesi ve ek görev yükleriyle afet iletişimi, kamu hizmetleri ve güvenli haberleşme ihtiyaçlarımıza cevap verecek TÜRKSAT 7A uydumuzun çalışmalarına başladık.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 10 Aralık 2026, 22:31</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-kacir-turksat-7a-uydumuzun-calismalarina-basladik-966150.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="merkez bankası politika faizini %36&#x27;da sabit tuttu türkiye cumhuriyet merkez bankası (tcmb) bugün yapılan para politikası kurulu (ppk) toplantısında politika faizini %36&#x27;da sabit tutma kararı aldı. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 10 Aralık 2026, 14:34</span>
+        </div>
+        <h3>Merkez Bankası politika faizini %36&#x27;da sabit tuttu</h3>
+        <p>Türkiye Cumhuriyet Merkez Bankası (TCMB) bugün yapılan Para Politikası Kurulu (PPK) toplantısında politika faizini %36&#x27;da sabit tutma kararı aldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 10 Aralık 2026, 14:34</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmd61pnldv58o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="abd&#x27;de fed faiz artırdı, 2027&#x27;de yeni artışların sinyalini verdi abd merkez bankası (fed), faiz oranlarını artırdı. fed, abd başkanı donald trump&#x27;ın faizlerin düşürülmesi yönündeki baskısına rağmen yeni artışların da muhtemel olduğuna işaret etti. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 10 Aralık 2026, 12:57</span>
+        </div>
+        <h3>ABD&#x27;de Fed faiz artırdı, 2027&#x27;de yeni artışların sinyalini verdi</h3>
+        <p>ABD Merkez Bankası (Fed), faiz oranlarını artırdı. Fed, ABD Başkanı Donald Trump&#x27;ın faizlerin düşürülmesi yönündeki baskısına rağmen yeni artışların da muhtemel olduğuna işaret etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 10 Aralık 2026, 12:57</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c9n705vze45lo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">17 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="cumhurbaşkanı erdoğan&#x27;dan bekir bozdağ&#x27;ın ailesine taziye ziyareti cumhurbaşkanı recep tayyip erdoğan, eski adalet bakanı ve ak parti şanlıurfa milletvekili bekir bozdağ&#x27;ın ailesine taziye ziyaretinde bulundu. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 10 Aralık 2026, 21:06</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan&#x27;dan Bekir Bozdağ&#x27;ın ailesine taziye ziyareti</h3>
+        <p>Cumhurbaşkanı Recep Tayyip Erdoğan, eski Adalet Bakanı ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ&#x27;ın ailesine taziye ziyaretinde bulundu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 10 Aralık 2026, 21:06</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-bekir-bozdagin-ailesine-taziye-ziyareti-966145.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı erdoğan&#x27;dan eski bakan bekir bozdağ&#x27;ın ailesine taziye ziyareti cumhurbaşkanı recep tayyip erdoğan, eski adalet bakanı ve ak parti şanlıurfa milletvekili bekir bozdağ&#x27;ın ailesine taziye ziyaretinde bulundu. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 10 Aralık 2026, 21:01</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan&#x27;dan eski Bakan Bekir Bozdağ&#x27;ın ailesine taziye ziyareti</h3>
+        <p>Cumhurbaşkanı Recep Tayyip Erdoğan, eski Adalet Bakanı ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ&#x27;ın ailesine taziye ziyaretinde bulundu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 10 Aralık 2026, 21:01</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-eski-bakan-bekir-bozdagin-ailesine-taziye-ziyareti/4154967" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="gadi eisenkot i̇srail&#x27;in yeni başbakanı oldu i̇srail parlamentosu knesset&#x27;te yapılan güven oylamasını basit çoğunlukla geçen gadi eisenkot, binyamin netanyahu&#x27;yu devirerek i̇srail&#x27;in yeni başbakanı oldu. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 10 Aralık 2026, 23:27</span>
+        </div>
+        <h3>Gadi Eisenkot İsrail&#x27;in yeni başbakanı oldu</h3>
+        <p>İsrail parlamentosu Knesset&#x27;te yapılan güven oylamasını basit çoğunlukla geçen Gadi Eisenkot, Binyamin Netanyahu&#x27;yu devirerek İsrail&#x27;in yeni başbakanı oldu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 10 Aralık 2026, 23:27</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmqx51gy4n8no?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="görevine iade edilen mardin belediye başkanı ahmet türk, bahçeli&#x27;ye teşekkür etti i̇çişleri bakanlığı, mardin büyükşehir belediye başkanı ahmet türk ve siirt belediye başkanı sofya alağaş&#x27;ın görevlerine iade edildiğini duyurdu. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 10 Aralık 2026, 20:54</span>
+        </div>
+        <h3>Görevine iade edilen Mardin Belediye Başkanı Ahmet Türk, Bahçeli&#x27;ye teşekkür etti</h3>
+        <p>İçişleri Bakanlığı, Mardin Büyükşehir Belediye Başkanı Ahmet Türk ve Siirt Belediye Başkanı Sofya Alağaş&#x27;ın görevlerine iade edildiğini duyurdu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 10 Aralık 2026, 20:54</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cjy5xvw41344o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="özgür özel, i̇zleme komisyonu&#x27;na üye verme şartını açıkladı yeni parti genel başkanı özgür özel, dem parti i̇mralı heyeti ile yeni parti genel merkezi&#x27;nde bir araya geldi. dem parti, toplantıda yeni parti ve özgür özel&#x27;e pkk lideri öcalan&#x27;ın değerlendirmelerini &quot;sözlü olarak aktardıklarını&quot; açıkladı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 10 Aralık 2026, 14:35</span>
+        </div>
+        <h3>Özgür Özel, İzleme Komisyonu&#x27;na üye verme şartını açıkladı</h3>
+        <p>Yeni Parti Genel Başkanı Özgür Özel, DEM Parti İmralı Heyeti ile Yeni Parti Genel Merkezi&#x27;nde bir araya geldi. DEM Parti, toplantıda Yeni Parti ve Özgür Özel&#x27;e PKK lideri Öcalan&#x27;ın değerlendirmelerini &quot;sözlü olarak aktardıklarını&quot; açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 10 Aralık 2026, 14:35</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cq3dg2z111pzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇mamoğlu i̇nşaat soruşturmasında mevlüt i̇mamoğlu gözaltına alındı i̇stanbul cumhuriyet başsavcılığı tarafından, i̇stanbul&#x27;un beylikdüzü ilçesinde i̇mamoğlu i̇nşaat isimli firma tarafından ruhsata aykırı olarak inşa edildiği öne sürülen dört ayrı projeye ilişkin iddialar üzerine soruşturma başlatıldı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 10 Aralık 2026, 10:06</span>
+        </div>
+        <h3>İmamoğlu İnşaat soruşturmasında Mevlüt İmamoğlu gözaltına alındı</h3>
+        <p>İstanbul Cumhuriyet Başsavcılığı tarafından, İstanbul&#x27;un Beylikdüzü ilçesinde İmamoğlu İnşaat isimli firma tarafından ruhsata aykırı olarak inşa edildiği öne sürülen dört ayrı projeye ilişkin iddialar üzerine soruşturma başlatıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 10 Aralık 2026, 10:06</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cm9w92l0wvg9o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇srail&#x27;de netanyahu dönemi sona erdi: eisenkot başbakan oldu i̇srail&#x27;de eisenkot başkanlığındaki kabinenin güvenoyu almasıyla netanyahu&#x27;nun aşırı sağcı iktidarı sona erdi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 10 Aralık 2026, 23:19</span>
+        </div>
+        <h3>İsrail&#x27;de Netanyahu dönemi sona erdi: Eisenkot başbakan oldu</h3>
+        <p>İsrail&#x27;de Eisenkot başkanlığındaki kabinenin güvenoyu almasıyla Netanyahu&#x27;nun aşırı sağcı iktidarı sona erdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 10 Aralık 2026, 23:19</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/israilde-netanyahu-donemi-sona-erdi-eisenkot-basbakan-oldu-966153.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kırmızı bültenle aranan suç örgütü üyesi türkiye&#x27;ye iade ediliyor i̇çişleri bakanlığı, kırmızı bültenle aranan organize suç örgütü üyesi özdemir davran&#x27;ın sırbistan&#x27;da yakalanarak türkiye&#x27;ye iade edilmek üzere tutuklandığını açıkladı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 10 Aralık 2026, 22:42</span>
+        </div>
+        <h3>Kırmızı bültenle aranan suç örgütü üyesi Türkiye&#x27;ye iade ediliyor</h3>
+        <p>İçişleri Bakanlığı, kırmızı bültenle aranan organize suç örgütü üyesi Özdemir Davran&#x27;ın Sırbistan&#x27;da yakalanarak Türkiye&#x27;ye iade edilmek üzere tutuklandığını açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 10 Aralık 2026, 22:42</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-suc-orgutu-uyesi-turkiyeye-iade-ediliyor-966151.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bm: batı şeria&#x27;daki zeytin hasadında i̇sraillilerin saldırıları son 20 yılın en yüksek seviyesinde birleşmiş milletler (bm), işgal altındaki batı şeria genelinde eylülden bu yana zeytin hasadıyla bağlantılı i̇sraillilerin filistinlilerin topraklarını gasbetmeye yönelik 469 saldırısının belgelendiğini belirterek bu rakamın, son 20 yılda kaydedilen en yüksek sayı olduğunu bildirdi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 10 Aralık 2026, 22:05</span>
+        </div>
+        <h3>BM: Batı Şeria&#x27;daki zeytin hasadında İsraillilerin saldırıları son 20 yılın en yüksek seviyesinde</h3>
+        <p>Birleşmiş Milletler (BM), işgal altındaki Batı Şeria genelinde eylülden bu yana zeytin hasadıyla bağlantılı İsraillilerin Filistinlilerin topraklarını gasbetmeye yönelik 469 saldırısının belgelendiğini belirterek bu rakamın, son 20 yılda kaydedilen en yüksek sayı olduğunu bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 10 Aralık 2026, 22:05</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/bm-bati-seriadaki-zeytin-hasadinda-israillilerin-saldirilari-son-20-yilin-en-yuksek-seviyesinde-966148.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="sağlık bakanı memişoğlu &quot;sağlıklı çocuk sağlıklı gelecek&quot; etkinliğine katıldı sağlık bakanı kemal memişoğlu, ankara&#x27;da &quot;sağlıklı çocuk sağlıklı gelecek&quot; etkinliğine katıldı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 10 Aralık 2026, 23:03</span>
+        </div>
+        <h3>Sağlık Bakanı Memişoğlu &quot;Sağlıklı Çocuk Sağlıklı Gelecek&quot; etkinliğine katıldı</h3>
+        <p>Sağlık Bakanı Kemal Memişoğlu, Ankara&#x27;da &quot;Sağlıklı Çocuk Sağlıklı Gelecek&quot; etkinliğine katıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 10 Aralık 2026, 23:03</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/saglik-bakani-memisoglu-saglikli-cocuk-saglikli-gelecek-etkinligine-katildi/4155063" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı erdoğan&#x27;dan regaip kandili mesajı cumhurbaşkanı recep tayyip erdoğan, regaip kandili&#x27;ni ve mübarek üç ayları kutladı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 10 Aralık 2026, 19:41</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan&#x27;dan Regaip Kandili mesajı</h3>
+        <p>Cumhurbaşkanı Recep Tayyip Erdoğan, Regaip Kandili&#x27;ni ve mübarek üç ayları kutladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 10 Aralık 2026, 19:41</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-regaip-kandili-mesaji/4154919" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="beylikdüzü&#x27;nde kar topu nedeniyle çocuğu darbeden zanlı yeniden gözaltına alınarak tutuklandı beylikdüzü&#x27;nde çocukların attığı kar topunun dairenin camına isabet etmesi üzerine çıkan tartışmada bir çocuğu darbettiği gerekçesiyle hakkında daha önce adli kontrol tedbiri uygulanan şüpheli, itiraz üzerine yeniden gözaltına alınarak tutuklandı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 10 Aralık 2026, 18:26</span>
+        </div>
+        <h3>Beylikdüzü&#x27;nde kar topu nedeniyle çocuğu darbeden zanlı yeniden gözaltına alınarak tutuklandı</h3>
+        <p>Beylikdüzü&#x27;nde çocukların attığı kar topunun dairenin camına isabet etmesi üzerine çıkan tartışmada bir çocuğu darbettiği gerekçesiyle hakkında daha önce adli kontrol tedbiri uygulanan şüpheli, itiraz üzerine yeniden gözaltına alınarak tutuklandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 10 Aralık 2026, 18:26</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/beylikduzunde-kar-topu-nedeniyle-cocugu-darbeden-zanli-yeniden-gozaltina-alinarak-tutuklandi/4154801" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="rize&#x27;de aranan cinayet zanlısı ali apar yaralı olarak yakalandı rize&#x27;nin güneysu ilçesinde 4 aralık&#x27;ta işlenen cinayetin şüphelisi ali apar, yaralı olarak yakalandı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 10 Aralık 2026, 22:34</span>
+        </div>
+        <h3>Rize&#x27;de aranan cinayet zanlısı Ali Apar yaralı olarak yakalandı</h3>
+        <p>Rize&#x27;nin Güneysu ilçesinde 4 Aralık&#x27;ta işlenen cinayetin şüphelisi Ali Apar, yaralı olarak yakalandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 10 Aralık 2026, 22:34</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/rizede-aranan-cinayet-zanlisi-ali-apar-yarali-olarak-yakalandi/4155043" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="turistler bir bölümü donan çıldır gölü&#x27;nde atlı kızak heyecanı yaşadı kars ile ardahan sınırında yer alan ve soğuk havanın etkisiyle bir bölümü donan çıldır gölü&#x27;nde faaliyetlerine başlayan atlı kızakçılar, turistlere keyifli anlar yaşattı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 10 Aralık 2026, 21:20</span>
+        </div>
+        <h3>Turistler bir bölümü donan Çıldır Gölü&#x27;nde atlı kızak heyecanı yaşadı</h3>
+        <p>Kars ile Ardahan sınırında yer alan ve soğuk havanın etkisiyle bir bölümü donan Çıldır Gölü&#x27;nde faaliyetlerine başlayan atlı kızakçılar, turistlere keyifli anlar yaşattı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 10 Aralık 2026, 21:20</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/turistler-bir-bolumu-donan-cildir-golunde-atli-kizak-heyecani-yasadi/4154987" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇letişim başkanlığının &quot;ayın tarihi&quot; dergisinin kasım sayısı yayımlandı cumhurbaşkanlığı i̇letişim başkanlığınca hazırlanan &quot;ayın tarihi&quot; dergisinin kasım sayısı okuyucuyla buluştu. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 10 Aralık 2026, 20:04</span>
+        </div>
+        <h3>İletişim Başkanlığının &quot;Ayın Tarihi&quot; dergisinin kasım sayısı yayımlandı</h3>
+        <p>Cumhurbaşkanlığı İletişim Başkanlığınca hazırlanan &quot;Ayın Tarihi&quot; dergisinin kasım sayısı okuyucuyla buluştu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 10 Aralık 2026, 20:04</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/iletisim-baskanliginin-ayin-tarihi-dergisinin-kasim-sayisi-yayimlandi/4154936" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="yurt genelinde regaip kandili idrak edildi i̇slam aleminde rahmeti ve bereketi bol &quot;üç ayların&quot; başlangıcını simgeleyen regaip kandili yurt genelindeki camilerde idrak edildi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 10 Aralık 2026, 19:16</span>
+        </div>
+        <h3>Yurt genelinde Regaip Kandili idrak edildi</h3>
+        <p>İslam aleminde rahmeti ve bereketi bol &quot;üç ayların&quot; başlangıcını simgeleyen Regaip Kandili yurt genelindeki camilerde idrak edildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 10 Aralık 2026, 19:16</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/yurt-genelinde-regaip-kandili-idrak-edildi/4154895" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="başkentte olumsuz hava şartları nedeniyle yarın kent genelinde eğitim öğretime ara verildi ankara valiliği, olumsuz hava şartları nedeniyle yarın kent genelinde eğitim öğretime ara verildiğini bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 10 Aralık 2026, 18:48</span>
+        </div>
+        <h3>Başkentte olumsuz hava şartları nedeniyle yarın kent genelinde eğitim öğretime ara verildi</h3>
+        <p>Ankara Valiliği, olumsuz hava şartları nedeniyle yarın kent genelinde eğitim öğretime ara verildiğini bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 10 Aralık 2026, 18:48</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/baskentte-olumsuz-hava-sartlari-nedeniyle-yarin-kent-genelinde-egitim-ogretime-ara-verildi/4154834" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">2 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="bakan güler, suriyeli mevkidaşı ile görüştü milli savunma bakanı yaşar güler, suriye savunma bakanı tümgeneral murhaf ebu kasra ile telefon görüşmesi gerçekleştirdi. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 10 Aralık 2026, 21:45</span>
+        </div>
+        <h3>Bakan Güler, Suriyeli mevkidaşı ile görüştü</h3>
+        <p>Milli Savunma Bakanı Yaşar Güler, Suriye Savunma Bakanı Tümgeneral Murhaf Ebu Kasra ile telefon görüşmesi gerçekleştirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 10 Aralık 2026, 21:45</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-guler-suriyeli-mevkidasi-ile-gorustu-966147.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="abd siber komutanlığının iki ağının siber saldırıya uğradığı öne sürüldü abd siber komutanlığının kurum içi faaliyetlerde kullanılan iki ağının siber saldırıya uğradığı iddia edildi. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 10 Aralık 2026, 22:18</span>
+        </div>
+        <h3>ABD Siber Komutanlığının iki ağının siber saldırıya uğradığı öne sürüldü</h3>
+        <p>ABD Siber Komutanlığının kurum içi faaliyetlerde kullanılan iki ağının siber saldırıya uğradığı iddia edildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 10 Aralık 2026, 22:18</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/abd-siber-komutanliginin-iki-aginin-siber-saldiriya-ugradigi-one-suruldu-966149.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">SPOR</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="trabzonspor, jablonec&#x27;i mağlup etti trabzonspor, uefa konferans ligi&#x27;nde jablonec&#x27;i 2-0 yendi. spor trt haber" data-category="spor">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">SPOR</span>
+            <span class="source source-inline">TRT Haber · 10 Aralık 2026, 22:48</span>
+        </div>
+        <h3>Trabzonspor, Jablonec&#x27;i mağlup etti</h3>
+        <p>Trabzonspor, UEFA Konferans Ligi&#x27;nde Jablonec&#x27;i 2-0 yendi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 10 Aralık 2026, 22:48</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/trabzonspor-jabloneci-maglup-etti-966152.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
