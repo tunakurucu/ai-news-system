@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">12 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">11 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 30</span><span class="stat-item"><strong>ekonomi</strong> 2</span><span class="stat-item"><strong>genel</strong> 17</span><span class="stat-item"><strong>dünya</strong> 8</span><span class="stat-item"><strong>teknoloji</strong> 2</span><span class="stat-item"><strong>spor</strong> 1</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">EKONOMI</span>
+        </div>
+        <h3>Cumhurbaşkanı Yardımcısı Yılmaz: Türkiye, yetişmiş insanların meslek hayatlarını planlayabilecekleri bir ülke olmalı</h3>
+        <p>Cumhurbaşkanı Yardımcısı Yılmaz, &quot;Türkiye, nitelikli yatırımcı için uzun vadeli bir üretim merkezi olmak istiyorsa yetişmiş insanların da meslek hayatlarını uzun vadeli planlayabilecekleri bir ülke olmak durumundadır.&quot; dedi.</p>
+        <div class="card-footer">
+            <span class="source">Anadolu Ajansı · 11 Aralık 2026, 16:33</span>
+            <a class="read-link" href="https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmaz-turkiye-yetismis-insanlarin-meslek-hayatlarini-planlayabilecekleri-bir-ulke-olmali/4155883" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">BBC Türkçe · 11 Aralık 2026, 20:50</span>
+            </div>
+            <h3>Başbakanlık koltuğunu kaybeden Netanyahu bundan sonra ne yapacak?</h3>
+            <p>BBC&#x27;nin baş uluslararası muhabiri Lyse Doucet yazdı: Aradan 30 yıl geçmesine rağmen, &quot;Pes etmeyiz, savaşırız&quot; sloganı hâlâ Netanyahu&#x27;nun siyasi ruhunu tanımlıyor.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c6dx171p42qvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 11 Aralık 2026, 03:15</span>
+            </div>
+            <h3>Trump: Irak, Türkiye&#x27;nin S-400 hava savunma sistemini satın almayı değerlendiriyor</h3>
+            <p>ABD Başkanı Donald Trump 10 Aralık Perşembe günü, Irak&#x27;ın Türkiye&#x27;nin Rus yapımı S-400 hava savunma sistemlerini satın almayı değerlendirdiğini belirterek, konuyu gelecek hafta Cumhurbaşkanı Recep Tayyip Erdoğan ile görüşeceğini söyledi.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cm36gy88pgxzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">BBC Türkçe · 11 Aralık 2026, 11:13</span>
+            </div>
+            <h3>Ahmet Türk Mardin Belediyesi&#x27;nde: &#x27;Adımları önemsiyoruz ama yeterli görmüyoruz&#x27;</h3>
+            <p>Ahmet Türk, yaklaşık iki yıl önce İçişleri Bakanlığı kararıyla uzaklaştırıldığı Mardin Büyükşehir Belediye Başkanlığı&#x27;na 11 Aralık&#x27;ta geri döndü. Türk, belediye gelişi sonrası bir konuşma yaptı ve &quot;Elbette ki bu atılmış olan adımları önemsiyoruz ama asla yeterli görmüyoruz&quot; dedi.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c64gnyvd81pro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">TRT Haber · 12 Aralık 2026, 00:03</span>
+            </div>
+            <h3>Türkiye&#x27;den Somali&#x27;ye başsağlığı mesajı</h3>
+            <p>Dışişleri Bakanlığı, Somali&#x27;de orduya ait helikopterin düşmesi sonucu hayatını kaybedenler için taziye mesajı yayımladı.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/gundem/turkiyeden-somaliye-bassagligi-mesaji-966294.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">2 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="cumhurbaşkanı yardımcısı yılmaz: türkiye, yetişmiş insanların meslek hayatlarını planlayabilecekleri bir ülke olmalı cumhurbaşkanı yardımcısı yılmaz, &quot;türkiye, nitelikli yatırımcı için uzun vadeli bir üretim merkezi olmak istiyorsa yetişmiş insanların da meslek hayatlarını uzun vadeli planlayabilecekleri bir ülke olmak durumundadır.&quot; dedi. ekonomi anadolu ajansı" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">Anadolu Ajansı · 11 Aralık 2026, 16:33</span>
+        </div>
+        <h3>Cumhurbaşkanı Yardımcısı Yılmaz: Türkiye, yetişmiş insanların meslek hayatlarını planlayabilecekleri bir ülke olmalı</h3>
+        <p>Cumhurbaşkanı Yardımcısı Yılmaz, &quot;Türkiye, nitelikli yatırımcı için uzun vadeli bir üretim merkezi olmak istiyorsa yetişmiş insanların da meslek hayatlarını uzun vadeli planlayabilecekleri bir ülke olmak durumundadır.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 11 Aralık 2026, 16:33</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmaz-turkiye-yetismis-insanlarin-meslek-hayatlarini-planlayabilecekleri-bir-ulke-olmali/4155883" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇mamoğlu i̇nşaat&#x27;a yönelik soruşturmada mevlüt i̇mamoğlu tutuklandı i̇stanbul&#x27;da, i̇mamoğlu i̇nşaat tarafından ruhsata aykırı inşaat projeleri yapılarak haksız kazanç elde edildiği iddialarına ilişkin yürütülen soruşturma kapsamında ekrem i̇mamoğlu&#x27;nun akrabası mevlüt i̇mamoğlu tutuklandı. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 11 Aralık 2026, 23:23</span>
+        </div>
+        <h3>İmamoğlu İnşaat&#x27;a yönelik soruşturmada Mevlüt İmamoğlu tutuklandı</h3>
+        <p>İstanbul&#x27;da, İmamoğlu İnşaat tarafından ruhsata aykırı inşaat projeleri yapılarak haksız kazanç elde edildiği iddialarına ilişkin yürütülen soruşturma kapsamında Ekrem İmamoğlu&#x27;nun akrabası Mevlüt İmamoğlu tutuklandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 11 Aralık 2026, 23:23</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/imamoglu-insaata-yonelik-sorusturmada-mevlut-imamoglu-tutuklandi-966292.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">17 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="başbakanlık koltuğunu kaybeden netanyahu bundan sonra ne yapacak? bbc&#x27;nin baş uluslararası muhabiri lyse doucet yazdı: aradan 30 yıl geçmesine rağmen, &quot;pes etmeyiz, savaşırız&quot; sloganı hâlâ netanyahu&#x27;nun siyasi ruhunu tanımlıyor. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 11 Aralık 2026, 20:50</span>
+        </div>
+        <h3>Başbakanlık koltuğunu kaybeden Netanyahu bundan sonra ne yapacak?</h3>
+        <p>BBC&#x27;nin baş uluslararası muhabiri Lyse Doucet yazdı: Aradan 30 yıl geçmesine rağmen, &quot;Pes etmeyiz, savaşırız&quot; sloganı hâlâ Netanyahu&#x27;nun siyasi ruhunu tanımlıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 11 Aralık 2026, 20:50</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6dx171p42qvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ahmet türk mardin belediyesi&#x27;nde: &#x27;adımları önemsiyoruz ama yeterli görmüyoruz&#x27; ahmet türk, yaklaşık iki yıl önce i̇çişleri bakanlığı kararıyla uzaklaştırıldığı mardin büyükşehir belediye başkanlığı&#x27;na 11 aralık&#x27;ta geri döndü. türk, belediye gelişi sonrası bir konuşma yaptı ve &quot;elbette ki bu atılmış olan adımları önemsiyoruz ama asla yeterli görmüyoruz&quot; dedi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 11 Aralık 2026, 11:13</span>
+        </div>
+        <h3>Ahmet Türk Mardin Belediyesi&#x27;nde: &#x27;Adımları önemsiyoruz ama yeterli görmüyoruz&#x27;</h3>
+        <p>Ahmet Türk, yaklaşık iki yıl önce İçişleri Bakanlığı kararıyla uzaklaştırıldığı Mardin Büyükşehir Belediye Başkanlığı&#x27;na 11 Aralık&#x27;ta geri döndü. Türk, belediye gelişi sonrası bir konuşma yaptı ve &quot;Elbette ki bu atılmış olan adımları önemsiyoruz ama asla yeterli görmüyoruz&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 11 Aralık 2026, 11:13</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c64gnyvd81pro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="somali meclis başkanı nur, cumhurbaşkanı erdoğan&#x27;a 1916 tarihli himaye anlaşması&#x27;nı sundu somali federal parlamentosu halk meclisi başkanı nur, cumhurbaşkanı recep tayyip erdoğan&#x27;a osmanlı devleti ile somali&#x27;deki derviş hareketi arasında 5 kasım 1916&#x27;da imzalanan himaye anlaşması&#x27;nın bir suretini takdim etti. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 11 Aralık 2026, 21:39</span>
+        </div>
+        <h3>Somali Meclis Başkanı Nur, Cumhurbaşkanı Erdoğan&#x27;a 1916 tarihli Himaye Anlaşması&#x27;nı sundu</h3>
+        <p>Somali Federal Parlamentosu Halk Meclisi Başkanı Nur, Cumhurbaşkanı Recep Tayyip Erdoğan&#x27;a Osmanlı Devleti ile Somali&#x27;deki Derviş Hareketi arasında 5 Kasım 1916&#x27;da imzalanan Himaye Anlaşması&#x27;nın bir suretini takdim etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 11 Aralık 2026, 21:39</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/dunya/somali-meclis-baskani-nur-cumhurbaskani-erdogana-1916-tarihli-himaye-anlasmasini-sundu/4156218" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="deniz yavuzyılmaz&#x27;ın istifasının nedeni ne, yeni parti ne diyor? yeni parti genel başkan yardımcısı ve zonguldak milletvekili deniz yavuzyılmaz, partisinden ve parti bünyesindeki görevlerinden istifa ettiğini açıkladı. bbc türkçe yeni partili yetkilerle istifanın arka planını konuştu. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 11 Aralık 2026, 14:34</span>
+        </div>
+        <h3>Deniz Yavuzyılmaz&#x27;ın istifasının nedeni ne, Yeni Parti ne diyor?</h3>
+        <p>Yeni Parti Genel Başkan Yardımcısı ve Zonguldak Milletvekili Deniz Yavuzyılmaz, partisinden ve parti bünyesindeki görevlerinden istifa ettiğini açıkladı. BBC Türkçe Yeni Partili yetkilerle istifanın arka planını konuştu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 11 Aralık 2026, 14:34</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6ewvqpw749ro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="&#x27;ortak gelecekte biriz&#x27; çalıştay serisinin bursa buluşması yapıldı i̇letişim başkanlığı tarafından &quot;ortak gelecekte biriz&quot; stratejik i̇letişim kampanyası kapsamında sürdürülen çalıştay serisinin bursa buluşması gerçekleştirildi. çalıştayda terörsüz türkiye sürecinin siyasi, hukuki ve toplumsal boyutları ile yerel düzeydeki iletişim ihtiyaçları ele alındı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 11 Aralık 2026, 22:31</span>
+        </div>
+        <h3>&#x27;Ortak Gelecekte Biriz&#x27; çalıştay serisinin Bursa buluşması yapıldı</h3>
+        <p>İletişim Başkanlığı tarafından &quot;Ortak Gelecekte Biriz&quot; Stratejik İletişim Kampanyası kapsamında sürdürülen çalıştay serisinin Bursa buluşması gerçekleştirildi. Çalıştayda Terörsüz Türkiye sürecinin siyasi, hukuki ve toplumsal boyutları ile yerel düzeydeki iletişim ihtiyaçları ele alındı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 11 Aralık 2026, 22:31</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/ortak-gelecekte-biriz-calistay-serisinin-bursa-bulusmasi-yapildi-966289.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tbmm başkanı kurtulmuş, suriye cumhurbaşkanı şara ile görüştü türkiye büyük millet meclisi (tbmm) başkanı numan kurtulmuş, resmi ziyaret dolayısıyla bulunduğu şam’da, suriye cumhurbaşkanı ahmed şara tarafından kabul edildi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 11 Aralık 2026, 22:06</span>
+        </div>
+        <h3>TBMM Başkanı Kurtulmuş, Suriye Cumhurbaşkanı Şara ile görüştü</h3>
+        <p>Türkiye Büyük Millet Meclisi (TBMM) Başkanı Numan Kurtulmuş, resmi ziyaret dolayısıyla bulunduğu Şam’da, Suriye Cumhurbaşkanı Ahmed Şara tarafından kabul edildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 11 Aralık 2026, 22:06</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/tbmm-baskani-kurtulmus-suriye-cumhurbaskani-sara-ile-gorustu-966288.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bartın&#x27;da maden ocağındaki göçükle ilgili bir şüpheli daha tutuklandı bartın&#x27;ın amasra ilçesinde 3 kişinin hayatını kaybettiği, 13 kişinin yaralandığı özel maden ocağındaki parlama ve göçükle ilgili dün tutuklanan 4 işletme sorumlusunun ardından bir işletme sorumlusu daha tutuklandı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 11 Aralık 2026, 21:58</span>
+        </div>
+        <h3>Bartın&#x27;da maden ocağındaki göçükle ilgili bir şüpheli daha tutuklandı</h3>
+        <p>Bartın&#x27;ın Amasra ilçesinde 3 kişinin hayatını kaybettiği, 13 kişinin yaralandığı özel maden ocağındaki parlama ve göçükle ilgili dün tutuklanan 4 işletme sorumlusunun ardından bir işletme sorumlusu daha tutuklandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 11 Aralık 2026, 21:58</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/bartinda-maden-ocagindaki-gocukle-ilgili-bir-supheli-daha-tutuklandi-966287.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="zorlu: hep birlikte türk dünyası olduğumuzda aşamayacağımız hiçbir engel yoktur ak parti genel başkan yardımcısı ve türk devletleri ile i̇lişkiler başkanı prof. dr. kürşad zorlu, &quot;bir olduğumuzda, iri olduğumuzda, diri olduğumuzda, kardeş olduğumuzda ve hep birlikte türk dünyası olduğumuzda aşamayacağımız hiçbir engel yoktur&quot; dedi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 11 Aralık 2026, 21:45</span>
+        </div>
+        <h3>Zorlu: Hep birlikte Türk dünyası olduğumuzda aşamayacağımız hiçbir engel yoktur</h3>
+        <p>AK Parti Genel Başkan Yardımcısı ve Türk Devletleri ile İlişkiler Başkanı Prof. Dr. Kürşad Zorlu, &quot;Bir olduğumuzda, iri olduğumuzda, diri olduğumuzda, kardeş olduğumuzda ve hep birlikte Türk dünyası olduğumuzda aşamayacağımız hiçbir engel yoktur&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 11 Aralık 2026, 21:45</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turk-dunyasi/zorlu-hep-birlikte-turk-dunyasi-oldugumuzda-asamayacagimiz-hicbir-engel-yoktur-966286.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bartın&#x27;da 3 kişinin öldüğü maden ocağındaki göçükle ilgili bir şüpheli daha tutuklandı bartın&#x27;ın amasra ilçesinde 3 kişinin hayatını kaybettiği, 13 kişinin yaralandığı özel maden ocağındaki parlama ve göçükle ilgili dün tutuklanan 4 işletme sorumlusunun ardından bir işletme sorumlusu daha cezaevine gönderildi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 11 Aralık 2026, 20:19</span>
+        </div>
+        <h3>Bartın&#x27;da 3 kişinin öldüğü maden ocağındaki göçükle ilgili bir şüpheli daha tutuklandı</h3>
+        <p>Bartın&#x27;ın Amasra ilçesinde 3 kişinin hayatını kaybettiği, 13 kişinin yaralandığı özel maden ocağındaki parlama ve göçükle ilgili dün tutuklanan 4 işletme sorumlusunun ardından bir işletme sorumlusu daha cezaevine gönderildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 11 Aralık 2026, 20:19</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bartinda-3-kisinin-oldugu-maden-ocagindaki-gocukle-ilgili-bir-supheli-daha-tutuklandi/4156153" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ak parti genel başkan yardımcısı zorlu: hep birlikte türk dünyası olduğumuzda aşamayacağımız hiçbir engel yoktur ak parti genel başkan yardımcısı ve türk devletleri ile i̇lişkiler başkanı zorlu, &quot;bir olduğumuzda, iri olduğumuzda, diri olduğumuzda, kardeş olduğumuzda ve hep birlikte türk dünyası olduğumuzda aşamayacağımız hiçbir engel yoktur.&quot; dedi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 11 Aralık 2026, 18:29</span>
+        </div>
+        <h3>AK Parti Genel Başkan Yardımcısı Zorlu: Hep birlikte Türk dünyası olduğumuzda aşamayacağımız hiçbir engel yoktur</h3>
+        <p>AK Parti Genel Başkan Yardımcısı ve Türk Devletleri ile İlişkiler Başkanı Zorlu, &quot;Bir olduğumuzda, iri olduğumuzda, diri olduğumuzda, kardeş olduğumuzda ve hep birlikte Türk dünyası olduğumuzda aşamayacağımız hiçbir engel yoktur.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 11 Aralık 2026, 18:29</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-hep-birlikte-turk-dunyasi-oldugumuzda-asamayacagimiz-hicbir-engel-yoktur/4156054" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="mi̇t başkanı kalın: kuralların, kurumların ve normların aşındığı bir evrendeyiz mi̇t başkanı kalın, &quot;kuralların, kurumların ve normların aşındığı bir evrendeyiz. kurallar var ama uygulanabilirlikleri tartışmalı. kurumlar varlığını sürdürüyor ama işlevleri dönüşmüş durumda.&quot; dedi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 11 Aralık 2026, 19:04</span>
+        </div>
+        <h3>MİT Başkanı Kalın: Kuralların, kurumların ve normların aşındığı bir evrendeyiz</h3>
+        <p>MİT Başkanı Kalın, &quot;Kuralların, kurumların ve normların aşındığı bir evrendeyiz. Kurallar var ama uygulanabilirlikleri tartışmalı. Kurumlar varlığını sürdürüyor ama işlevleri dönüşmüş durumda.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 11 Aralık 2026, 19:04</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/mit-baskani-kalin-kurallarin-kurumlarin-ve-normlarin-asindigi-bir-evrendeyiz/4156084" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="deniz kuvvetleri komutanı oramiral tatlıoğlu&#x27;na brezilya&#x27;dan liyakat nişanı milli savunma bakanlığı, deniz kuvvetleri komutanı oramiral ercüment tatlıoğlu&#x27;na brezilya tarafından &quot;deniz kuvvetleri liyakat nişanı&quot; tevcih edildiğini bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 11 Aralık 2026, 18:49</span>
+        </div>
+        <h3>Deniz Kuvvetleri Komutanı Oramiral Tatlıoğlu&#x27;na Brezilya&#x27;dan liyakat nişanı</h3>
+        <p>Milli Savunma Bakanlığı, Deniz Kuvvetleri Komutanı Oramiral Ercüment Tatlıoğlu&#x27;na Brezilya tarafından &quot;Deniz Kuvvetleri Liyakat Nişanı&quot; tevcih edildiğini bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 11 Aralık 2026, 18:49</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/deniz-kuvvetleri-komutani-oramiral-tatliogluna-brezilyadan-liyakat-nisani/4156078" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="öğretmenlerin 2027 yarıyıl mazerete bağlı yer değiştirme başvuruları 21 aralık&#x27;ta başlayacak milli eğitim bakanlığınca resmi eğitim kurumlarında görev yapan kadrolu öğretmenlerin 2027 yarıyıl tatili mazerete bağlı yer değiştirme başvuruları 21 aralık&#x27;ta başlayacak. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 11 Aralık 2026, 16:51</span>
+        </div>
+        <h3>Öğretmenlerin 2027 yarıyıl mazerete bağlı yer değiştirme başvuruları 21 Aralık&#x27;ta başlayacak</h3>
+        <p>Milli Eğitim Bakanlığınca resmi eğitim kurumlarında görev yapan kadrolu öğretmenlerin 2027 yarıyıl tatili mazerete bağlı yer değiştirme başvuruları 21 Aralık&#x27;ta başlayacak.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 11 Aralık 2026, 16:51</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ogretmenlerin-2027-yariyil-mazerete-bagli-yer-degistirme-basvurulari-21-aralikta-baslayacak/4155914" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="soykırımcı i̇srail okul bahçesini vurdu katil i̇srail ordusu gazze&#x27;de yerinden edilenlerin sığındığı okul bahçesindeki çadıra saldırı düzenledi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 12 Aralık 2026, 00:07</span>
+        </div>
+        <h3>Soykırımcı İsrail okul bahçesini vurdu</h3>
+        <p>Katil İsrail ordusu Gazze&#x27;de yerinden edilenlerin sığındığı okul bahçesindeki çadıra saldırı düzenledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 12 Aralık 2026, 00:07</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/soykirimci-israil-okul-bahcesini-vurdu-966295.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="24,8 milyon liralık dolandırıcılığa 5 ilde operasyon: 6 şüpheli tutuklandı kendilerini kolluk görevlisi olarak tanıtıp dolandırıcılık yapan şüphelilere yönelik 5 ilde jandarma tarafından düzenlenen eş zamanlı operasyonlarda gözaltına alınan 9 şüpheliden 6&#x27;sı tutuklandı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 11 Aralık 2026, 23:28</span>
+        </div>
+        <h3>24,8 milyon liralık dolandırıcılığa 5 ilde operasyon: 6 şüpheli tutuklandı</h3>
+        <p>Kendilerini kolluk görevlisi olarak tanıtıp dolandırıcılık yapan şüphelilere yönelik 5 ilde jandarma tarafından düzenlenen eş zamanlı operasyonlarda gözaltına alınan 9 şüpheliden 6&#x27;sı tutuklandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 11 Aralık 2026, 23:28</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/248-milyon-liralik-dolandiriciliga-5-ilde-operasyon-6-supheli-tutuklandi-966293.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="sarıyer&#x27;de karaya oturan gemiden dökülen nohutlar sahili kapladı sarıyer&#x27;de fırtına nedeniyle karaya oturan kuru yük gemisinin ambarından denize dökülen nohutlar, dalgaların etkisiyle sahile yayıldı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 11 Aralık 2026, 22:46</span>
+        </div>
+        <h3>Sarıyer&#x27;de karaya oturan gemiden dökülen nohutlar sahili kapladı</h3>
+        <p>Sarıyer&#x27;de fırtına nedeniyle karaya oturan kuru yük gemisinin ambarından denize dökülen nohutlar, dalgaların etkisiyle sahile yayıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 11 Aralık 2026, 22:46</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/sariyerde-karaya-oturan-gemiden-dokulen-nohutlar-sahili-kapladi-966290.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="60 saniyede bugün (11 aralık 2026) türkiye ve dünya gündeminin 60 saniyelik özeti. ajet&#x27;in katkılarıyla... genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 11 Aralık 2026, 16:08</span>
+        </div>
+        <h3>60 saniyede bugün (11 Aralık 2026)</h3>
+        <p>Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet&#x27;in katkılarıyla...</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 11 Aralık 2026, 16:08</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-11-aralik-2026/4155811" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">8 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="trump: irak, türkiye&#x27;nin s-400 hava savunma sistemini satın almayı değerlendiriyor abd başkanı donald trump 10 aralık perşembe günü, irak&#x27;ın türkiye&#x27;nin rus yapımı s-400 hava savunma sistemlerini satın almayı değerlendirdiğini belirterek, konuyu gelecek hafta cumhurbaşkanı recep tayyip erdoğan ile görüşeceğini söyledi. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 11 Aralık 2026, 03:15</span>
+        </div>
+        <h3>Trump: Irak, Türkiye&#x27;nin S-400 hava savunma sistemini satın almayı değerlendiriyor</h3>
+        <p>ABD Başkanı Donald Trump 10 Aralık Perşembe günü, Irak&#x27;ın Türkiye&#x27;nin Rus yapımı S-400 hava savunma sistemlerini satın almayı değerlendirdiğini belirterek, konuyu gelecek hafta Cumhurbaşkanı Recep Tayyip Erdoğan ile görüşeceğini söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 11 Aralık 2026, 03:15</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cm36gy88pgxzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="türkiye&#x27;den somali&#x27;ye başsağlığı mesajı dışişleri bakanlığı, somali&#x27;de orduya ait helikopterin düşmesi sonucu hayatını kaybedenler için taziye mesajı yayımladı. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 12 Aralık 2026, 00:03</span>
+        </div>
+        <h3>Türkiye&#x27;den Somali&#x27;ye başsağlığı mesajı</h3>
+        <p>Dışişleri Bakanlığı, Somali&#x27;de orduya ait helikopterin düşmesi sonucu hayatını kaybedenler için taziye mesajı yayımladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 12 Aralık 2026, 00:03</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/turkiyeden-somaliye-bassagligi-mesaji-966294.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ak parti genel başkanvekili ala: devletimizi ve milletimizi geleceğe taşımak için kararlı bir çaba yürütmekteyiz ak parti genel başkanvekili ala, &quot;çatışma bölgelerine yakınlığın yarattığı bu kırılgan güvenlik ortamında, devletimizi ve milletimizi hem korumak hem de geleceğe taşımak için kararlı bir çaba yürütmekteyiz.&quot; ifadelerini kullandı. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 11 Aralık 2026, 20:07</span>
+        </div>
+        <h3>AK Parti Genel Başkanvekili Ala: Devletimizi ve milletimizi geleceğe taşımak için kararlı bir çaba yürütmekteyiz</h3>
+        <p>AK Parti Genel Başkanvekili Ala, &quot;Çatışma bölgelerine yakınlığın yarattığı bu kırılgan güvenlik ortamında, devletimizi ve milletimizi hem korumak hem de geleceğe taşımak için kararlı bir çaba yürütmekteyiz.&quot; ifadelerini kullandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 11 Aralık 2026, 20:07</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskanvekili-ala-devletimizi-ve-milletimizi-gelecege-tasimak-icin-kararli-bir-caba-yurutmekteyiz/4156135" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ukrayna&#x27;da üst düzey askeri yetkililere saldırı: &#x27;ulusal kahraman&#x27; hayatını kaybetti ukraynalı askeri kaynaklar bbc&#x27;ye, kiev merkezini sarsan ve çevredeki binalarda hasara yol açan bombalı araç saldırısında dört kişinin öldüğünü, bunların arasında bir tuğgeneral, bir albay ve bir binbaşının bulunduğunu söyledi. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 11 Aralık 2026, 22:18</span>
+        </div>
+        <h3>Ukrayna&#x27;da üst düzey askeri yetkililere saldırı: &#x27;Ulusal kahraman&#x27; hayatını kaybetti</h3>
+        <p>Ukraynalı askeri kaynaklar BBC&#x27;ye, Kiev merkezini sarsan ve çevredeki binalarda hasara yol açan bombalı araç saldırısında dört kişinin öldüğünü, bunların arasında bir tuğgeneral, bir albay ve bir binbaşının bulunduğunu söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 11 Aralık 2026, 22:18</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cm1dv157lxlro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bartın: 3 kişinin hayatını kaybettiği maden kazasında yaralanan &#x27;11 kişinin de durumu kritik&#x27; bartın&#x27;ın amasra ilçesinde hattat holding iştiraki hema enerji&#x27;ye ait maden ocağında meydana gelen kaza sonucu üç işçi hayatını kaybetti. yaralanan 13 işçinin hastanede tedavileri sürüyor. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 11 Aralık 2026, 22:27</span>
+        </div>
+        <h3>Bartın: 3 kişinin hayatını kaybettiği maden kazasında yaralanan &#x27;11 kişinin de durumu kritik&#x27;</h3>
+        <p>Bartın&#x27;ın Amasra ilçesinde Hattat Holding iştiraki Hema Enerji&#x27;ye ait maden ocağında meydana gelen kaza sonucu üç işçi hayatını kaybetti. Yaralanan 13 işçinin hastanede tedavileri sürüyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 11 Aralık 2026, 22:27</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c9kgm7vz3k1mo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı erdoğan, somali federal parlamentosu halk meclisi başkanı nur&#x27;u kabul etti cumhurbaşkanı recep tayyip erdoğan, somali federal parlamentosu halk meclisi başkanı abdülkadir muhammed nur&#x27;u kabul etti. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 11 Aralık 2026, 18:44</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan, Somali Federal Parlamentosu Halk Meclisi Başkanı Nur&#x27;u kabul etti</h3>
+        <p>Cumhurbaşkanı Recep Tayyip Erdoğan, Somali Federal Parlamentosu Halk Meclisi Başkanı Abdülkadir Muhammed Nur&#x27;u kabul etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 11 Aralık 2026, 18:44</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-somali-federal-parlamentosu-halk-meclisi-baskani-nuru-kabul-etti/4156072" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="abd&#x27;nin milwaukee kentindeki bir camiye silahlı saldırı abd&#x27;nin milwaukee kentindeki bir camide cuma namazı öncesinde silahlı saldırı meydana geldi. saldırıda hayatını kaybeden ya da yaralananlar olabileceği bildiriliyor. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 12 Aralık 2026, 00:34</span>
+        </div>
+        <h3>ABD&#x27;nin Milwaukee kentindeki bir camiye silahlı saldırı</h3>
+        <p>ABD&#x27;nin Milwaukee kentindeki bir camide cuma namazı öncesinde silahlı saldırı meydana geldi. Saldırıda hayatını kaybeden ya da yaralananlar olabileceği bildiriliyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 12 Aralık 2026, 00:34</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c3pw49r7n5q0o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="abd&#x27;de i̇slami merkeze silahlı saldırı abd&#x27;nin wisconsin eyaletine bağlı milwaukee kentindeki islamic dawa center&#x27;a silahlı saldırı düzenlendiği ve saldırıda &quot;çok sayıda kişinin vurulduğu&quot; bildirildi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 11 Aralık 2026, 23:17</span>
+        </div>
+        <h3>ABD&#x27;de İslami merkeze silahlı saldırı</h3>
+        <p>ABD&#x27;nin Wisconsin eyaletine bağlı Milwaukee kentindeki Islamic Dawa Center&#x27;a silahlı saldırı düzenlendiği ve saldırıda &quot;çok sayıda kişinin vurulduğu&quot; bildirildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 11 Aralık 2026, 23:17</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/abdde-islami-merkeze-silahli-saldiri-966291.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">2 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="dünya liderleri ve ünlülerin pasaport bilgilerinin sızdırıldığı iddia ediliyor abd&#x27;li siber güvenlik araştırmacısı eaton zveare dünya liderlerine, kraliyet ailesi mensuplarına ve ünlü isimlere ait olduğunu söylediği pasaport görüntülerini ve vize başvurularını internette yayımladı. teknoloji bbc türkçe" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">BBC Türkçe · 11 Aralık 2026, 16:08</span>
+        </div>
+        <h3>Dünya liderleri ve ünlülerin pasaport bilgilerinin sızdırıldığı iddia ediliyor</h3>
+        <p>ABD&#x27;li siber güvenlik araştırmacısı Eaton Zveare dünya liderlerine, kraliyet ailesi mensuplarına ve ünlü isimlere ait olduğunu söylediği pasaport görüntülerini ve vize başvurularını internette yayımladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 11 Aralık 2026, 16:08</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ck8682x3e1zeo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tübi̇tak&#x27;ın geliştirdiği &#x27;bilge&#x27; yapay zeka modeli ile ilgili neler biliniyor? tübi̇tak tarafından geliştirilen &quot;bilge&quot; adlı büyük dil modeli 11 aralık&#x27;ta kamuoyunun erişimine açıldı. kurumlar ve kişiler ilk etapta beş farklı temel modeli ücretsiz olarak indirip kullanabilecek. teknoloji bbc türkçe" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">BBC Türkçe · 11 Aralık 2026, 16:48</span>
+        </div>
+        <h3>TÜBİTAK&#x27;ın geliştirdiği &#x27;Bilge&#x27; yapay zeka modeli ile ilgili neler biliniyor?</h3>
+        <p>TÜBİTAK tarafından geliştirilen &quot;Bilge&quot; adlı büyük dil modeli 11 Aralık&#x27;ta kamuoyunun erişimine açıldı. Kurumlar ve kişiler ilk etapta beş farklı temel modeli ücretsiz olarak indirip kullanabilecek.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 11 Aralık 2026, 16:48</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmjwjgxwy3j6o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">SPOR</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="futbolcuların motor nöron hastalığına yakalanma riski &#x27;iki kat daha fazla&#x27; yeni bir araştırma, profesyonel futbolcuların yaşamları boyunca motor nöron hastalığına (als) yakalanma riskinin ortalama bir insana göre iki kat daha fazla olduğunu gösterdi. spor bbc türkçe" data-category="spor">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">SPOR</span>
+            <span class="source source-inline">BBC Türkçe · 11 Aralık 2026, 15:49</span>
+        </div>
+        <h3>Futbolcuların motor nöron hastalığına yakalanma riski &#x27;iki kat daha fazla&#x27;</h3>
+        <p>Yeni bir araştırma, profesyonel futbolcuların yaşamları boyunca motor nöron hastalığına (ALS) yakalanma riskinin ortalama bir insana göre iki kat daha fazla olduğunu gösterdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 11 Aralık 2026, 15:49</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cw782yp4xr32o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
