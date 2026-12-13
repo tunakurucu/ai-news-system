@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">13 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">13 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 30</span><span class="stat-item"><strong>dünya</strong> 5</span><span class="stat-item"><strong>genel</strong> 22</span><span class="stat-item"><strong>ekonomi</strong> 1</span><span class="stat-item"><strong>gümrük</strong> 1</span><span class="stat-item"><strong>spor</strong> 1</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">DÜNYA</span>
+        </div>
+        <h3>Netanyahu&#x27;nun çağrısıyla binlerce gösterici Tel Aviv&#x27;de sokağa çıktı</h3>
+        <p>İsrail&#x27;in eski Başbakanı Binyamin Netanyahu&#x27;nun protesto çağrısının ardından binlerce sağcı gösterici, yeni hükümeti protesto etmek için Tel Aviv&#x27;de toplandı. Gösterilerde onlarca kişi gözaltına alındı</p>
+        <div class="card-footer">
+            <span class="source">BBC Türkçe · 13 Aralık 2026, 15:21</span>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c65y15jg8n0xo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">BBC Türkçe · 13 Aralık 2026, 11:19</span>
+            </div>
+            <h3>Ucuz havayolu şirketlerinin birer birer iflası bilet fiyatlarına nasıl yansıyacak?</h3>
+            <p>Havayolu şirketleri, Ortadoğu&#x27;daki çatışmanın yakıt maliyetlerini yükselmesinin ardından hayatta kalma savaşı veriyor. Uzmanlar bu maliyetin daha da yükseleceğini ve şirketlerin bilet fiyatlarını yükselteceğini söylüyor.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/ck5y1l2qpl0vo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">TRT Haber · 13 Aralık 2026, 22:00</span>
+            </div>
+            <h3>Bakan Tekin: Kardeşliği yaşatacak ortak şuuru maarifimiz inşa edecek</h3>
+            <p>Milli Eğitim Bakanı Yusuf Tekin, &quot;(Milli Dayanışma ve Toplumsal Bütünleşmenin Güçlendirilmesine Dair Kanun) Kanun kardeşliği hukukun güvencesine aldı, o kardeşliği nesiller boyu yaşatacak ortak şuuru ise maarifimiz, sınıflarda inşa edecek&quot; dedi.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-tekin-kardesligi-yasatacak-ortak-suuru-maarifimiz-insa-edecek-966434.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">TRT Haber · 13 Aralık 2026, 21:38</span>
+            </div>
+            <h3>Bakan Göktaş: Kreşlerin yaygınlaştırılması için teşvik paketini uygulamaya koyacağız</h3>
+            <p>Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, &quot;2027 yılında ilk kez kamu ve özel sektörde, kreş açılmasını destekleyecek bir teşvik paketini uygulamaya koyacağız.&quot; dedi.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-goktas-kreslerin-yayginlastirilmasi-icin-tesvik-paketini-uygulamaya-koyacagiz-966433.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">TRT Haber · 13 Aralık 2026, 17:47</span>
+            </div>
+            <h3>Lisanslı depodaki 13 bin 100 tonluk buğday eksikliğine soruşturma</h3>
+            <p>Ticaret Bakanlığı, Muş&#x27;un Bulanık ilçesindeki lisanslı depoda tespit edilen 13 bin 100 tonluk buğday eksikliğine ilişkin, &quot;Şirket yetkilileri tutuklanmış olup, halihazırda savcılık ve Ticaret Bakanlığımız müfettişleri tarafından koordineli olarak yürütülen soruşturma çalışmaları devam etmektedir&quot; açıklamasını yaptı.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/lisansli-depodaki-13-bin-100-tonluk-bugday-eksikligine-sorusturma-966427.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">5 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="netanyahu&#x27;nun çağrısıyla binlerce gösterici tel aviv&#x27;de sokağa çıktı i̇srail&#x27;in eski başbakanı binyamin netanyahu&#x27;nun protesto çağrısının ardından binlerce sağcı gösterici, yeni hükümeti protesto etmek için tel aviv&#x27;de toplandı. gösterilerde onlarca kişi gözaltına alındı dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 13 Aralık 2026, 15:21</span>
+        </div>
+        <h3>Netanyahu&#x27;nun çağrısıyla binlerce gösterici Tel Aviv&#x27;de sokağa çıktı</h3>
+        <p>İsrail&#x27;in eski Başbakanı Binyamin Netanyahu&#x27;nun protesto çağrısının ardından binlerce sağcı gösterici, yeni hükümeti protesto etmek için Tel Aviv&#x27;de toplandı. Gösterilerde onlarca kişi gözaltına alındı</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 13 Aralık 2026, 15:21</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c65y15jg8n0xo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan göktaş: kreşlerin yaygınlaştırılması için teşvik paketini uygulamaya koyacağız aile ve sosyal hizmetler bakanı mahinur özdemir göktaş, &quot;2027 yılında ilk kez kamu ve özel sektörde, kreş açılmasını destekleyecek bir teşvik paketini uygulamaya koyacağız.&quot; dedi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 13 Aralık 2026, 21:38</span>
+        </div>
+        <h3>Bakan Göktaş: Kreşlerin yaygınlaştırılması için teşvik paketini uygulamaya koyacağız</h3>
+        <p>Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, &quot;2027 yılında ilk kez kamu ve özel sektörde, kreş açılmasını destekleyecek bir teşvik paketini uygulamaya koyacağız.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 13 Aralık 2026, 21:38</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-goktas-kreslerin-yayginlastirilmasi-icin-tesvik-paketini-uygulamaya-koyacagiz-966433.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan tekin: attığımız her adımı eşitliği, adaleti, demokrasiyi, insan haklarını tesis etmek için atıyoruz milli eğitim bakanı yusuf tekin, &quot;attığımız her adımı bu ülkede eşitliği, adaleti, demokrasiyi, insan haklarını tesis etmek için atıyoruz. bundan hiçbirinizin endişesi olmasın.&quot; dedi. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 13 Aralık 2026, 21:46</span>
+        </div>
+        <h3>Bakan Tekin: Attığımız her adımı eşitliği, adaleti, demokrasiyi, insan haklarını tesis etmek için atıyoruz</h3>
+        <p>Milli Eğitim Bakanı Yusuf Tekin, &quot;Attığımız her adımı bu ülkede eşitliği, adaleti, demokrasiyi, insan haklarını tesis etmek için atıyoruz. Bundan hiçbirinizin endişesi olmasın.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 13 Aralık 2026, 21:46</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bakan-tekin-attigimiz-her-adimi-esitligi-adaleti-demokrasiyi-insan-haklarini-tesis-etmek-icin-atiyoruz/4157647" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="antalya&#x27;da dereye düşen iki kardeş için arama çalışmaları yapılıyor antalya&#x27;nın serik ilçesindeki tekke deresi&#x27;ne düşen 8 ve 10 yaşlarındaki iki kardeş için arama çalışması başlatıldı. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 13 Aralık 2026, 17:41</span>
+        </div>
+        <h3>Antalya&#x27;da dereye düşen iki kardeş için arama çalışmaları yapılıyor</h3>
+        <p>Antalya&#x27;nın Serik ilçesindeki Tekke Deresi&#x27;ne düşen 8 ve 10 yaşlarındaki iki kardeş için arama çalışması başlatıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 13 Aralık 2026, 17:41</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/antalyada-dereye-dusen-iki-kardes-icin-arama-calismalari-yapiliyor-966426.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="trump, miami&#x27;yi nasıl dünya siyasetinin merkezi haline getirdi? trump&#x27;ın beyaz saray&#x27;a dönüşünden bu yana güney florida, abd&#x27;nin siyasi ve diplomatik gücünün merkezlerinden biri haline geldi. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 13 Aralık 2026, 22:25</span>
+        </div>
+        <h3>Trump, Miami&#x27;yi nasıl dünya siyasetinin merkezi haline getirdi?</h3>
+        <p>Trump&#x27;ın Beyaz Saray&#x27;a dönüşünden bu yana Güney Florida, ABD&#x27;nin siyasi ve diplomatik gücünün merkezlerinden biri haline geldi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 13 Aralık 2026, 22:25</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c9x2ezgyp077o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">22 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="ucuz havayolu şirketlerinin birer birer iflası bilet fiyatlarına nasıl yansıyacak? havayolu şirketleri, ortadoğu&#x27;daki çatışmanın yakıt maliyetlerini yükselmesinin ardından hayatta kalma savaşı veriyor. uzmanlar bu maliyetin daha da yükseleceğini ve şirketlerin bilet fiyatlarını yükselteceğini söylüyor. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 13 Aralık 2026, 11:19</span>
+        </div>
+        <h3>Ucuz havayolu şirketlerinin birer birer iflası bilet fiyatlarına nasıl yansıyacak?</h3>
+        <p>Havayolu şirketleri, Ortadoğu&#x27;daki çatışmanın yakıt maliyetlerini yükselmesinin ardından hayatta kalma savaşı veriyor. Uzmanlar bu maliyetin daha da yükseleceğini ve şirketlerin bilet fiyatlarını yükselteceğini söylüyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 13 Aralık 2026, 11:19</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ck5y1l2qpl0vo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan tekin: kardeşliği yaşatacak ortak şuuru maarifimiz inşa edecek milli eğitim bakanı yusuf tekin, &quot;(milli dayanışma ve toplumsal bütünleşmenin güçlendirilmesine dair kanun) kanun kardeşliği hukukun güvencesine aldı, o kardeşliği nesiller boyu yaşatacak ortak şuuru ise maarifimiz, sınıflarda inşa edecek&quot; dedi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 13 Aralık 2026, 22:00</span>
+        </div>
+        <h3>Bakan Tekin: Kardeşliği yaşatacak ortak şuuru maarifimiz inşa edecek</h3>
+        <p>Milli Eğitim Bakanı Yusuf Tekin, &quot;(Milli Dayanışma ve Toplumsal Bütünleşmenin Güçlendirilmesine Dair Kanun) Kanun kardeşliği hukukun güvencesine aldı, o kardeşliği nesiller boyu yaşatacak ortak şuuru ise maarifimiz, sınıflarda inşa edecek&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 13 Aralık 2026, 22:00</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-tekin-kardesligi-yasatacak-ortak-suuru-maarifimiz-insa-edecek-966434.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="türkiye ve 7 ülke, i̇srail&#x27;in gazze&#x27;deki son hava saldırısını en güçlü şekilde kınadı türkiye, birleşik arap emirlikleri (bae), endonezya, katar, mısır, pakistan, suudi arabistan ve ürdün dışişleri bakanları, i̇srail&#x27;in gazze&#x27;de sivillerin hayatını kaybetmesine ve yaralanmasına yol açan son hava saldırısını en güçlü şekilde kınadı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 13 Aralık 2026, 20:09</span>
+        </div>
+        <h3>Türkiye ve 7 ülke, İsrail&#x27;in Gazze&#x27;deki son hava saldırısını en güçlü şekilde kınadı</h3>
+        <p>Türkiye, Birleşik Arap Emirlikleri (BAE), Endonezya, Katar, Mısır, Pakistan, Suudi Arabistan ve Ürdün dışişleri bakanları, İsrail&#x27;in Gazze&#x27;de sivillerin hayatını kaybetmesine ve yaralanmasına yol açan son hava saldırısını en güçlü şekilde kınadı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 13 Aralık 2026, 20:09</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/turkiye-ve-7-ulke-israilin-gazzedeki-son-hava-saldirisini-en-guclu-sekilde-kinadi-/4157601" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="sırbistan&#x27;da mühimmat fabrikasındaki patlamalar hakkında neler biliniyor? sırbistan&#x27;ın başkenti belgrad&#x27;ın dış mahallelerinden birindeki mühimmat fabrikasında meydana gelen bir dizi patlamada 13 kişi öldü, yaklaşık 1700 kişi yaralandı. patlamaların nedeni henüz belirlenemezken, ülkede üç günlük yas ilan edildi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 13 Aralık 2026, 20:08</span>
+        </div>
+        <h3>Sırbistan&#x27;da mühimmat fabrikasındaki patlamalar hakkında neler biliniyor?</h3>
+        <p>Sırbistan&#x27;ın başkenti Belgrad&#x27;ın dış mahallelerinden birindeki mühimmat fabrikasında meydana gelen bir dizi patlamada 13 kişi öldü, yaklaşık 1700 kişi yaralandı. Patlamaların nedeni henüz belirlenemezken, ülkede üç günlük yas ilan edildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 13 Aralık 2026, 20:08</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c8dx17ldd279o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇lk insanların dev bir fili parçaladığı ve etinden beslendiği ortaya çıktı i̇lk insanların 2,5 milyon yıldan uzun süre önce filleri avlayarak etleriyle beslendiği ortaya çıktı. afrika’da bulunan fil mezarlığı kalıntıları, ilk insanların nasıl beslenip hayatta kalabildiğine ışık tuttu. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 13 Aralık 2026, 11:08</span>
+        </div>
+        <h3>İlk insanların dev bir fili parçaladığı ve etinden beslendiği ortaya çıktı</h3>
+        <p>İlk insanların 2,5 milyon yıldan uzun süre önce filleri avlayarak etleriyle beslendiği ortaya çıktı. Afrika’da bulunan fil mezarlığı kalıntıları, ilk insanların nasıl beslenip hayatta kalabildiğine ışık tuttu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 13 Aralık 2026, 11:08</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c5wy4e0mdjgro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="hindistan&#x27;da bir haftadır aranan kaplan sağ olarak yakalandı hindistan&#x27;da bir yaban hayatı kurtarma merkezinden kaçan bengal kaplanı, yüzlerce görevlinin, eğitimli fillerin ve termal kameralı dronların kullanıldığı bir hafta süren operasyonun ardından sağ olarak yakalandı genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 13 Aralık 2026, 13:14</span>
+        </div>
+        <h3>Hindistan&#x27;da bir haftadır aranan kaplan sağ olarak yakalandı</h3>
+        <p>Hindistan&#x27;da bir yaban hayatı kurtarma merkezinden kaçan Bengal kaplanı, yüzlerce görevlinin, eğitimli fillerin ve termal kameralı dronların kullanıldığı bir hafta süren operasyonun ardından sağ olarak yakalandı</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 13 Aralık 2026, 13:14</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cvrlg6rn8ndro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="nasıl daha fazla lif tüketebiliriz? birleşik krallık&#x27;taki yetişkinlerin %90&#x27;ından fazlası, önerilen günlük 30 gram lif alımını karşılayamıyor. oysa lif, kalp hastalığı, felç, tip 2 diyabet ve bağırsak kanseri riskinin azalmasıyla ilişkilendiriliyor. bu neden önemli? en fazla lif içeren besinler neler? genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 13 Aralık 2026, 11:32</span>
+        </div>
+        <h3>Nasıl daha fazla lif tüketebiliriz?</h3>
+        <p>Birleşik Krallık&#x27;taki yetişkinlerin %90&#x27;ından fazlası, önerilen günlük 30 gram lif alımını karşılayamıyor. Oysa lif, kalp hastalığı, felç, tip 2 diyabet ve bağırsak kanseri riskinin azalmasıyla ilişkilendiriliyor. Bu neden önemli? En fazla lif içeren besinler neler?</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 13 Aralık 2026, 11:32</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c9vg2zv3nzg5o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="sarıyerde toprak kayması i̇stanbul sarıyer’de 8 ay önce toprak kayması nedeniyle 6 binanın tahliye edildiği bölgede yeniden toprak kayması meydana geldi. düşen parçalar sebebiyle çatlamalar yaşanan asfalt yolda çökme tehlikesi oluştu. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 13 Aralık 2026, 19:20</span>
+        </div>
+        <h3>Sarıyerde toprak kayması</h3>
+        <p>İstanbul Sarıyer’de 8 ay önce toprak kayması nedeniyle 6 binanın tahliye edildiği bölgede yeniden toprak kayması meydana geldi. Düşen parçalar sebebiyle çatlamalar yaşanan asfalt yolda çökme tehlikesi oluştu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 13 Aralık 2026, 19:20</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/sariyerde-toprak-kaymasi-966429.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan gürlek: dört faili meçhul cinayet daha aydınlatıldı adalet bakanı akın gürlek, muş, aydın, ordu ve i̇stanbul’da geçmiş yıllarda işlenen 4 cinayetin daha aydınlatıldığını açıkladı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 13 Aralık 2026, 18:05</span>
+        </div>
+        <h3>Bakan Gürlek: Dört faili meçhul cinayet daha aydınlatıldı</h3>
+        <p>Adalet Bakanı Akın Gürlek, Muş, Aydın, Ordu ve İstanbul’da geçmiş yıllarda işlenen 4 cinayetin daha aydınlatıldığını açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 13 Aralık 2026, 18:05</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-gurlek-dort-faili-mechul-cinayet-daha-aydinlatildi-966428.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="sigara bırakma polikliniklerinde yılın 11 ayında 423 bin 92 muayene yapıldı sağlık bakanı kemal memişoğlu, 2026&#x27;nın 11 ayında sigara bırakma polikliniklerinde 423 bin 92 muayene gerçekleştirerek tüm zamanların rekoruna ulaştıklarını bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 13 Aralık 2026, 21:43</span>
+        </div>
+        <h3>Sigara bırakma polikliniklerinde yılın 11 ayında 423 bin 92 muayene yapıldı</h3>
+        <p>Sağlık Bakanı Kemal Memişoğlu, 2026&#x27;nın 11 ayında sigara bırakma polikliniklerinde 423 bin 92 muayene gerçekleştirerek tüm zamanların rekoruna ulaştıklarını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 13 Aralık 2026, 21:43</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/sigara-birakma-polikliniklerinde-yilin-11-ayinda-423-bin-92-muayene-yapildi/4157644" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan göktaş: 2027&#x27;de kamu ve özel sektörde, kreş açılmasını destekleyecek bir teşvik paketini uygulamaya koyacağız aile ve sosyal hizmetler bakanı mahinur özdemir göktaş, &quot;2027 yılında ilk kez kamu ve özel sektörde, kreş açılmasını destekleyecek bir teşvik paketini uygulamaya koyacağız.&quot; dedi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 13 Aralık 2026, 21:36</span>
+        </div>
+        <h3>Bakan Göktaş: 2027&#x27;de kamu ve özel sektörde, kreş açılmasını destekleyecek bir teşvik paketini uygulamaya koyacağız</h3>
+        <p>Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, &quot;2027 yılında ilk kez kamu ve özel sektörde, kreş açılmasını destekleyecek bir teşvik paketini uygulamaya koyacağız.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 13 Aralık 2026, 21:36</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bakan-goktas-2027de-kamu-ve-ozel-sektorde-kres-acilmasini-destekleyecek-bir-tesvik-paketini-uygulamaya-koyacagiz/4157641" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="faili meçhul kalan 4 cinayet dosyası aydınlatıldı adalet bakanı akın gürlek, faili meçhul suçları araştırma daire başkanlığının çalışmaları kapsamında 4 ayrı faili meçhul cinayet dosyasının aydınlatıldığını bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 13 Aralık 2026, 18:51</span>
+        </div>
+        <h3>Faili meçhul kalan 4 cinayet dosyası aydınlatıldı</h3>
+        <p>Adalet Bakanı Akın Gürlek, Faili Meçhul Suçları Araştırma Daire Başkanlığının çalışmaları kapsamında 4 ayrı faili meçhul cinayet dosyasının aydınlatıldığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 13 Aralık 2026, 18:51</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/faili-mechul-kalan-4-cinayet-dosyasi-aydinlatildi/4157544" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="msb&#x27;den doğu akdeniz&#x27;deki fiili silah eğitimi&#x27;ne ilişkin paylaşım milli savunma bakanlığı (msb), akdeniz bölge komutanlığınca, doğu akdeniz&#x27;de fiili silah eğitimi yapıldığını bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 13 Aralık 2026, 18:43</span>
+        </div>
+        <h3>MSB&#x27;den Doğu Akdeniz&#x27;deki Fiili Silah Eğitimi&#x27;ne ilişkin paylaşım</h3>
+        <p>Milli Savunma Bakanlığı (MSB), Akdeniz Bölge Komutanlığınca, Doğu Akdeniz&#x27;de Fiili Silah Eğitimi yapıldığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 13 Aralık 2026, 18:43</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/msbden-dogu-akdenizdeki-fiili-silah-egitimine-iliskin-paylasim/4157541" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="özgür özel: manisa büyükşehir belediye başkanı besim dutlulu görevinin başında ve yeni parti&#x27;de yeni̇ parti genel başkanı özgür özel, manisa büyükşehir belediye başkanı besim dutlulu&#x27;nun partisinden ayrılmayacağını ve görevine devam edeceğini açıkladı genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 13 Aralık 2026, 17:47</span>
+        </div>
+        <h3>Özgür Özel: Manisa Büyükşehir Belediye Başkanı Besim Dutlulu görevinin başında ve Yeni Parti&#x27;de</h3>
+        <p>YENİ Parti Genel Başkanı Özgür Özel, Manisa Büyükşehir Belediye Başkanı Besim Dutlulu&#x27;nun partisinden ayrılmayacağını ve görevine devam edeceğini açıkladı</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 13 Aralık 2026, 17:47</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqn70p1x7jymo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="200 yıl önce hediye edilen tavşanlar avustralya&#x27;nın doğasını nasıl altüst etti? glastonbury&#x27;den iki kardeş, 1859&#x27;da avustralya&#x27;ya yabani tavşanları getirerek adada &quot;yıkıcı&quot; değişikliklere sebep oldu. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 13 Aralık 2026, 11:25</span>
+        </div>
+        <h3>200 yıl önce hediye edilen tavşanlar Avustralya&#x27;nın doğasını nasıl altüst etti?</h3>
+        <p>Glastonbury&#x27;den iki kardeş, 1859&#x27;da Avustralya&#x27;ya yabani tavşanları getirerek adada &quot;yıkıcı&quot; değişikliklere sebep oldu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 13 Aralık 2026, 11:25</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cq7725ymx24vo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kocasını öldürdü, hapse girdi, kızının kimliğine büründü, firar etti ve ortadan kayboldu jessica lancini, who was serving 30 years for the murder, has been on the run since sunday. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 12 Aralık 2026, 20:36</span>
+        </div>
+        <h3>Kocasını öldürdü, hapse girdi, kızının kimliğine büründü, firar etti ve ortadan kayboldu</h3>
+        <p>Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 12 Aralık 2026, 20:36</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmdx17r4xexno?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="mersin&#x27;de sağanak su baskınlarına neden oldu mersin&#x27;in anamur ilçesinde etkili olan sağanak nedeniyle tarım arazileri ve bazı binaların zemin katları su altında kaldı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 13 Aralık 2026, 20:34</span>
+        </div>
+        <h3>Mersin&#x27;de sağanak su baskınlarına neden oldu</h3>
+        <p>Mersin&#x27;in Anamur ilçesinde etkili olan sağanak nedeniyle tarım arazileri ve bazı binaların zemin katları su altında kaldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 13 Aralık 2026, 20:34</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/mersinde-saganak-su-baskinlarina-neden-oldu-966431.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="türkiye dahil 8 ülkeden katil i̇srail&#x27;e tepki türkiye ve 7 ülke, katil i̇srail&#x27;in gazze&#x27;de sivillerin hayatını kaybetmesine ve yaralanmasına neden olan son hava saldırısını en güçlü şekilde kınadı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 13 Aralık 2026, 20:08</span>
+        </div>
+        <h3>Türkiye dahil 8 ülkeden katil İsrail&#x27;e tepki</h3>
+        <p>Türkiye ve 7 ülke, katil İsrail&#x27;in Gazze&#x27;de sivillerin hayatını kaybetmesine ve yaralanmasına neden olan son hava saldırısını en güçlü şekilde kınadı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 13 Aralık 2026, 20:08</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/turkiye-dahil-8-ulkeden-katil-israile-tepki-966430.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="konya&#x27;da şebiarus yoğunluğu konya&#x27;da, &quot;i̇nsan vakti&quot; temasıyla gerçekleştirilen hazreti mevlana&#x27;nın 753. vuslat yıl dönümü uluslararası anma törenleri&#x27;nin 7. gününde yerli ve yabancı turistler yoğunluk oluşturdu. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 13 Aralık 2026, 17:26</span>
+        </div>
+        <h3>Konya&#x27;da Şebiarus yoğunluğu</h3>
+        <p>Konya&#x27;da, &quot;İnsan Vakti&quot; temasıyla gerçekleştirilen Hazreti Mevlana&#x27;nın 753. Vuslat Yıl Dönümü Uluslararası Anma Törenleri&#x27;nin 7. gününde yerli ve yabancı turistler yoğunluk oluşturdu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 13 Aralık 2026, 17:26</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/konyada-sebiarus-yogunlugu-966425.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="samsun&#x27;un bazı ilçelerinde eğitime 1 gün ara verildi samsun&#x27;un 4 ilçesindeki kar yağışı ile buzlanma nedeniyle 14 aralık&#x27;ta eğitime ara verildi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 13 Aralık 2026, 22:28</span>
+        </div>
+        <h3>Samsun&#x27;un bazı ilçelerinde eğitime 1 gün ara verildi</h3>
+        <p>Samsun&#x27;un 4 ilçesindeki kar yağışı ile buzlanma nedeniyle 14 Aralık&#x27;ta eğitime ara verildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 13 Aralık 2026, 22:28</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/samsunun-bazi-ilcelerinde-egitime-1-gun-ara-verildi/4157676" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="muş&#x27;ta kapalı yolları açan operatör, çocukların kaydıkları alanın karlı kalması isteğini kırmadı muş&#x27;un hasköy ilçesinde iş makinesiyle kapalı köy yollarında çalışma yürüten operatör, karla kaplı bölümde kayan çocukların eğlendikleri alanın karlı kalması isteğini kırmadı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 13 Aralık 2026, 22:01</span>
+        </div>
+        <h3>Muş&#x27;ta kapalı yolları açan operatör, çocukların kaydıkları alanın karlı kalması isteğini kırmadı</h3>
+        <p>Muş&#x27;un Hasköy ilçesinde iş makinesiyle kapalı köy yollarında çalışma yürüten operatör, karla kaplı bölümde kayan çocukların eğlendikleri alanın karlı kalması isteğini kırmadı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 13 Aralık 2026, 22:01</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/musta-kapali-yollari-acan-operator-cocuklarin-kaydiklari-alanin-karli-kalmasi-istegini-kirmadi/4157657" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tbmm başkanı kurtulmuş, &quot;kadim dostlar buluşması&quot; programına katıldı türkiye büyük millet meclisi başkanı numan kurtulmuş, kadim dostlar derneği üyeleriyle bir araya geldi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 13 Aralık 2026, 17:33</span>
+        </div>
+        <h3>TBMM Başkanı Kurtulmuş, &quot;Kadim Dostlar Buluşması&quot; programına katıldı</h3>
+        <p>Türkiye Büyük Millet Meclisi Başkanı Numan Kurtulmuş, Kadim Dostlar Derneği üyeleriyle bir araya geldi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 13 Aralık 2026, 17:33</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-kadim-dostlar-bulusmasi-programina-katildi/4157487" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="lisanslı depodaki 13 bin 100 tonluk buğday eksikliğine soruşturma ticaret bakanlığı, muş&#x27;un bulanık ilçesindeki lisanslı depoda tespit edilen 13 bin 100 tonluk buğday eksikliğine ilişkin, &quot;şirket yetkilileri tutuklanmış olup, halihazırda savcılık ve ticaret bakanlığımız müfettişleri tarafından koordineli olarak yürütülen soruşturma çalışmaları devam etmektedir&quot; açıklamasını yaptı. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 13 Aralık 2026, 17:47</span>
+        </div>
+        <h3>Lisanslı depodaki 13 bin 100 tonluk buğday eksikliğine soruşturma</h3>
+        <p>Ticaret Bakanlığı, Muş&#x27;un Bulanık ilçesindeki lisanslı depoda tespit edilen 13 bin 100 tonluk buğday eksikliğine ilişkin, &quot;Şirket yetkilileri tutuklanmış olup, halihazırda savcılık ve Ticaret Bakanlığımız müfettişleri tarafından koordineli olarak yürütülen soruşturma çalışmaları devam etmektedir&quot; açıklamasını yaptı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 13 Aralık 2026, 17:47</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/lisansli-depodaki-13-bin-100-tonluk-bugday-eksikligine-sorusturma-966427.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GÜMRÜK</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="dhmi̇&#x27;den kayseri havalimanı&#x27;ndaki pist aydınlatma arızasına ilişkin açıklama ulaştırma ve altyapı bakanlığı devlet hava meydanları i̇şletmesi (dhmi̇) genel müdürlüğü, kayseri havalimanı pist kenar aydınlatmalarının tamamının yeniden faal hale getirildiğini belirtti. gümrük anadolu ajansı" data-category="gümrük">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GÜMRÜK</span>
+            <span class="source source-inline">Anadolu Ajansı · 13 Aralık 2026, 21:12</span>
+        </div>
+        <h3>DHMİ&#x27;den Kayseri Havalimanı&#x27;ndaki pist aydınlatma arızasına ilişkin açıklama</h3>
+        <p>Ulaştırma ve Altyapı Bakanlığı Devlet Hava Meydanları İşletmesi (DHMİ) Genel Müdürlüğü, Kayseri Havalimanı pist kenar aydınlatmalarının tamamının yeniden faal hale getirildiğini belirtti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 13 Aralık 2026, 21:12</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/dhmiden-kayseri-havalimanindaki-pist-aydinlatma-arizasina-iliskin-aciklama/4157633" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">SPOR</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="fenerbahçe trabzonspor&#x27;u 3 golle geçti trendyol süper lig&#x27;in 15. haftasının büyük kapışmasında fenerbahçe1-0 geriye düştüğü maçta trabzonspor&#x27;u 3-1 mağlup etti. spor trt haber" data-category="spor">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">SPOR</span>
+            <span class="source source-inline">TRT Haber · 13 Aralık 2026, 20:56</span>
+        </div>
+        <h3>Fenerbahçe Trabzonspor&#x27;u 3 golle geçti</h3>
+        <p>Trendyol Süper Lig&#x27;in 15. haftasının büyük kapışmasında Fenerbahçe1-0 geriye düştüğü maçta Trabzonspor&#x27;u 3-1 mağlup etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 13 Aralık 2026, 20:56</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/fenerbahce-trabzonsporu-3-golle-gecti-966432.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
