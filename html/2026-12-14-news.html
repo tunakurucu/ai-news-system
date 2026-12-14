@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">15 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">14 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 30</span><span class="stat-item"><strong>dünya</strong> 14</span><span class="stat-item"><strong>ekonomi</strong> 3</span><span class="stat-item"><strong>teknoloji</strong> 2</span><span class="stat-item"><strong>genel</strong> 10</span><span class="stat-item"><strong>gümrük</strong> 1</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">DÜNYA</span>
+        </div>
+        <h3>İngiltere Genelkurmay Başkanı: Rusya Avrupa&#x27;ya karşı hibrit savaşı yoğunlaştıracak</h3>
+        <p>İngiltere Genelkurmay Başkanı Richard Knighton, ellerindeki istihbarat bilgilerine göre Rusya&#x27;nın gelecek yıl Ukrayna&#x27;ya yönelik saldırılarını ve Avrupa&#x27;ya karşı yürüttüğü hibrit savaşı yoğunlaştırmasının &quot;yüksek ihtimal&quot; olduğunu söyledi.</p>
+        <div class="card-footer">
+            <span class="source">BBC Türkçe · 14 Aralık 2026, 18:59</span>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/ck24ej8drdplo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">TRT Haber · 14 Aralık 2026, 22:27</span>
+            </div>
+            <h3>Cumhurbaşkanı Erdoğan: Tüm belirsizliklere rağmen Türkiye ekonomisi son 25 çeyrektir büyümesini sürdürüyor</h3>
+            <p>Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi kapsamındaki Büyüme ve Deregülasyon Oturumu&#x27;nda yaptığı konuşmasında, &quot;Bugün küresel ekonomide bütünleşmeden ziyade içine kapanmanın daha fazla konuşulduğu bir dönemdeyiz. Biz ise büyümenin ancak açık, adil, öngörülebilir ve kurallara dayalı bir ticaret düzeniyle sürdürülebileceğine inanıyoruz&quot; dedi.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-tum-belirsizliklere-ragmen-turkiye-ekonomisi-son-25-ceyrektir-buyumesini-surduruyor-966540.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">TRT Haber · 14 Aralık 2026, 22:15</span>
+            </div>
+            <h3>Gazze&#x27;deki hastanelere yakıt girişinin sağlanması için acil yardım çağrısı yapıldı</h3>
+            <p>Gazze Şeridi&#x27;ndeki Sağlık Bakanlığı, bölgedeki hastanelerde yaşanan yakıt krizinin oldukça tehlikeli bir boyuta ulaştığını belirterek, bölgeye yakıt girişine derhal izin verilmesi için tüm uluslararası kurum ve kuruluşlara acil yardım çağrısı yaptı.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/dunya/gazzedeki-hastanelere-yakit-girisinin-saglanmasi-icin-acil-yardim-cagrisi-yapildi-966539.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">Anadolu Ajansı · 14 Aralık 2026, 21:51</span>
+            </div>
+            <h3>Cumhurbaşkanı Erdoğan: Büyümenin adil ve kurallara dayalı ticaret düzeniyle sürdürüleceğine inanıyoruz</h3>
+            <p>Cumhurbaşkanı Erdoğan, &quot;Küresel ekonomide bütünleşmeden ziyade içine kapanmanın daha fazla konuşulduğu bir dönemdeyiz. Biz ise büyümenin ancak açık, adil, öngörülebilir ve kurallara dayalı bir ticaret düzeniyle sürdürülebileceğine inanıyoruz.&quot; dedi.</p>
+            <a class="read-link" href="https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-buyumenin-adil-ve-kurallara-dayali-ticaret-duzeniyle-surdurulecegine-inaniyoruz/4158813" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 14 Aralık 2026, 17:38</span>
+            </div>
+            <h3>Endonezya: &#x27;Türkiye&#x27;den S-400 alma planımız yok&#x27;</h3>
+            <p>Endonezya Savunma Bakanlığı, Türkiye&#x27;nin Rusya&#x27;dan aldığı S-400 hava savunma sistemlerini Endonezya&#x27;ya satmak üzere anlaşmaya vardığı yönündeki haberlerin ardından BBC Türkçe&#x27;ye yaptığı açıklamada, bu yönde herhangi bir kararı veya planı bulunmadığını kaydetti.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c60qjx9kvnj1o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">14 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="i̇ngiltere genelkurmay başkanı: rusya avrupa&#x27;ya karşı hibrit savaşı yoğunlaştıracak i̇ngiltere genelkurmay başkanı richard knighton, ellerindeki istihbarat bilgilerine göre rusya&#x27;nın gelecek yıl ukrayna&#x27;ya yönelik saldırılarını ve avrupa&#x27;ya karşı yürüttüğü hibrit savaşı yoğunlaştırmasının &quot;yüksek ihtimal&quot; olduğunu söyledi. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 14 Aralık 2026, 18:59</span>
+        </div>
+        <h3>İngiltere Genelkurmay Başkanı: Rusya Avrupa&#x27;ya karşı hibrit savaşı yoğunlaştıracak</h3>
+        <p>İngiltere Genelkurmay Başkanı Richard Knighton, ellerindeki istihbarat bilgilerine göre Rusya&#x27;nın gelecek yıl Ukrayna&#x27;ya yönelik saldırılarını ve Avrupa&#x27;ya karşı yürüttüğü hibrit savaşı yoğunlaştırmasının &quot;yüksek ihtimal&quot; olduğunu söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 14 Aralık 2026, 18:59</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ck24ej8drdplo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="gazze&#x27;deki hastanelere yakıt girişinin sağlanması için acil yardım çağrısı yapıldı gazze şeridi&#x27;ndeki sağlık bakanlığı, bölgedeki hastanelerde yaşanan yakıt krizinin oldukça tehlikeli bir boyuta ulaştığını belirterek, bölgeye yakıt girişine derhal izin verilmesi için tüm uluslararası kurum ve kuruluşlara acil yardım çağrısı yaptı. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 14 Aralık 2026, 22:15</span>
+        </div>
+        <h3>Gazze&#x27;deki hastanelere yakıt girişinin sağlanması için acil yardım çağrısı yapıldı</h3>
+        <p>Gazze Şeridi&#x27;ndeki Sağlık Bakanlığı, bölgedeki hastanelerde yaşanan yakıt krizinin oldukça tehlikeli bir boyuta ulaştığını belirterek, bölgeye yakıt girişine derhal izin verilmesi için tüm uluslararası kurum ve kuruluşlara acil yardım çağrısı yaptı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 14 Aralık 2026, 22:15</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/gazzedeki-hastanelere-yakit-girisinin-saglanmasi-icin-acil-yardim-cagrisi-yapildi-966539.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="endonezya: &#x27;türkiye&#x27;den s-400 alma planımız yok&#x27; endonezya savunma bakanlığı, türkiye&#x27;nin rusya&#x27;dan aldığı s-400 hava savunma sistemlerini endonezya&#x27;ya satmak üzere anlaşmaya vardığı yönündeki haberlerin ardından bbc türkçe&#x27;ye yaptığı açıklamada, bu yönde herhangi bir kararı veya planı bulunmadığını kaydetti. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 14 Aralık 2026, 17:38</span>
+        </div>
+        <h3>Endonezya: &#x27;Türkiye&#x27;den S-400 alma planımız yok&#x27;</h3>
+        <p>Endonezya Savunma Bakanlığı, Türkiye&#x27;nin Rusya&#x27;dan aldığı S-400 hava savunma sistemlerini Endonezya&#x27;ya satmak üzere anlaşmaya vardığı yönündeki haberlerin ardından BBC Türkçe&#x27;ye yaptığı açıklamada, bu yönde herhangi bir kararı veya planı bulunmadığını kaydetti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 14 Aralık 2026, 17:38</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c60qjx9kvnj1o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="zelenski: füzeler için aylardır pentagon&#x27;un imzasını bekliyoruz ukrayna devlet başkanı volodimir zelenski, &quot;patriot&quot; hava savunma sisteminde kullanılan füzelerin ukrayna&#x27;ya tedarik edilmesi konusunda abd savunma bakanlığı&#x27;nın (pentagon) imza atmasını &quot;aylardır&quot; beklediklerini bildirdi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 14 Aralık 2026, 22:35</span>
+        </div>
+        <h3>Zelenski: Füzeler için aylardır Pentagon&#x27;un imzasını bekliyoruz</h3>
+        <p>Ukrayna Devlet Başkanı Volodimir Zelenski, &quot;Patriot&quot; hava savunma sisteminde kullanılan füzelerin Ukrayna&#x27;ya tedarik edilmesi konusunda ABD Savunma Bakanlığı&#x27;nın (Pentagon) imza atmasını &quot;aylardır&quot; beklediklerini bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 14 Aralık 2026, 22:35</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/zelenski-fuzeler-icin-aylardir-pentagonun-imzasini-bekliyoruz-966541.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="abd başkanı trump: türkiye ile f-35 konusunda bir anlaşmaya vardık diyebiliriz abd&#x27;nin miami kentindeki g20 liderler zirvesi&#x27;nde cumhurbaşkanı recep tayyip erdoğan&#x27;la yaptığı görüşmeyi değerlendiren abd başkanı donald trump, f-35 savaş uçaklarının satışı konusunda, &quot;bir anlaşmaya vardık diyebiliriz.&quot; ifadesini kullandı. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 14 Aralık 2026, 23:44</span>
+        </div>
+        <h3>ABD Başkanı Trump: Türkiye ile F-35 konusunda bir anlaşmaya vardık diyebiliriz</h3>
+        <p>ABD&#x27;nin Miami kentindeki G20 Liderler Zirvesi&#x27;nde Cumhurbaşkanı Recep Tayyip Erdoğan&#x27;la yaptığı görüşmeyi değerlendiren ABD Başkanı Donald Trump, F-35 savaş uçaklarının satışı konusunda, &quot;Bir anlaşmaya vardık diyebiliriz.&quot; ifadesini kullandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 14 Aralık 2026, 23:44</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/abd-baskani-trump-turkiye-ile-f-35-konusunda-bir-anlasmaya-vardik-diyebiliriz/4159045" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tarım ve orman bakanı i̇brahim yumaklı: kırsal kalkınma yatırım programı&#x27;nı 2027 yılı için yeni bir vizyonla kurguladık tarım ve orman bakanı yumaklı, 2027 yılı için yeniden kurgulanan kırsal kalkınma yatırım programı bütçesinin yüzde 30&#x27;unun aile işletmelerine, yüzde 20&#x27;sinin genç girişimcilere, yüzde 50&#x27;sinin modernizasyon ve diğer yatırımlara ayrılacağını bildirdi. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 14 Aralık 2026, 21:36</span>
+        </div>
+        <h3>Tarım ve Orman Bakanı İbrahim Yumaklı: Kırsal Kalkınma Yatırım Programı&#x27;nı 2027 yılı için yeni bir vizyonla kurguladık</h3>
+        <p>Tarım ve Orman Bakanı Yumaklı, 2027 yılı için yeniden kurgulanan Kırsal Kalkınma Yatırım Programı bütçesinin yüzde 30&#x27;unun aile işletmelerine, yüzde 20&#x27;sinin genç girişimcilere, yüzde 50&#x27;sinin modernizasyon ve diğer yatırımlara ayrılacağını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 14 Aralık 2026, 21:36</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/tarim-ve-orman-bakani-ibrahim-yumakli-kirsal-kalkinma-yatirim-programini-2027-yili-icin-yeni-bir-vizyonla-kurguladik/4158783" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="çevre, şehircilik ve i̇klim değişikliği bakanı kurum: i̇zmir körfezi&#x27;nde dip çamuru temizliğini başlatıyoruz çevre, şehircilik ve i̇klim değişikliği bakanı murat kurum, &quot;i̇zmir büyükşehir belediyemizle birlikte, i̇zmir körfezi&#x27;nde dip çamuru temizliğini başlatıyoruz. kirliliği kaynağında çözmek için de gereken neyse yapıyoruz.&quot; dedi. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 14 Aralık 2026, 21:07</span>
+        </div>
+        <h3>Çevre, Şehircilik ve İklim Değişikliği Bakanı Kurum: İzmir Körfezi&#x27;nde dip çamuru temizliğini başlatıyoruz</h3>
+        <p>Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, &quot;İzmir Büyükşehir Belediyemizle birlikte, İzmir Körfezi&#x27;nde dip çamuru temizliğini başlatıyoruz. Kirliliği kaynağında çözmek için de gereken neyse yapıyoruz.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 14 Aralık 2026, 21:07</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/cevre-sehircilik-ve-iklim-degisikligi-bakani-kurum-izmir-korfezinde-dip-camuru-temizligini-baslatiyoruz/4158753" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="g-20 zirvesi: putin &#x27;ukrayna savaşı bir işgal değil&#x27; dedi rusya devlet başkanı vladimir putin, abd başkanı donald trump&#x27;ın florida&#x27;daki golf tesisinde ev sahipliği yaptığı g20 zirvesinde rusya- ukrayna savaşının bir &quot;işgal olmadığını&quot; söyledi. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 14 Aralık 2026, 23:52</span>
+        </div>
+        <h3>G-20 zirvesi: Putin &#x27;Ukrayna Savaşı bir işgal değil&#x27; dedi</h3>
+        <p>Rusya Devlet Başkanı Vladimir Putin, ABD Başkanı Donald Trump&#x27;ın Florida&#x27;daki golf tesisinde ev sahipliği yaptığı G20 zirvesinde Rusya- Ukrayna savaşının bir &quot;işgal olmadığını&quot; söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 14 Aralık 2026, 23:52</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cvj6l4gnx87yo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="trump&#x27;tan f35 konusunda anlaşmaya vardık diyebiliriz mesajı cumhurbaşkanı erdoğan&#x27;la yaptığı görüşmeyi değerlendiren abd başkanı trump, f-35 savaş uçakları konusunda, &quot;bir anlaşmaya vardık diyebiliriz.&quot; ifadesini kullandı. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 14 Aralık 2026, 23:59</span>
+        </div>
+        <h3>Trump&#x27;tan F35 konusunda anlaşmaya vardık diyebiliriz mesajı</h3>
+        <p>Cumhurbaşkanı Erdoğan&#x27;la yaptığı görüşmeyi değerlendiren ABD Başkanı Trump, F-35 savaş uçakları konusunda, &quot;Bir anlaşmaya vardık diyebiliriz.&quot; ifadesini kullandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 14 Aralık 2026, 23:59</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/trumptan-f-35-konusunda-anlasmaya-vardik-diyebiliriz-mesaji-966544.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tşof genel başkanı yiğiner, app plakaların ücretsiz değişim kapsamında olmadığını bildirdi türkiye şoförler ve otomobilciler federasyonu (tşof) genel başkanı mehmet yiğiner, ücretsiz plaka değişimi uygulamasının app (standart dışı) plakaları kapsamadığını, 1 ocak 2027&#x27;den sonra basılan plakalar için geçerli olduğunu belirtti. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 14 Aralık 2026, 22:02</span>
+        </div>
+        <h3>TŞOF Genel Başkanı Yiğiner, APP plakaların ücretsiz değişim kapsamında olmadığını bildirdi</h3>
+        <p>Türkiye Şoförler ve Otomobilciler Federasyonu (TŞOF) Genel Başkanı Mehmet Yiğiner, ücretsiz plaka değişimi uygulamasının APP (standart dışı) plakaları kapsamadığını, 1 Ocak 2027&#x27;den sonra basılan plakalar için geçerli olduğunu belirtti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 14 Aralık 2026, 22:02</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/tsof-genel-baskani-yiginer-app-plakalarin-ucretsiz-degisim-kapsaminda-olmadigini-bildirdi/4158833" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="trump: türkiye&#x27;ye çok sayıda f-35 vereceğiz abd başkanı donald trump, cumhurbaşkanı recep tayyip erdoğan ile yaptığı ikili görüşmenin ardından &quot;türkiye&#x27;ye çok sayıda f-35 vereceğiz. s-400&#x27;lerin gideceği ülkeyi biliyorum ama söylemem&quot; dedi. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 15 Aralık 2026, 00:08</span>
+        </div>
+        <h3>Trump: Türkiye&#x27;ye çok sayıda F-35 vereceğiz</h3>
+        <p>ABD Başkanı Donald Trump, Cumhurbaşkanı Recep Tayyip Erdoğan ile yaptığı ikili görüşmenin ardından &quot;Türkiye&#x27;ye çok sayıda F-35 vereceğiz. S-400&#x27;lerin gideceği ülkeyi biliyorum ama söylemem&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 15 Aralık 2026, 00:08</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cq98x661lyn6o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı erdoğan, abd başkanı trump ile görüştü cumhurbaşkanı recep tayyip erdoğan ile abd başkanı donald trump, g20 liderler zirvesi kapsamında bir görüşme gerçekleştirdi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 14 Aralık 2026, 23:39</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan, ABD Başkanı Trump ile görüştü</h3>
+        <p>Cumhurbaşkanı Recep Tayyip Erdoğan ile ABD Başkanı Donald Trump, G20 Liderler Zirvesi kapsamında bir görüşme gerçekleştirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 14 Aralık 2026, 23:39</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-abd-baskani-trump-ile-gorustu-966543.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="meteorolojiden denizlerde fırtına uyarısı meteoroloji genel müdürlüğü, ege ve doğu akdeniz için fırtına uyarısında bulundu. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 14 Aralık 2026, 19:52</span>
+        </div>
+        <h3>Meteorolojiden denizlerde fırtına uyarısı</h3>
+        <p>Meteoroloji Genel Müdürlüğü, Ege ve Doğu Akdeniz için fırtına uyarısında bulundu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 14 Aralık 2026, 19:52</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/meteorolojiden-denizlerde-firtina-uyarisi/4158660" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇ş insanı abdullah kiğılı 83 yaşında hayatını kaybetti türkiye&#x27;nin köklü erkek giyim markalarından kiğılı, yönetim kurulu başkanı abdullah kiğılı&#x27;nın 83 yaşında hayatını kaybettiğini duyurdu. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 14 Aralık 2026, 11:55</span>
+        </div>
+        <h3>İş insanı Abdullah Kiğılı 83 yaşında hayatını kaybetti</h3>
+        <p>Türkiye&#x27;nin köklü erkek giyim markalarından Kiğılı, Yönetim Kurulu Başkanı Abdullah Kiğılı&#x27;nın 83 yaşında hayatını kaybettiğini duyurdu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 14 Aralık 2026, 11:55</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ckp804zl813lo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">3 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="cumhurbaşkanı erdoğan: tüm belirsizliklere rağmen türkiye ekonomisi son 25 çeyrektir büyümesini sürdürüyor cumhurbaşkanı erdoğan, g20 liderler zirvesi kapsamındaki büyüme ve deregülasyon oturumu&#x27;nda yaptığı konuşmasında, &quot;bugün küresel ekonomide bütünleşmeden ziyade içine kapanmanın daha fazla konuşulduğu bir dönemdeyiz. biz ise büyümenin ancak açık, adil, öngörülebilir ve kurallara dayalı bir ticaret düzeniyle sürdürülebileceğine inanıyoruz&quot; dedi. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 14 Aralık 2026, 22:27</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan: Tüm belirsizliklere rağmen Türkiye ekonomisi son 25 çeyrektir büyümesini sürdürüyor</h3>
+        <p>Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi kapsamındaki Büyüme ve Deregülasyon Oturumu&#x27;nda yaptığı konuşmasında, &quot;Bugün küresel ekonomide bütünleşmeden ziyade içine kapanmanın daha fazla konuşulduğu bir dönemdeyiz. Biz ise büyümenin ancak açık, adil, öngörülebilir ve kurallara dayalı bir ticaret düzeniyle sürdürülebileceğine inanıyoruz&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 14 Aralık 2026, 22:27</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-tum-belirsizliklere-ragmen-turkiye-ekonomisi-son-25-ceyrektir-buyumesini-surduruyor-966540.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı erdoğan: büyümenin adil ve kurallara dayalı ticaret düzeniyle sürdürüleceğine inanıyoruz cumhurbaşkanı erdoğan, &quot;küresel ekonomide bütünleşmeden ziyade içine kapanmanın daha fazla konuşulduğu bir dönemdeyiz. biz ise büyümenin ancak açık, adil, öngörülebilir ve kurallara dayalı bir ticaret düzeniyle sürdürülebileceğine inanıyoruz.&quot; dedi. ekonomi anadolu ajansı" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">Anadolu Ajansı · 14 Aralık 2026, 21:51</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan: Büyümenin adil ve kurallara dayalı ticaret düzeniyle sürdürüleceğine inanıyoruz</h3>
+        <p>Cumhurbaşkanı Erdoğan, &quot;Küresel ekonomide bütünleşmeden ziyade içine kapanmanın daha fazla konuşulduğu bir dönemdeyiz. Biz ise büyümenin ancak açık, adil, öngörülebilir ve kurallara dayalı bir ticaret düzeniyle sürdürülebileceğine inanıyoruz.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 14 Aralık 2026, 21:51</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-buyumenin-adil-ve-kurallara-dayali-ticaret-duzeniyle-surdurulecegine-inaniyoruz/4158813" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇zmir&#x27;de ele geçirilen uyuşturucuyu yılbaşında piyasaya süreceklermiş i̇zmir&#x27;in karaburun ilçesinde 429 kilogram uyuşturucu yüklü teknenin karaya oturmasına ilişkin gözaltına alınan 10 şüpheliden 9&#x27;u tutuklandı. şüphelilerin uyuşturucu maddeyi yunanistan&#x27;dan türkiye&#x27;ye getirdiği ve yılbaşı öncesinde piyasaya sürmeyi planladığı öne sürüldü. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 15 Aralık 2026, 00:46</span>
+        </div>
+        <h3>İzmir&#x27;de ele geçirilen uyuşturucuyu yılbaşında piyasaya süreceklermiş</h3>
+        <p>İzmir&#x27;in Karaburun ilçesinde 429 kilogram uyuşturucu yüklü teknenin karaya oturmasına ilişkin gözaltına alınan 10 şüpheliden 9&#x27;u tutuklandı. Şüphelilerin uyuşturucu maddeyi Yunanistan&#x27;dan Türkiye&#x27;ye getirdiği ve yılbaşı öncesinde piyasaya sürmeyi planladığı öne sürüldü.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 15 Aralık 2026, 00:46</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/izmirde-ele-gecirilen-uyusturucuyu-yilbasinda-piyasaya-sureceklermis-966546.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">2 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="anthropic&#x27;in ceo&#x27;su: yapay zeka modellerinin nasıl çalıştıklarını bilmiyoruz yapay zeka şirketi anthropic&#x27;in ceo&#x27;su dario amodei, hem kendi şirketinin hem de diğer teknoloji şirketlerinin yapay zeka modellerinin içinde neler olup bittiğini bilmediğini söyledi. teknoloji bbc türkçe" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">BBC Türkçe · 14 Aralık 2026, 21:26</span>
+        </div>
+        <h3>Anthropic&#x27;in CEO&#x27;su: Yapay zeka modellerinin nasıl çalıştıklarını bilmiyoruz</h3>
+        <p>Yapay zeka şirketi Anthropic&#x27;in CEO&#x27;su Dario Amodei, hem kendi şirketinin hem de diğer teknoloji şirketlerinin yapay zeka modellerinin içinde neler olup bittiğini bilmediğini söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 14 Aralık 2026, 21:26</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ckwy9z0r489yo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="meta: instagram, facebook ve whatsapp&#x27;a erişimde yaşanan problem çözüldü abd merkezli teknoloji şirketi meta&#x27;ya ait instagram, facebook ve whatsapp&#x27;ta sabah saatlerinde erişim sorunları yaşandı. şirket problemin nedenini belirtmedi ancak aksaklığın giderildiğini açıkladı. teknoloji bbc türkçe" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">BBC Türkçe · 14 Aralık 2026, 13:47</span>
+        </div>
+        <h3>Meta: Instagram, Facebook ve WhatsApp&#x27;a erişimde yaşanan problem çözüldü</h3>
+        <p>ABD merkezli teknoloji şirketi Meta&#x27;ya ait Instagram, Facebook ve WhatsApp&#x27;ta sabah saatlerinde erişim sorunları yaşandı. Şirket problemin nedenini belirtmedi ancak aksaklığın giderildiğini açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 14 Aralık 2026, 13:47</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ck62p4enn755o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">10 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="kocasının 13 yıl uyuşturup cinsel istismara maruz bıraktığı joanne young: &#x27;herkesin başına gelebilir&#x27; eşi tarafından yıllarca uyuşturularak tecavüze uğrayan ve bilinci kapalıyken başka erkeklerin de kendisine cinsel istismarda bulunmasına izin verilen joanne young, bunun herkesin başına gelebileceğini söyledi. bbc newsnight programına özel bir röportaj veren joanne, uzun süre devam eden cinsel istismara ilişkin hiçbir şey hatırlamadığını söyledi. o zamana kadar 20 yıllık evliliğinin &quot;mutlu&quot; olduğunu düşündüğünü belirtti. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 14 Aralık 2026, 14:09</span>
+        </div>
+        <h3>Kocasının 13 yıl uyuşturup cinsel istismara maruz bıraktığı Joanne Young: &#x27;Herkesin başına gelebilir&#x27;</h3>
+        <p>Eşi tarafından yıllarca uyuşturularak tecavüze uğrayan ve bilinci kapalıyken başka erkeklerin de kendisine cinsel istismarda bulunmasına izin verilen Joanne Young, bunun herkesin başına gelebileceğini söyledi. BBC Newsnight programına özel bir röportaj veren Joanne, uzun süre devam eden cinsel istismara ilişkin hiçbir şey hatırlamadığını söyledi. O zamana kadar 20 yıllık evliliğinin &quot;mutlu&quot; olduğunu düşündüğünü belirtti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 14 Aralık 2026, 14:09</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cw62pmznqrrno?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan yumaklı: bugüne kadar 102 bin projeye 271,4 milyar lira destek verdik tarım ve orman bakanı i̇brahim yumaklı, &quot;20 yıldır kesintisiz devam eden tüm kırsal kalkınma programlarımızda bugüne kadar 102 bin projeye günümüz fiyatlarıyla 271,4 milyar lira destek verdik. bu yatırımların istihdam karşılığı 290 bindir&quot; dedi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 14 Aralık 2026, 22:52</span>
+        </div>
+        <h3>Bakan Yumaklı: Bugüne kadar 102 bin projeye 271,4 milyar lira destek verdik</h3>
+        <p>Tarım ve Orman Bakanı İbrahim Yumaklı, &quot;20 yıldır kesintisiz devam eden tüm kırsal kalkınma programlarımızda bugüne kadar 102 bin projeye günümüz fiyatlarıyla 271,4 milyar lira destek verdik. Bu yatırımların istihdam karşılığı 290 bindir&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 14 Aralık 2026, 22:52</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-yumakli-bugune-kadar-102-bin-projeye-2714-milyar-lira-destek-verdik-966542.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="lübnan&#x27;da hizbullah destekçileri neden günlerdir protesto düzenliyor? lübnan&#x27;da hizbullah destekçileri, örgüte ait bir patlayıcı sevkiyatına ilişkin davanın özel yetkili bir mahkemeye sevkini iki haftadır protesto ediyor. hizbullah&#x27;ın talepleri neler, lübnan hükümeti protestolara nasıl yanıt veriyor? prof. dr. yasin atlıoğlu, protestoların nedenlerini ve lübnan&#x27;daki siyasi dengelere olası etkilerini bbc türkçe&#x27;ye değerlendirdi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 14 Aralık 2026, 17:26</span>
+        </div>
+        <h3>Lübnan&#x27;da Hizbullah destekçileri neden günlerdir protesto düzenliyor?</h3>
+        <p>Lübnan&#x27;da Hizbullah destekçileri, örgüte ait bir patlayıcı sevkiyatına ilişkin davanın özel yetkili bir mahkemeye sevkini iki haftadır protesto ediyor. Hizbullah&#x27;ın talepleri neler, Lübnan hükümeti protestolara nasıl yanıt veriyor? Prof. Dr. Yasin Atlıoğlu, protestoların nedenlerini ve Lübnan&#x27;daki siyasi dengelere olası etkilerini BBC Türkçe&#x27;ye değerlendirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 14 Aralık 2026, 17:26</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cvkg5w3jdggxo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tşof: app plakalar ücretsiz değişim kapsamında değil türkiye şoförler ve otomobilciler federasyonu (tşof) genel başkanı mehmet yiğiner, araç tescil plakalarına ilişkin yönetmelik değişikliği kapsamında ücretsiz değişim uygulamasının, app (standart dışı) plakaları kapsamadığını belirtti. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 15 Aralık 2026, 00:41</span>
+        </div>
+        <h3>TŞOF: APP plakalar ücretsiz değişim kapsamında değil</h3>
+        <p>Türkiye Şoförler ve Otomobilciler Federasyonu (TŞOF) Genel Başkanı Mehmet Yiğiner, araç tescil plakalarına ilişkin yönetmelik değişikliği kapsamında ücretsiz değişim uygulamasının, APP (standart dışı) plakaları kapsamadığını belirtti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 15 Aralık 2026, 00:41</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/tsof-app-plakalar-ucretsiz-degisim-kapsaminda-degil-966545.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan güler, kahire türk şehitliği&#x27;ni ziyaret etti milli savunma bakanı yaşar güler, resmi ziyaret kapsamında gittiği mısır&#x27;da kahire türk şehitliği&#x27;ni ziyaret etti. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 14 Aralık 2026, 20:56</span>
+        </div>
+        <h3>Bakan Güler, Kahire Türk Şehitliği&#x27;ni ziyaret etti</h3>
+        <p>Milli Savunma Bakanı Yaşar Güler, resmi ziyaret kapsamında gittiği Mısır&#x27;da Kahire Türk Şehitliği&#x27;ni ziyaret etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 14 Aralık 2026, 20:56</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-guler-kahire-turk-sehitligini-ziyaret-etti-966537.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="çevre, şehircilik ve i̇klim değişikliği ile tarım ve orman bakanlıklarının 2027 yılı bütçeleri tbmm genel kurulu&#x27;nda tbmm genel kurulu&#x27;nda, çevre, şehircilik ve i̇klim değişikliği bakanlığı ile tarım ve orman bakanlığının 2027 yılı bütçeleri üzerinde ak parti milletvekilleri söz aldı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 14 Aralık 2026, 20:18</span>
+        </div>
+        <h3>Çevre, Şehircilik ve İklim Değişikliği ile Tarım ve Orman bakanlıklarının 2027 yılı bütçeleri TBMM Genel Kurulu&#x27;nda</h3>
+        <p>TBMM Genel Kurulu&#x27;nda, Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ile Tarım ve Orman Bakanlığının 2027 yılı bütçeleri üzerinde AK Parti milletvekilleri söz aldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 14 Aralık 2026, 20:18</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/cevre-sehircilik-ve-iklim-degisikligi-ile-tarim-ve-orman-bakanliklarinin-2027-yili-butceleri-tbmm-genel-kurulunda/4158690" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇ran ordusu: hürmüz boğazı&#x27;nda mayına çarpan 6&#x27;ncı petrol tankeri alev aldı i̇ran ordusu, hürmüz boğazı&#x27;nın doğusunda yasaklı bölgede seyreden bir petrol tankerinin deniz mayınına çarpması sonucu alev aldığını bildirdi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 14 Aralık 2026, 21:23</span>
+        </div>
+        <h3>İran ordusu: Hürmüz Boğazı&#x27;nda mayına çarpan 6&#x27;ncı petrol tankeri alev aldı</h3>
+        <p>İran ordusu, Hürmüz Boğazı&#x27;nın doğusunda yasaklı bölgede seyreden bir petrol tankerinin deniz mayınına çarpması sonucu alev aldığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 14 Aralık 2026, 21:23</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-6nci-petrol-tankeri-alev-aldi-966538.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="asgari ücret tespit komisyonu ikinci toplantısını yarın yapacak asgari ücret tespit komisyonu, 2027 yılında geçerli olacak asgari ücreti belirleme çalışmaları kapsamında ikinci toplantısını yarın saat 09.00&#x27;da yapacak. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 14 Aralık 2026, 22:07</span>
+        </div>
+        <h3>Asgari Ücret Tespit Komisyonu ikinci toplantısını yarın yapacak</h3>
+        <p>Asgari Ücret Tespit Komisyonu, 2027 yılında geçerli olacak asgari ücreti belirleme çalışmaları kapsamında ikinci toplantısını yarın saat 09.00&#x27;da yapacak.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 14 Aralık 2026, 22:07</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonu-ikinci-toplantisini-yarin-yapacak/4158841" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="hava sıcaklıkları perşembe gününden itibaren artacak meteoroloji genel müdürlüğü, hava sıcaklıklarının perşembe gününden itibaren artacağını bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 14 Aralık 2026, 20:45</span>
+        </div>
+        <h3>Hava sıcaklıkları perşembe gününden itibaren artacak</h3>
+        <p>Meteoroloji Genel Müdürlüğü, hava sıcaklıklarının perşembe gününden itibaren artacağını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 14 Aralık 2026, 20:45</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/hava-sicakliklari-persembe-gununden-itibaren-artacak-/4158725" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ak parti genel başkan yardımcısı zorlu, bağımsızlığının 35. yılında kazakistan’da temaslarda bulundu ak parti genel başkan yardımcısı ve türk devletleri ile i̇lişkiler başkanı kürşad zorlu, kazakistan’ın bağımsızlığının 35. yılı dolayısıyla başkent astana’da temaslarda bulundu. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 14 Aralık 2026, 19:42</span>
+        </div>
+        <h3>AK Parti Genel Başkan Yardımcısı Zorlu, bağımsızlığının 35. yılında Kazakistan’da temaslarda bulundu</h3>
+        <p>AK Parti Genel Başkan Yardımcısı ve Türk Devletleri ile İlişkiler Başkanı Kürşad Zorlu, Kazakistan’ın bağımsızlığının 35. yılı dolayısıyla başkent Astana’da temaslarda bulundu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 14 Aralık 2026, 19:42</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-bagimsizliginin-35-yilinda-kazakistan-da-temaslarda-bulundu/4158644" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GÜMRÜK</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="chp&#x27;de salıcı&#x27;nın adaylığı: hangi mesajları verdi, genel merkezin kurultay takvimi ne? genel merkeze kurultay tarihini açıklama çağrısı yapan salıcı, &quot;bir tane güvenli liman vardır, orası da kurultaydır&quot; dedi. peki salıcı konuşmasında hangi mesajları verdi, chp&#x27;li yetkililer bunlarla ilgili neler söyledi? ankara&#x27;dan ayşe sayın&#x27;ın kulis haberi. gümrük bbc türkçe" data-category="gümrük">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GÜMRÜK</span>
+            <span class="source source-inline">BBC Türkçe · 14 Aralık 2026, 16:45</span>
+        </div>
+        <h3>CHP&#x27;de Salıcı&#x27;nın adaylığı: Hangi mesajları verdi, genel merkezin kurultay takvimi ne?</h3>
+        <p>Genel merkeze kurultay tarihini açıklama çağrısı yapan Salıcı, &quot;Bir tane güvenli liman vardır, orası da kurultaydır&quot; dedi. Peki Salıcı konuşmasında hangi mesajları verdi, CHP&#x27;li yetkililer bunlarla ilgili neler söyledi? Ankara&#x27;dan Ayşe Sayın&#x27;ın kulis haberi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 14 Aralık 2026, 16:45</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cq5y1mx81gxko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
