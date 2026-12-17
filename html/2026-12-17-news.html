@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">17 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">17 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 30</span><span class="stat-item"><strong>ekonomi</strong> 2</span><span class="stat-item"><strong>dünya</strong> 7</span><span class="stat-item"><strong>genel</strong> 21</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">EKONOMI</span>
+        </div>
+        <h3>&#x27;Made in EU&#x27; süreci bitmedi: Türkiye lehine son dakika değişikliği olur mu?</h3>
+        <p>Avrupa Birliği&#x27;nin (AB) sanayi politikasını belirgin şekilde değiştirecek Sanayi Hızlandırma Yasası (IAA) ve onun odağındaki &quot;Made in EU&quot; konusunda son viraja yaklaşılıyor. Gelinen aşamada bu yasadan doğrudan etkilenecek Türkiye açısından tablo oldukça olumsuz.</p>
+        <div class="card-footer">
+            <span class="source">BBC Türkçe · 17 Aralık 2026, 03:10</span>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/ckx28qv33z8qo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 15 Aralık 2026, 23:02</span>
+            </div>
+            <h3>Rojin Kabaiş&#x27;in avukatı: Mezarın açılması için savcılığa başvuru yapıldı</h3>
+            <p>Van Cumhuriyet Başsavcılığı, Van Yüzüncü Yıl Üniversitesi öğrencisi Rojin Kabaiş&#x27;in ölümüyle ilgili iddianameyi tamamladı. Aralarında yurt görevlileri ve güvenlik görevlilerinin de olduğu dokuz kişinin &quot;görevi kötüye kullanmak&quot; suçundan üç aydan bir yıla kadar hapisle cezalandırılmalarını talep etti. İddianameye ilişkin konuşan Rojin Kabaiş&#x27;in babası Nizamettin Kabaiş, kızının ölüm nedeninin belirlenmesi için mezarın açılması (fethi kabir) ve diatom testi yapılması talebinde bulunduklarını, savcılığın da bu talebi kabul ettiğini açıkladı.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cvp86g5d64dyo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 17 Aralık 2026, 03:10</span>
+            </div>
+            <h3>Erdoğan-Trump görüşmesinden sonra F-35 süreci nasıl ilerleyecek?</h3>
+            <p>Cumhurbaşkanı Recep Tayyip Erdoğan&#x27;ın ABD dönüşünde yaptığı açıklamalar, Ankara-Washington-Moskova hattında uzun süredir devam eden diplomatik görüşmelerin geldiği aşamayı göstermesi açısından önemli oldu. Peki süreç nasıl işleyecek, ABD yönetiminin hangi adımları atması bekleniyor?</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/ckyvdrvlj5plo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">BBC Türkçe · 17 Aralık 2026, 10:48</span>
+            </div>
+            <h3>AB ve Hindistan, 20 yıldır üzerinde çalışılan ticaret anlaşmasını imzaladı</h3>
+            <p>Hindistan ve Avrupa Birliği, yaklaşık 20 yıldır üzerinde çalışılan ticaret anlaşmasını imzaladı. Anlaşma, yaklaşık iki milyar kişilik bir pazarı kapsıyor. Hindistan ve 27 üyeli AB, birlikte küresel gayrisafi yurt içi hasılanın yaklaşık dörtte birini, dünya ticaretinin ise üçte birini oluşturuyor.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c65y114jl85vo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 17 Aralık 2026, 14:05</span>
+            </div>
+            <h3>1972 And Dağları uçak kazasından sağ çıkanların hayat kurtaran kararları</h3>
+            <p>Ekim 1972&#x27;de Uruguaylı bir rugby takımı, And Dağları&#x27;nın ücra bir bölgesinde mahsur kaldı. Sağ kurtulanlar yardım bulmak için yola çıkmadan önce dondurucu soğuğa ve açlık sınırındaki koşullara nasıl dayandıklarını BBC&#x27;ye anlattı.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cv5y11rw5j9ro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">2 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="&#x27;made in eu&#x27; süreci bitmedi: türkiye lehine son dakika değişikliği olur mu? avrupa birliği&#x27;nin (ab) sanayi politikasını belirgin şekilde değiştirecek sanayi hızlandırma yasası (iaa) ve onun odağındaki &quot;made in eu&quot; konusunda son viraja yaklaşılıyor. gelinen aşamada bu yasadan doğrudan etkilenecek türkiye açısından tablo oldukça olumsuz. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 17 Aralık 2026, 03:10</span>
+        </div>
+        <h3>&#x27;Made in EU&#x27; süreci bitmedi: Türkiye lehine son dakika değişikliği olur mu?</h3>
+        <p>Avrupa Birliği&#x27;nin (AB) sanayi politikasını belirgin şekilde değiştirecek Sanayi Hızlandırma Yasası (IAA) ve onun odağındaki &quot;Made in EU&quot; konusunda son viraja yaklaşılıyor. Gelinen aşamada bu yasadan doğrudan etkilenecek Türkiye açısından tablo oldukça olumsuz.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 17 Aralık 2026, 03:10</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ckx28qv33z8qo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ab ve hindistan, 20 yıldır üzerinde çalışılan ticaret anlaşmasını imzaladı hindistan ve avrupa birliği, yaklaşık 20 yıldır üzerinde çalışılan ticaret anlaşmasını imzaladı. anlaşma, yaklaşık iki milyar kişilik bir pazarı kapsıyor. hindistan ve 27 üyeli ab, birlikte küresel gayrisafi yurt içi hasılanın yaklaşık dörtte birini, dünya ticaretinin ise üçte birini oluşturuyor. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 17 Aralık 2026, 10:48</span>
+        </div>
+        <h3>AB ve Hindistan, 20 yıldır üzerinde çalışılan ticaret anlaşmasını imzaladı</h3>
+        <p>Hindistan ve Avrupa Birliği, yaklaşık 20 yıldır üzerinde çalışılan ticaret anlaşmasını imzaladı. Anlaşma, yaklaşık iki milyar kişilik bir pazarı kapsıyor. Hindistan ve 27 üyeli AB, birlikte küresel gayrisafi yurt içi hasılanın yaklaşık dörtte birini, dünya ticaretinin ise üçte birini oluşturuyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 17 Aralık 2026, 10:48</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c65y114jl85vo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">7 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="rojin kabaiş&#x27;in avukatı: mezarın açılması için savcılığa başvuru yapıldı van cumhuriyet başsavcılığı, van yüzüncü yıl üniversitesi öğrencisi rojin kabaiş&#x27;in ölümüyle ilgili iddianameyi tamamladı. aralarında yurt görevlileri ve güvenlik görevlilerinin de olduğu dokuz kişinin &quot;görevi kötüye kullanmak&quot; suçundan üç aydan bir yıla kadar hapisle cezalandırılmalarını talep etti. i̇ddianameye ilişkin konuşan rojin kabaiş&#x27;in babası nizamettin kabaiş, kızının ölüm nedeninin belirlenmesi için mezarın açılması (fethi kabir) ve diatom testi yapılması talebinde bulunduklarını, savcılığın da bu talebi kabul ettiğini açıkladı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 15 Aralık 2026, 23:02</span>
+        </div>
+        <h3>Rojin Kabaiş&#x27;in avukatı: Mezarın açılması için savcılığa başvuru yapıldı</h3>
+        <p>Van Cumhuriyet Başsavcılığı, Van Yüzüncü Yıl Üniversitesi öğrencisi Rojin Kabaiş&#x27;in ölümüyle ilgili iddianameyi tamamladı. Aralarında yurt görevlileri ve güvenlik görevlilerinin de olduğu dokuz kişinin &quot;görevi kötüye kullanmak&quot; suçundan üç aydan bir yıla kadar hapisle cezalandırılmalarını talep etti. İddianameye ilişkin konuşan Rojin Kabaiş&#x27;in babası Nizamettin Kabaiş, kızının ölüm nedeninin belirlenmesi için mezarın açılması (fethi kabir) ve diatom testi yapılması talebinde bulunduklarını, savcılığın da bu talebi kabul ettiğini açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 15 Aralık 2026, 23:02</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cvp86g5d64dyo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="erdoğan-trump görüşmesinden sonra f-35 süreci nasıl ilerleyecek? cumhurbaşkanı recep tayyip erdoğan&#x27;ın abd dönüşünde yaptığı açıklamalar, ankara-washington-moskova hattında uzun süredir devam eden diplomatik görüşmelerin geldiği aşamayı göstermesi açısından önemli oldu. peki süreç nasıl işleyecek, abd yönetiminin hangi adımları atması bekleniyor? dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 17 Aralık 2026, 03:10</span>
+        </div>
+        <h3>Erdoğan-Trump görüşmesinden sonra F-35 süreci nasıl ilerleyecek?</h3>
+        <p>Cumhurbaşkanı Recep Tayyip Erdoğan&#x27;ın ABD dönüşünde yaptığı açıklamalar, Ankara-Washington-Moskova hattında uzun süredir devam eden diplomatik görüşmelerin geldiği aşamayı göstermesi açısından önemli oldu. Peki süreç nasıl işleyecek, ABD yönetiminin hangi adımları atması bekleniyor?</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 17 Aralık 2026, 03:10</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ckyvdrvlj5plo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="1972 and dağları uçak kazasından sağ çıkanların hayat kurtaran kararları ekim 1972&#x27;de uruguaylı bir rugby takımı, and dağları&#x27;nın ücra bir bölgesinde mahsur kaldı. sağ kurtulanlar yardım bulmak için yola çıkmadan önce dondurucu soğuğa ve açlık sınırındaki koşullara nasıl dayandıklarını bbc&#x27;ye anlattı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 17 Aralık 2026, 14:05</span>
+        </div>
+        <h3>1972 And Dağları uçak kazasından sağ çıkanların hayat kurtaran kararları</h3>
+        <p>Ekim 1972&#x27;de Uruguaylı bir rugby takımı, And Dağları&#x27;nın ücra bir bölgesinde mahsur kaldı. Sağ kurtulanlar yardım bulmak için yola çıkmadan önce dondurucu soğuğa ve açlık sınırındaki koşullara nasıl dayandıklarını BBC&#x27;ye anlattı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 17 Aralık 2026, 14:05</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cv5y11rw5j9ro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="avrupa&#x27;nın en yoğun 10 havalimanından ikisi i̇stanbul&#x27;da i̇stanbul havalimanı, 7-13 aralık döneminde günlük ortalama 1318 uçuşla avrupa&#x27;nın en yoğun havalimanı olarak kayıtlara geçti. i̇stanbul sabiha gökçen uluslararası havalimanı ise günlük 740 uçuşla avrupa&#x27;nın en yoğun 10&#x27;uncu havalimanı oldu. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 17 Aralık 2026, 13:36</span>
+        </div>
+        <h3>Avrupa&#x27;nın en yoğun 10 havalimanından ikisi İstanbul&#x27;da</h3>
+        <p>İstanbul Havalimanı, 7-13 Aralık döneminde günlük ortalama 1318 uçuşla Avrupa&#x27;nın en yoğun havalimanı olarak kayıtlara geçti. İstanbul Sabiha Gökçen Uluslararası Havalimanı ise günlük 740 uçuşla Avrupa&#x27;nın en yoğun 10&#x27;uncu havalimanı oldu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 17 Aralık 2026, 13:36</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/avrupanin-en-yogun-10-havalimanindan-ikisi-istanbulda-966942.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="trump daha fazla epstein belgesi yayımlanmasını isteyen tasarıyı son dakikada veto etti abd başkanı donald trump, cinsel suç hükümlüsü jeffrey epstein ile bağlantılı daha çok belgenin yönetimi tarafından kamuoyuna açıklanmasını zorunlu kılacak yasa tasarısını veto etti. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 17 Aralık 2026, 09:48</span>
+        </div>
+        <h3>Trump daha fazla Epstein belgesi yayımlanmasını isteyen tasarıyı son dakikada veto etti</h3>
+        <p>ABD Başkanı Donald Trump, cinsel suç hükümlüsü Jeffrey Epstein ile bağlantılı daha çok belgenin yönetimi tarafından kamuoyuna açıklanmasını zorunlu kılacak yasa tasarısını veto etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 17 Aralık 2026, 09:48</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cm3wgg13x1vwo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ağrı&#x27;da sağlık çalışanları evde bakım hastalarına ulaşmak için karlı dağları aşıyor ağrı&#x27;da sağlık çalışanları, kışın etkisini artırdığı köylerde evde bakım hizmetine ihtiyaç duyan hastalara ulaşmak için karlı dağları ve yolları aşıyor. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 17 Aralık 2026, 13:52</span>
+        </div>
+        <h3>Ağrı&#x27;da sağlık çalışanları evde bakım hastalarına ulaşmak için karlı dağları aşıyor</h3>
+        <p>Ağrı&#x27;da sağlık çalışanları, kışın etkisini artırdığı köylerde evde bakım hizmetine ihtiyaç duyan hastalara ulaşmak için karlı dağları ve yolları aşıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 17 Aralık 2026, 13:52</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/agrida-saglik-calisanlari-evde-bakim-hastalarina-ulasmak-icin-karli-daglari-asiyor/4162611" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="sarp yamaçtaki zeytinliğe 200 metrelik teleferik hattıyla ulaşıyor artvinli 70 yaşındaki nusrat satır, sarp yamaçtaki ata yadigarı zeytinliğe ulaşmak ve malzeme taşımayı kolaylaştırmak için 11 yıl önce kurduğu teleferik sistemini kullanıyor. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 17 Aralık 2026, 13:05</span>
+        </div>
+        <h3>Sarp yamaçtaki zeytinliğe 200 metrelik teleferik hattıyla ulaşıyor</h3>
+        <p>Artvinli 70 yaşındaki Nusrat Satır, sarp yamaçtaki ata yadigarı zeytinliğe ulaşmak ve malzeme taşımayı kolaylaştırmak için 11 yıl önce kurduğu teleferik sistemini kullanıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 17 Aralık 2026, 13:05</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/sarp-yamactaki-zeytinlige-200-metrelik-teleferik-hattiyla-ulasiyor/4162511" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">21 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="erdoğan s-400&#x27;ler konusunda endonezya temasını doğruladı cumhurbaşkanı recep tayyip erdoğan, g20 liderler zirvesi&#x27;nden dönüşünde uçakta s-400&#x27;ler ve bağlantılı olarak f-35&#x27;lerle ilgili açıklamalar yaptı. erdoğan, rus yapımı füzeler konusunda endonezya ile &quot;temasları olduğunu&quot; doğruladı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 17 Aralık 2026, 14:12</span>
+        </div>
+        <h3>Erdoğan S-400&#x27;ler konusunda Endonezya temasını doğruladı</h3>
+        <p>Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Liderler Zirvesi&#x27;nden dönüşünde uçakta S-400&#x27;ler ve bağlantılı olarak F-35&#x27;lerle ilgili açıklamalar yaptı. Erdoğan, Rus yapımı füzeler konusunda Endonezya ile &quot;temasları olduğunu&quot; doğruladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 17 Aralık 2026, 14:12</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmj6lj468plpo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="yunan muhalefeti, i̇srail bağlantılı dinleme skandalının arkasında başbakan&#x27;ın olduğunu ileri sürdü yunanistan&#x27;daki ana muhalefet partisi panhelenik sosyalist hareketi (pasok) lideri nikos andrulakis, i̇srail bağlantılı dinleme skandalında, bakanlar kurulundaki önemli isimlerin dinlenmesine rağmen başbakan kiryakos miçotakis&#x27;in yargıya başvurmamasını eleştirerek skandaldan bizzat sorumlu olduğunu ileri sürdü. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 17 Aralık 2026, 13:51</span>
+        </div>
+        <h3>Yunan muhalefeti, İsrail bağlantılı dinleme skandalının arkasında Başbakan&#x27;ın olduğunu ileri sürdü</h3>
+        <p>Yunanistan&#x27;daki ana muhalefet partisi Panhelenik Sosyalist Hareketi (PASOK) lideri Nikos Andrulakis, İsrail bağlantılı dinleme skandalında, bakanlar kurulundaki önemli isimlerin dinlenmesine rağmen Başbakan Kiryakos Miçotakis&#x27;in yargıya başvurmamasını eleştirerek skandaldan bizzat sorumlu olduğunu ileri sürdü.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 17 Aralık 2026, 13:51</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/yunan-muhalefeti-israil-baglantili-dinleme-skandalinin-arkasinda-basbakanin-oldugunu-ileri-surdu-966945.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan yumaklı: söke, kuşadası, davutlar ve güzelçamlı&#x27;nın su ihtiyacı karşılanmış olacak bakan yumaklı, aydın&#x27;daki sarıçay barajı&#x27;nın tamamlandığında yılda 20 milyon 750 bin metreküp içme suyunu temin edeceğini belirterek, &quot;söke, kuşadası, davutlar ve güzelçamlı&#x27;nın 2050 yılına kadar bütün içme suyu ihtiyacı karşılanmış olacak&quot; açıklamasını yaptı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 17 Aralık 2026, 13:25</span>
+        </div>
+        <h3>Bakan Yumaklı: Söke, Kuşadası, Davutlar ve Güzelçamlı&#x27;nın su ihtiyacı karşılanmış olacak</h3>
+        <p>Bakan Yumaklı, Aydın&#x27;daki Sarıçay Barajı&#x27;nın tamamlandığında yılda 20 milyon 750 bin metreküp içme suyunu temin edeceğini belirterek, &quot;Söke, Kuşadası, Davutlar ve Güzelçamlı&#x27;nın 2050 yılına kadar bütün içme suyu ihtiyacı karşılanmış olacak&quot; açıklamasını yaptı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 17 Aralık 2026, 13:25</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/bakan-yumakli-soke-kusadasi-davutlar-ve-guzelcamlinin-su-ihtiyaci-karsilanmis-olacak-966940.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ankara-kırıkkale-delice otoyolu projesi&#x27;nde gerçekleşme oranı yüzde 67&#x27;ye ulaştı ulaştırma ve altyapı bakanı uraloğlu, 42 ilin batıya açılan kapısı konumunda bulunan kırıkkale&#x27;de kara yolu yatırımlarının devam ettiğini belirterek, ankara-kırıkkale-delice otoyolu projesi&#x27;nde fiziki ilerlemenin yüzde 67&#x27;ye ulaştığını bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 17 Aralık 2026, 13:15</span>
+        </div>
+        <h3>Ankara-Kırıkkale-Delice Otoyolu Projesi&#x27;nde gerçekleşme oranı yüzde 67&#x27;ye ulaştı</h3>
+        <p>Ulaştırma ve Altyapı Bakanı Uraloğlu, 42 ilin batıya açılan kapısı konumunda bulunan Kırıkkale&#x27;de kara yolu yatırımlarının devam ettiğini belirterek, Ankara-Kırıkkale-Delice Otoyolu Projesi&#x27;nde fiziki ilerlemenin yüzde 67&#x27;ye ulaştığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 17 Aralık 2026, 13:15</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ankara-kirikkale-delice-otoyolu-projesinde-gerceklesme-orani-yuzde-67ye-ulasti/4162527" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="evde sağlık hizmetlerinde aile hekimleri de sisteme dahil oluyor sağlık bakanlığı, evde sağlık hizmetlerinin daha etkin yürütülmesi, hastaların taburculuk sonrasında da yakından izlenmesi ve sağlık hizmetlerine erişimin kolaylaştırılması amacıyla türkiye genelinde aile hekimlerini de sisteme dahil ediyor. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 17 Aralık 2026, 11:39</span>
+        </div>
+        <h3>Evde sağlık hizmetlerinde aile hekimleri de sisteme dahil oluyor</h3>
+        <p>Sağlık Bakanlığı, evde sağlık hizmetlerinin daha etkin yürütülmesi, hastaların taburculuk sonrasında da yakından izlenmesi ve sağlık hizmetlerine erişimin kolaylaştırılması amacıyla Türkiye genelinde aile hekimlerini de sisteme dahil ediyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 17 Aralık 2026, 11:39</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/evde-saglik-hizmetlerinde-aile-hekimleri-de-sisteme-dahil-oluyor/4162323" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇çişleri bakan yardımcısı turan&#x27;dan, parlamenter sisteme dönüş çağrılarına ilişkin açıklama i̇çişleri bakan yardımcısı turan, parlamenter sisteme dönüş yönündeki çağrıları eleştirerek &quot;niye parlamenter sisteme dönelim de tekrar 72 yılda 52 hükümet kuralım? milli irade istiyorsak, bu sistemin eksiği varsa revize ederek devam etmeliyiz&quot; dedi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 17 Aralık 2026, 12:41</span>
+        </div>
+        <h3>İçişleri Bakan Yardımcısı Turan&#x27;dan, parlamenter sisteme dönüş çağrılarına ilişkin açıklama</h3>
+        <p>İçişleri Bakan Yardımcısı Turan, parlamenter sisteme dönüş yönündeki çağrıları eleştirerek &quot;Niye parlamenter sisteme dönelim de tekrar 72 yılda 52 hükümet kuralım? Milli irade istiyorsak, bu sistemin eksiği varsa revize ederek devam etmeliyiz&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 17 Aralık 2026, 12:41</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/icisleri-bakan-yardimcisi-turandan-parlamenter-sisteme-donus-cagrilarina-iliskin-aciklama/4162462" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="suriye&#x27;nin güneyindeki i̇srail saldırısında dört bm barış gücü askeri öldürüldü birleşmiş milletler (bm) genel sekreteri antonio guterres, suriye&#x27;nin güneyindeki golan tepeleri&#x27;nde görev yapan nepal vatandaşı bm barış gücü askerlerinin, bulundukları mevziye i̇srail topçusunun ateş açması sonucu hayatını kaybettiğini açıkladı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 17 Aralık 2026, 00:07</span>
+        </div>
+        <h3>Suriye&#x27;nin güneyindeki İsrail saldırısında dört BM barış gücü askeri öldürüldü</h3>
+        <p>Birleşmiş Milletler (BM) Genel Sekreteri Antonio Guterres, Suriye&#x27;nin güneyindeki Golan Tepeleri&#x27;nde görev yapan Nepal vatandaşı BM barış gücü askerlerinin, bulundukları mevziye İsrail topçusunun ateş açması sonucu hayatını kaybettiğini açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 17 Aralık 2026, 00:07</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ck62py2en2plo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="18 bin tonu aşkın buğday nasıl kayboldu, depolar nasıl denetleniyor? muş ve van&#x27;daki lisanslı depolarda 18 bin tonu aşkın buğdayın kaybolması, türkiye&#x27;deki lisanslı depoculuk sisteminin güvenliğini ve denetimlerin yeterliliğini yeniden gündeme getirdi. bbc türkçe&#x27;ye konuşan ziraat mühendisleri odası başkanı hasan murat kapıkıran, mevcut denetimlerin usulsüzlükleri önlemede yetersiz kaldığını ve ülke genelinde kapsamlı bir denetim yapılması gerektiğini söyledi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 16 Aralık 2026, 16:12</span>
+        </div>
+        <h3>18 bin tonu aşkın buğday nasıl kayboldu, depolar nasıl denetleniyor?</h3>
+        <p>Muş ve Van&#x27;daki lisanslı depolarda 18 bin tonu aşkın buğdayın kaybolması, Türkiye&#x27;deki lisanslı depoculuk sisteminin güvenliğini ve denetimlerin yeterliliğini yeniden gündeme getirdi. BBC Türkçe&#x27;ye konuşan Ziraat Mühendisleri Odası Başkanı Hasan Murat Kapıkıran, mevcut denetimlerin usulsüzlükleri önlemede yetersiz kaldığını ve ülke genelinde kapsamlı bir denetim yapılması gerektiğini söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 16 Aralık 2026, 16:12</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6x2e9rx101jo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇srail&#x27;in gazze&#x27;de evsiz bıraktığı filistinlilerin çadır kampları sular altında kaldı i̇srail saldırıları nedeniyle evlerini terk ederek çadırlara sığınmak zorunda kalan filistinlilerin gazze şeridi&#x27;ndeki kamplarının büyük bölümü, şiddetli yağışların ardından yağmur suları ve kanalizasyon taşkınları nedeniyle sular altında kaldı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 17 Aralık 2026, 14:14</span>
+        </div>
+        <h3>İsrail&#x27;in Gazze&#x27;de evsiz bıraktığı Filistinlilerin çadır kampları sular altında kaldı</h3>
+        <p>İsrail saldırıları nedeniyle evlerini terk ederek çadırlara sığınmak zorunda kalan Filistinlilerin Gazze Şeridi&#x27;ndeki kamplarının büyük bölümü, şiddetli yağışların ardından yağmur suları ve kanalizasyon taşkınları nedeniyle sular altında kaldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 17 Aralık 2026, 14:14</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/israilin-gazzede-evsiz-biraktigi-filistinlilerin-cadir-kamplari-sular-altinda-kaldi-966949.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="trt &quot;uluslararası çocuk medyası zirvesi&quot; düzenledi türkiye radyo televizyon kurumu (trt) genel müdürü mehmet zahid sobacı, &quot;dijital çağda yapmamız gereken, çocukların dijital bağışıklığını güçlendirmektir. bunun yolu da temiz ve güvenilir içeriklerden geçmektedir.&quot; ifadelerini kullandı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 17 Aralık 2026, 13:23</span>
+        </div>
+        <h3>TRT &quot;Uluslararası Çocuk Medyası Zirvesi&quot; düzenledi</h3>
+        <p>Türkiye Radyo Televizyon Kurumu (TRT) Genel Müdürü Mehmet Zahid Sobacı, &quot;Dijital çağda yapmamız gereken, çocukların dijital bağışıklığını güçlendirmektir. Bunun yolu da temiz ve güvenilir içeriklerden geçmektedir.&quot; ifadelerini kullandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 17 Aralık 2026, 13:23</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/trt-uluslararasi-cocuk-medyasi-zirvesi-duzenledi/4162545" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="dışişleri bakanı fidan, yarın berlin&#x27;de r4+e4 dışişleri bakanları toplantısına katılacak dışişleri bakanı hakan fidan, yarın almanya&#x27;nın başkenti berlin’de düzenlenecek r4+e4 (almanya, i̇ngiltere, fransa, i̇talya) dışişleri bakanları toplantısına katılacak. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 17 Aralık 2026, 13:01</span>
+        </div>
+        <h3>Dışişleri Bakanı Fidan, yarın Berlin&#x27;de R4+E4 Dışişleri Bakanları toplantısına katılacak</h3>
+        <p>Dışişleri Bakanı Hakan Fidan, yarın Almanya&#x27;nın başkenti Berlin’de düzenlenecek R4+E4 (Almanya, İngiltere, Fransa, İtalya) Dışişleri Bakanları toplantısına katılacak.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 17 Aralık 2026, 13:01</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-yarin-berlinde-r4-e4-disisleri-bakanlari-toplantisina-katilacak/4162496" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="milli savunma bakanı güler, bosna hersekli mevkidaşı helez ile görüştü milli savunma bakanı yaşar güler, bosna hersek başbakan yardımcısı ve savunma bakanı zukan helez ile görüştü. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 17 Aralık 2026, 12:56</span>
+        </div>
+        <h3>Milli Savunma Bakanı Güler, Bosna Hersekli mevkidaşı Helez ile görüştü</h3>
+        <p>Milli Savunma Bakanı Yaşar Güler, Bosna Hersek Başbakan Yardımcısı ve Savunma Bakanı Zukan Helez ile görüştü.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 17 Aralık 2026, 12:56</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/milli-savunma-bakani-guler-bosna-hersekli-mevkidasi-helez-ile-gorustu/4162488" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="çift akciğer nakliyle hayata tutunan bebeğin ailesi: &#x27;onunla vedalaşmıştık&#x27; bebek julieta, doktorların dünyanın en genç akciğer donörlerinden biri olan bir bebekten alınan iki akciğerin nakledilmesiyle beş aylıkken hayata tutundu. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 17 Aralık 2026, 09:13</span>
+        </div>
+        <h3>Çift akciğer nakliyle hayata tutunan bebeğin ailesi: &#x27;Onunla vedalaşmıştık&#x27;</h3>
+        <p>Bebek Julieta, doktorların dünyanın en genç akciğer donörlerinden biri olan bir bebekten alınan iki akciğerin nakledilmesiyle beş aylıkken hayata tutundu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 17 Aralık 2026, 09:13</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c539ggn1n2d1o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇mamoğlu diploma soruşturmasında yeni gelişme ekrem i̇mamoğlu&#x27;na belçika&#x27;dan verilen diplomaya ilişkin soruşturma kapsamında, belçika&#x27;daki üniversiteye ankara cumhuriyet başsavcılığı&#x27;nın hazırladığı 19 soru ulaştırıldı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 17 Aralık 2026, 14:16</span>
+        </div>
+        <h3>İmamoğlu diploma soruşturmasında yeni gelişme</h3>
+        <p>Ekrem İmamoğlu&#x27;na Belçika&#x27;dan verilen diplomaya ilişkin soruşturma kapsamında, Belçika&#x27;daki üniversiteye Ankara Cumhuriyet Başsavcılığı&#x27;nın hazırladığı 19 soru ulaştırıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 17 Aralık 2026, 14:16</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/imamoglu-diploma-sorusturmasinda-yeni-gelisme-966948.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇ran: hürmüz boğazı&#x27;nın doğusunda 2 petrol tankerinde patlama meydana geldi i̇ran devrim muhafızları ordusu, hürmüz boğazı&#x27;nın doğusunda petrol transferi yapan 2 tankerde patlama meydana geldiğini bildirdi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 17 Aralık 2026, 13:48</span>
+        </div>
+        <h3>İran: Hürmüz Boğazı&#x27;nın doğusunda 2 petrol tankerinde patlama meydana geldi</h3>
+        <p>İran Devrim Muhafızları Ordusu, Hürmüz Boğazı&#x27;nın doğusunda petrol transferi yapan 2 tankerde patlama meydana geldiğini bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 17 Aralık 2026, 13:48</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-2-petrol-tankerinde-patlama-meydana-geldi-966946.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="gazze&#x27;de fırtına ve sağanak nedeniyle 18 filistinli hayatını kaybetti gazze&#x27;de şiddetli yağış, fırtına ve soğuk hava nedeniyle 18 filistinli hayatını kaybetti, 160 bini aşkın çadır zarar gördü, 500 binden fazla kişi olumsuz hava koşullarından etkilendi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 17 Aralık 2026, 13:36</span>
+        </div>
+        <h3>Gazze&#x27;de fırtına ve sağanak nedeniyle 18 Filistinli hayatını kaybetti</h3>
+        <p>Gazze&#x27;de şiddetli yağış, fırtına ve soğuk hava nedeniyle 18 Filistinli hayatını kaybetti, 160 bini aşkın çadır zarar gördü, 500 binden fazla kişi olumsuz hava koşullarından etkilendi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 17 Aralık 2026, 13:36</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/gazzede-firtina-ve-saganak-nedeniyle-18-filistinli-hayatini-kaybetti-966944.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bu hafta 3 film sinemaseverlerle buluşacak sinema salonlarında bu hafta macera, aksiyon ve dram türlerinde 3 film vizyona girecek. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 17 Aralık 2026, 13:34</span>
+        </div>
+        <h3>Bu hafta 3 film sinemaseverlerle buluşacak</h3>
+        <p>Sinema salonlarında bu hafta macera, aksiyon ve dram türlerinde 3 film vizyona girecek.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 17 Aralık 2026, 13:34</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/kultur-sanat/bu-hafta-3-film-sinemaseverlerle-bulusacak-966943.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇letişim başkanı duran, mevlana celaleddini rumi&#x27;yi vuslatının 753. yılında andı i̇letişim başkanı burhanettin duran, mevlana celaleddin-i rumi&#x27;yi vuslatının 753. yıl dönümünde rahmetle ve hürmetle yad etti. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 17 Aralık 2026, 13:21</span>
+        </div>
+        <h3>İletişim Başkanı Duran, Mevlana Celaleddini Rumi&#x27;yi vuslatının 753. yılında andı</h3>
+        <p>İletişim Başkanı Burhanettin Duran, Mevlana Celaleddin-i Rumi&#x27;yi vuslatının 753. yıl dönümünde rahmetle ve hürmetle yad etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 17 Aralık 2026, 13:21</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-mevlana-celaleddin-i-rumiyi-vuslatinin-753-yilinda-andi-966941.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kanada&#x27;da verem bakterisine karşı etkili yeni antibiyotik keşfedildi bilim insanları, kanada&#x27;daki bir tarım arazisinden alınan toprak örneğinde, vereme neden olan bakteriye karşı etkili yeni antibiyotik keşfetti. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 17 Aralık 2026, 13:21</span>
+        </div>
+        <h3>Kanada&#x27;da verem bakterisine karşı etkili yeni antibiyotik keşfedildi</h3>
+        <p>Bilim insanları, Kanada&#x27;daki bir tarım arazisinden alınan toprak örneğinde, vereme neden olan bakteriye karşı etkili yeni antibiyotik keşfetti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 17 Aralık 2026, 13:21</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/kanadada-verem-bakterisine-karsi-etkili-yeni-antibiyotik-kesfedildi-966939.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="sivas&#x27;ın karadeniz&#x27;e açılan kapısı geminbeli tüneli&#x27;nde sona gelindi sivas&#x27;ın zara ile suşehri ilçeleri arasında bulunan, karadeniz ve i̇ç anadolu bölgeleri arasındaki ulaşımı daha güvenli ve konforlu hale getirmesi beklenen geminbeli tüneli açılışa hazırlanıyor. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 17 Aralık 2026, 11:08</span>
+        </div>
+        <h3>Sivas&#x27;ın Karadeniz&#x27;e açılan kapısı Geminbeli Tüneli&#x27;nde sona gelindi</h3>
+        <p>Sivas&#x27;ın Zara ile Suşehri ilçeleri arasında bulunan, Karadeniz ve İç Anadolu bölgeleri arasındaki ulaşımı daha güvenli ve konforlu hale getirmesi beklenen Geminbeli Tüneli açılışa hazırlanıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 17 Aralık 2026, 11:08</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/sivasin-karadenize-acilan-kapisi-geminbeli-tunelinde-sona-gelindi-/4162277" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="aym, hisseli arazilerin fiili kullanıma göre müstakil hale getirilmesini sağlayan ibareyi iptal etti anayasa mahkemesi (aym), hisseli arsa ve arazilerin fiili kullanım esasına göre idare tarafından müstakil hale getirilebilmesini öngören düzenlemeyi anayasa&#x27;ya aykırı bularak iptal etti. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 17 Aralık 2026, 13:04</span>
+        </div>
+        <h3>AYM, hisseli arazilerin fiili kullanıma göre müstakil hale getirilmesini sağlayan ibareyi iptal etti</h3>
+        <p>Anayasa Mahkemesi (AYM), hisseli arsa ve arazilerin fiili kullanım esasına göre idare tarafından müstakil hale getirilebilmesini öngören düzenlemeyi Anayasa&#x27;ya aykırı bularak iptal etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 17 Aralık 2026, 13:04</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/aym-hisseli-arazilerin-fiili-kullanima-gore-mustakil-hale-getirilmesini-saglayan-ibareyi-iptal-etti/4162508" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
