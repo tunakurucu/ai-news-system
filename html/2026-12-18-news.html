@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">18 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">18 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 30</span><span class="stat-item"><strong>dünya</strong> 5</span><span class="stat-item"><strong>teknoloji</strong> 2</span><span class="stat-item"><strong>genel</strong> 16</span><span class="stat-item"><strong>ekonomi</strong> 4</span><span class="stat-item"><strong>spor</strong> 2</span><span class="stat-item"><strong>gümrük</strong> 1</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">DÜNYA</span>
+        </div>
+        <h3>AB neden Opet&#x27;i Rusya yaptırımları listesine aldı?</h3>
+        <p>Avrupa Birliği&#x27;nin Rusya&#x27;nın Ukrayna&#x27;yı topyekun işgalinin ardından açıkladığı 22. yaptırım paketinde iki Türk şirket de yer alıyor. Listeye alınan şirketlerden ilki akaryakıt dağıtım şirketi Opet ve depolama terminali işletmecisi Turkis Enerji.</p>
+        <div class="card-footer">
+            <span class="source">BBC Türkçe · 17 Aralık 2026, 22:56</span>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c9vg22m402dlo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">TEKNOLOJI</span>
+                <span class="source">BBC Türkçe · 18 Aralık 2026, 10:46</span>
+            </div>
+            <h3>&#x27;Siber güvenlikte kaos dönemi başladı&#x27;: Bir yapay zeka aracı siber saldırıları nasıl hızlandırıyor?</h3>
+            <p>Hacker saldırılarındaki benzeri görülmemiş küresel artışta hiçbir sektör güvende görünmüyor. Büyük markalar, seyahat ve ulaşım şirketleri, finans ve sağlık kuruluşları, hatta siber güvenlik şirketleri de saldırıların hedefi oldu. Bu saldırılar sonucunda söz konusu kuruluşlar veya tedarikçileri farklı boyutlarda zarara uğradı, hizmet kesintileri yaşadı ya da verileri çalındı.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cw4gnnr8r5rvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">BBC Türkçe · 17 Aralık 2026, 23:39</span>
+            </div>
+            <h3>İngiltere Başbakanı&#x27;nın Lordlar Kamarası&#x27;nı lağvetme planı ne anlama geliyor?</h3>
+            <p>İngiltere Başbakanı Andy Burnham, &quot;Britanya&#x27;yı yeniden ayağa kaldıracağını&quot; savunduğu kapsamlı 10 yıllık planının bir parçası olarak Lordlar Kamarası&#x27;nı kaldırıp yerine ulusları ve bölgeleri temsil eden bir senato kurma sözü verdi.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c64gnnrwnyxzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">BBC Türkçe · 17 Aralık 2026, 10:48</span>
+            </div>
+            <h3>AB ve Hindistan, 20 yıldır üzerinde çalışılan ticaret anlaşmasını imzaladı</h3>
+            <p>Hindistan ve Avrupa Birliği, yaklaşık 20 yıldır üzerinde çalışılan ticaret anlaşmasını imzaladı. Anlaşma, yaklaşık iki milyar kişilik bir pazarı kapsıyor. Hindistan ve 27 üyeli AB, birlikte küresel gayrisafi yurt içi hasılanın yaklaşık dörtte birini, dünya ticaretinin ise üçte birini oluşturuyor.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c65y114jl85vo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 18 Aralık 2026, 10:37</span>
+            </div>
+            <h3>Gazze&#x27;de görev yapacak polislerin eğitimi için Barış Kurulu ve Mısır arasında anlaşma imzalandı</h3>
+            <p>Mısır, ABD Başkanı Donald Trump&#x27;ın kurduğu Barış Kurulu ve ABD destekli Filistin yönetimiyle imzalanan anlaşma kapsamında Gazze&#x27;de görev yapacak yeni sivil polis gücünü eğitecek.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cx7v224qydd7o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">5 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="ab neden opet&#x27;i rusya yaptırımları listesine aldı? avrupa birliği&#x27;nin rusya&#x27;nın ukrayna&#x27;yı topyekun işgalinin ardından açıkladığı 22. yaptırım paketinde iki türk şirket de yer alıyor. listeye alınan şirketlerden ilki akaryakıt dağıtım şirketi opet ve depolama terminali işletmecisi turkis enerji. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 17 Aralık 2026, 22:56</span>
+        </div>
+        <h3>AB neden Opet&#x27;i Rusya yaptırımları listesine aldı?</h3>
+        <p>Avrupa Birliği&#x27;nin Rusya&#x27;nın Ukrayna&#x27;yı topyekun işgalinin ardından açıkladığı 22. yaptırım paketinde iki Türk şirket de yer alıyor. Listeye alınan şirketlerden ilki akaryakıt dağıtım şirketi Opet ve depolama terminali işletmecisi Turkis Enerji.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 17 Aralık 2026, 22:56</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c9vg22m402dlo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="gazze&#x27;de görev yapacak polislerin eğitimi için barış kurulu ve mısır arasında anlaşma imzalandı mısır, abd başkanı donald trump&#x27;ın kurduğu barış kurulu ve abd destekli filistin yönetimiyle imzalanan anlaşma kapsamında gazze&#x27;de görev yapacak yeni sivil polis gücünü eğitecek. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 18 Aralık 2026, 10:37</span>
+        </div>
+        <h3>Gazze&#x27;de görev yapacak polislerin eğitimi için Barış Kurulu ve Mısır arasında anlaşma imzalandı</h3>
+        <p>Mısır, ABD Başkanı Donald Trump&#x27;ın kurduğu Barış Kurulu ve ABD destekli Filistin yönetimiyle imzalanan anlaşma kapsamında Gazze&#x27;de görev yapacak yeni sivil polis gücünü eğitecek.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 18 Aralık 2026, 10:37</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cx7v224qydd7o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="epstein belgelerinin yayımlanmasının yasalaşmasının ardından trump: &#x27;saklayacak bir şeyim yok&#x27; abd kongresi&#x27;nin iki kanadı temsilciler meclisi ve senato, abd başkanı donald trump&#x27;ın cinsel suçlardan hüküm giyen ve cezaevinde ölen jeffrey epstein ile ilgili belgelerin kamuoyuna açıklanmasını sağlayacak yasa tasarısıyla ilgili verdiği veto kararını geçersiz kıldı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 18 Aralık 2026, 10:20</span>
+        </div>
+        <h3>Epstein belgelerinin yayımlanmasının yasalaşmasının ardından Trump: &#x27;Saklayacak bir şeyim yok&#x27;</h3>
+        <p>ABD Kongresi&#x27;nin iki kanadı Temsilciler Meclisi ve Senato, ABD Başkanı Donald Trump&#x27;ın cinsel suçlardan hüküm giyen ve cezaevinde ölen Jeffrey Epstein ile ilgili belgelerin kamuoyuna açıklanmasını sağlayacak yasa tasarısıyla ilgili verdiği veto kararını geçersiz kıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 18 Aralık 2026, 10:20</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cm3wgg13x1vwo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="türkiye&#x27;nin f-35 teminine ilişkin yol haritası türkiye&#x27;nin f-35 programına dönüşü ve caatsa yaptırımlarının kaldırılmasına yönelik yol haritası kapsamında, 5 ana aşamanın tamamlanmasının ardından abd mevzuatındaki şartların karşılandığının tespitiyle iki ayrı hukuksal süreç başlatılacak. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 18 Aralık 2026, 12:36</span>
+        </div>
+        <h3>Türkiye&#x27;nin F-35 teminine ilişkin yol haritası</h3>
+        <p>Türkiye&#x27;nin F-35 programına dönüşü ve CAATSA yaptırımlarının kaldırılmasına yönelik yol haritası kapsamında, 5 ana aşamanın tamamlanmasının ardından ABD mevzuatındaki şartların karşılandığının tespitiyle iki ayrı hukuksal süreç başlatılacak.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 18 Aralık 2026, 12:36</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/turkiyenin-f-35-teminine-iliskin-yol-haritasi/4163589" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="sokak kedileri için başlayan tartışma 15 kilogram mamayla tatlıya bağlandı maltepe&#x27;de sokak kedilerini beslemek için bırakılan mamalar nedeniyle iki kişi arasında çıkan ve yargıya taşınan tartışma, 15 kilogram kedi maması karşılığında sağlanan uzlaşmayla sonuçlandı. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 18 Aralık 2026, 12:31</span>
+        </div>
+        <h3>Sokak kedileri için başlayan tartışma 15 kilogram mamayla tatlıya bağlandı</h3>
+        <p>Maltepe&#x27;de sokak kedilerini beslemek için bırakılan mamalar nedeniyle iki kişi arasında çıkan ve yargıya taşınan tartışma, 15 kilogram kedi maması karşılığında sağlanan uzlaşmayla sonuçlandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 18 Aralık 2026, 12:31</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/sokak-kedileri-icin-baslayan-tartisma-15-kilogram-mamayla-tatliya-baglandi/4163585" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">2 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="&#x27;siber güvenlikte kaos dönemi başladı&#x27;: bir yapay zeka aracı siber saldırıları nasıl hızlandırıyor? hacker saldırılarındaki benzeri görülmemiş küresel artışta hiçbir sektör güvende görünmüyor. büyük markalar, seyahat ve ulaşım şirketleri, finans ve sağlık kuruluşları, hatta siber güvenlik şirketleri de saldırıların hedefi oldu. bu saldırılar sonucunda söz konusu kuruluşlar veya tedarikçileri farklı boyutlarda zarara uğradı, hizmet kesintileri yaşadı ya da verileri çalındı. teknoloji bbc türkçe" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">BBC Türkçe · 18 Aralık 2026, 10:46</span>
+        </div>
+        <h3>&#x27;Siber güvenlikte kaos dönemi başladı&#x27;: Bir yapay zeka aracı siber saldırıları nasıl hızlandırıyor?</h3>
+        <p>Hacker saldırılarındaki benzeri görülmemiş küresel artışta hiçbir sektör güvende görünmüyor. Büyük markalar, seyahat ve ulaşım şirketleri, finans ve sağlık kuruluşları, hatta siber güvenlik şirketleri de saldırıların hedefi oldu. Bu saldırılar sonucunda söz konusu kuruluşlar veya tedarikçileri farklı boyutlarda zarara uğradı, hizmet kesintileri yaşadı ya da verileri çalındı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 18 Aralık 2026, 10:46</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cw4gnnr8r5rvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="abd&#x27;de musk ve spacexsi&#x27;a bir kişinin kumar bağımlılığı ve intihara sürüklenmesi nedeniyle dava açıldı abd&#x27;nin teksas eyaletinde elon musk ve yapay zeka şirketi spacexsi&#x27;a, şirketin yapay zeka sohbet robotu grok&#x27;un bir babayı kumar bağımlılığı ve ardından intihara sürüklediği gerekçesiyle dava açıldı. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 18 Aralık 2026, 12:02</span>
+        </div>
+        <h3>ABD&#x27;de Musk ve SpaceXSI&#x27;a bir kişinin kumar bağımlılığı ve intihara sürüklenmesi nedeniyle dava açıldı</h3>
+        <p>ABD&#x27;nin Teksas eyaletinde Elon Musk ve yapay zeka şirketi SpaceXSI&#x27;a, şirketin yapay zeka sohbet robotu Grok&#x27;un bir babayı kumar bağımlılığı ve ardından intihara sürüklediği gerekçesiyle dava açıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 18 Aralık 2026, 12:02</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/abdde-musk-ve-spacexsia-bir-kisinin-kumar-bagimliligi-ve-intihara-suruklenmesi-nedeniyle-dava-acildi-967066.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">16 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="i̇ngiltere başbakanı&#x27;nın lordlar kamarası&#x27;nı lağvetme planı ne anlama geliyor? i̇ngiltere başbakanı andy burnham, &quot;britanya&#x27;yı yeniden ayağa kaldıracağını&quot; savunduğu kapsamlı 10 yıllık planının bir parçası olarak lordlar kamarası&#x27;nı kaldırıp yerine ulusları ve bölgeleri temsil eden bir senato kurma sözü verdi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 17 Aralık 2026, 23:39</span>
+        </div>
+        <h3>İngiltere Başbakanı&#x27;nın Lordlar Kamarası&#x27;nı lağvetme planı ne anlama geliyor?</h3>
+        <p>İngiltere Başbakanı Andy Burnham, &quot;Britanya&#x27;yı yeniden ayağa kaldıracağını&quot; savunduğu kapsamlı 10 yıllık planının bir parçası olarak Lordlar Kamarası&#x27;nı kaldırıp yerine ulusları ve bölgeleri temsil eden bir senato kurma sözü verdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 17 Aralık 2026, 23:39</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c64gnnrwnyxzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bm&#x27;nin iklim kayıp ve zarar fonundan yararlanacak ilk beş ülke açıklandı i̇klim değişikliğine bağlı kayıp ve zararların etkilerini hafifletmek amacıyla mali destek almaya hak kazanan ilk beş ülkeye onay çıktı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 18 Aralık 2026, 10:22</span>
+        </div>
+        <h3>BM&#x27;nin iklim kayıp ve zarar fonundan yararlanacak ilk beş ülke açıklandı</h3>
+        <p>İklim değişikliğine bağlı kayıp ve zararların etkilerini hafifletmek amacıyla mali destek almaya hak kazanan ilk beş ülkeye onay çıktı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 18 Aralık 2026, 10:22</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmkgkkr0gl7xo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="doa ile 1 milyar 200 milyon ambalaj geri dönüşüme kazandırıldı türkiye çevre ajansı başkanı nurullah öztürk, depozitosu olan ambalajlar (doa) sistemiyle 1 temmuz 2026&#x27;da başlayan ulusal entegrasyon döneminde pilot uygulamalar dahil olmak üzere bugüne kadar 1 milyar 200 milyonun üzerinde içecek ambalajının sisteme kazandırıldığını açıkladı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 18 Aralık 2026, 13:31</span>
+        </div>
+        <h3>DOA ile 1 milyar 200 milyon ambalaj geri dönüşüme kazandırıldı</h3>
+        <p>Türkiye Çevre Ajansı Başkanı Nurullah Öztürk, Depozitosu Olan Ambalajlar (DOA) sistemiyle 1 Temmuz 2026&#x27;da başlayan ulusal entegrasyon döneminde pilot uygulamalar dahil olmak üzere bugüne kadar 1 milyar 200 milyonun üzerinde içecek ambalajının sisteme kazandırıldığını açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 18 Aralık 2026, 13:31</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/doa-ile-1-milyar-200-milyon-ambalaj-geri-donusume-kazandirildi-967073.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="doa sistemiyle 6 ayda yaklaşık 1 milyar 200 milyon ambalaj toplandı depozitosu olan ambalajlar (doa) sistemiyle 1 temmuz 2026&#x27;da başlayan ulusal entegrasyon döneminde pilot uygulamalar dahil olmak üzere bugüne kadar 1 milyar 200 milyonun üzerinde içecek ambalajının sisteme kazandırıldığı bildirildi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 18 Aralık 2026, 13:30</span>
+        </div>
+        <h3>DOA sistemiyle 6 ayda yaklaşık 1 milyar 200 milyon ambalaj toplandı</h3>
+        <p>Depozitosu Olan Ambalajlar (DOA) sistemiyle 1 Temmuz 2026&#x27;da başlayan ulusal entegrasyon döneminde pilot uygulamalar dahil olmak üzere bugüne kadar 1 milyar 200 milyonun üzerinde içecek ambalajının sisteme kazandırıldığı bildirildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 18 Aralık 2026, 13:30</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/doa-sistemiyle-6-ayda-yaklasik-1-milyar-200-milyon-ambalaj-toplandi/4163638" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="çeyrek asırdır görüşemeyen 100 ve 88 yaşındaki kardeşler ambulans desteğiyle kavuştu sağlık sorunları nedeniyle 25 yıldır görüşemeyen 100 yaşındaki rasim aydın uzunoğlu ile 88 yaşındaki kız kardeşi fikriye koca, i̇stanbul i̇l sağlık müdürlüğü ekiplerinin ambulans desteğiyle yıllar sonra birbirlerine sarılmanın mutluluğunu yaşadı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 18 Aralık 2026, 11:14</span>
+        </div>
+        <h3>Çeyrek asırdır görüşemeyen 100 ve 88 yaşındaki kardeşler ambulans desteğiyle kavuştu</h3>
+        <p>Sağlık sorunları nedeniyle 25 yıldır görüşemeyen 100 yaşındaki Rasim Aydın Uzunoğlu ile 88 yaşındaki kız kardeşi Fikriye Koca, İstanbul İl Sağlık Müdürlüğü ekiplerinin ambulans desteğiyle yıllar sonra birbirlerine sarılmanın mutluluğunu yaşadı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 18 Aralık 2026, 11:14</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ceyrek-asirdir-gorusemeyen-100-ve-88-yasindaki-kardesler-ambulans-destegiyle-kavustu/4163476" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tarih öncesindeki dev eklembacaklılar ne kadar büyüktü? i̇lk dinozorun ortaya çıkmasından milyonlarca yıl önce, dünya&#x27;ya kutup ayıları kadar büyük dev eklembacaklılar hükmediyordu. peki bu canlılar neye benziyordu? genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 18 Aralık 2026, 03:51</span>
+        </div>
+        <h3>Tarih öncesindeki dev eklembacaklılar ne kadar büyüktü?</h3>
+        <p>İlk dinozorun ortaya çıkmasından milyonlarca yıl önce, Dünya&#x27;ya kutup ayıları kadar büyük dev eklembacaklılar hükmediyordu. Peki bu canlılar neye benziyordu?</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 18 Aralık 2026, 03:51</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c3pw44jnxknvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="sivas&#x27;ta nazlı can eroğlu&#x27;nun öldürülmesiyle ilgili neler biliniyor? yıldızeli cumhuriyet savcısı yunus kağan eroğlu&#x27;nun evli olduğu asistan doktor nazlı can eroğlu&#x27;nu öldürüp intihar etmiş olabileceği ihtimali üzerinde duruluyor. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 17 Aralık 2026, 20:09</span>
+        </div>
+        <h3>Sivas&#x27;ta Nazlı Can Eroğlu&#x27;nun öldürülmesiyle ilgili neler biliniyor?</h3>
+        <p>Yıldızeli Cumhuriyet Savcısı Yunus Kağan Eroğlu&#x27;nun evli olduğu asistan doktor Nazlı Can Eroğlu&#x27;nu öldürüp intihar etmiş olabileceği ihtimali üzerinde duruluyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 17 Aralık 2026, 20:09</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cm9300kekq8po?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ankara&#x27;da yeni nesil suç örgütlerine operasyon: 12 gözaltı ankara cumhuriyet başsavcılığınca &quot;yeni nesil suç örgütlerine&quot; yönelik yürütülen soruşturma kapsamında haklarında gözaltı kararı verilen 16 şüpheliden 12&#x27;si yakalandı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 18 Aralık 2026, 13:06</span>
+        </div>
+        <h3>Ankara&#x27;da yeni nesil suç örgütlerine operasyon: 12 gözaltı</h3>
+        <p>Ankara Cumhuriyet Başsavcılığınca &quot;yeni nesil suç örgütlerine&quot; yönelik yürütülen soruşturma kapsamında haklarında gözaltı kararı verilen 16 şüpheliden 12&#x27;si yakalandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 18 Aralık 2026, 13:06</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/ankarada-yeni-nesil-suc-orgutlerine-operasyon-12-gozalti-967072.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="443 bin 869 kişi yeniden üniversiteli oldu kamuoyunda &quot;öğrenci affı&quot; olarak bilinen 7592 sayılı kanun kapsamında üniversitelerle ilişiği kesilen 443 bin 869 kişi yeniden yükseköğretime döndü. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 18 Aralık 2026, 12:52</span>
+        </div>
+        <h3>443 bin 869 kişi yeniden üniversiteli oldu</h3>
+        <p>Kamuoyunda &quot;öğrenci affı&quot; olarak bilinen 7592 sayılı Kanun kapsamında üniversitelerle ilişiği kesilen 443 bin 869 kişi yeniden yükseköğretime döndü.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 18 Aralık 2026, 12:52</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/egitim/443-bin-869-kisi-yeniden-universiteli-oldu-967071.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="eyds yarın yapılacak elektronik yabancı dil sınavı (e-yds 2026/12), yarın ankara, i̇stanbul, i̇zmir ve adana&#x27;daki 46 e-sınav salonu&#x27;nda gerçekleştirilecek. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 18 Aralık 2026, 12:50</span>
+        </div>
+        <h3>eYDS yarın yapılacak</h3>
+        <p>Elektronik Yabancı Dil Sınavı (e-YDS 2026/12), yarın Ankara, İstanbul, İzmir ve Adana&#x27;daki 46 e-Sınav Salonu&#x27;nda gerçekleştirilecek.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 18 Aralık 2026, 12:50</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/egitim/e-yds-yarin-yapilacak-967070.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="fransa&#x27;da yahudi okullarının öğrencilerini i̇srail ordusuna yardıma gönderdiği iddiası soruşturuluyor fransa&#x27;daki özel yahudi okullarının okul gezileri kapsamında öğrencilerini i̇srail ordusuna yardım etmeye gönderdiği iddiasına ilişkin soruşturma açıldı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 18 Aralık 2026, 12:32</span>
+        </div>
+        <h3>Fransa&#x27;da Yahudi okullarının öğrencilerini İsrail ordusuna yardıma gönderdiği iddiası soruşturuluyor</h3>
+        <p>Fransa&#x27;daki özel Yahudi okullarının okul gezileri kapsamında öğrencilerini İsrail ordusuna yardım etmeye gönderdiği iddiasına ilişkin soruşturma açıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 18 Aralık 2026, 12:32</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/fransada-yahudi-okullarinin-ogrencilerini-israil-ordusuna-yardima-gonderdigi-iddiasi-sorusturuluyor-967068.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="öğrenci affıyla 443 bin 869 kişi yeniden üniversiteli oldu kamuoyunda &quot;öğrenci affı&quot; olarak bilinen 7592 sayılı kanun kapsamında üniversitelerle ilişiği kesilen 443 bin 869 kişi yeniden yükseköğretime döndü. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 18 Aralık 2026, 12:29</span>
+        </div>
+        <h3>Öğrenci affıyla 443 bin 869 kişi yeniden üniversiteli oldu</h3>
+        <p>Kamuoyunda &quot;öğrenci affı&quot; olarak bilinen 7592 sayılı Kanun kapsamında üniversitelerle ilişiği kesilen 443 bin 869 kişi yeniden yükseköğretime döndü.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 18 Aralık 2026, 12:29</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ogrenci-affiyla-443-bin-869-kisi-yeniden-universiteli-oldu/4163576" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="elektronik yabancı dil sınavı yarın yapılacak elektronik yabancı dil sınavı (e-yds 2026/12), yarın ankara, i̇stanbul, i̇zmir ve adana&#x27;daki 46 e-sınav salonu&#x27;nda gerçekleştirilecek. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 18 Aralık 2026, 12:20</span>
+        </div>
+        <h3>Elektronik Yabancı Dil Sınavı yarın yapılacak</h3>
+        <p>Elektronik Yabancı Dil Sınavı (e-YDS 2026/12), yarın Ankara, İstanbul, İzmir ve Adana&#x27;daki 46 e-Sınav Salonu&#x27;nda gerçekleştirilecek.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 18 Aralık 2026, 12:20</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/elektronik-yabanci-dil-sinavi-yarin-yapilacak-/4163569" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tropik sulardan gelen sarı yüzgeçli lagos antalya kıyılarında görüldü tropik sularda yaşayan sarı yüzgeçli lagos balığı, türkiye kıyılarında ilk kez antalya&#x27;nın alanya ilçesinde tespit edildi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 18 Aralık 2026, 11:13</span>
+        </div>
+        <h3>Tropik sulardan gelen sarı yüzgeçli lagos Antalya kıyılarında görüldü</h3>
+        <p>Tropik sularda yaşayan sarı yüzgeçli lagos balığı, Türkiye kıyılarında ilk kez Antalya&#x27;nın Alanya ilçesinde tespit edildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 18 Aralık 2026, 11:13</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/tropik-sulardan-gelen-sari-yuzgecli-lagos-antalya-kiyilarinda-goruldu/4163474" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="karlı ve buzlu zeminlerde doğru yürüyüş ve düşüş teknikleri hayat kurtarabilir karlı ve buzlu zeminlerde düşme riskini azaltan doğru yürüyüş şekli ve düşüş teknikleri, kış aylarında ciddi yaralanmaların önüne geçerek hayat kurtarabiliyor. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 18 Aralık 2026, 11:55</span>
+        </div>
+        <h3>Karlı ve buzlu zeminlerde doğru yürüyüş ve düşüş teknikleri hayat kurtarabilir</h3>
+        <p>Karlı ve buzlu zeminlerde düşme riskini azaltan doğru yürüyüş şekli ve düşüş teknikleri, kış aylarında ciddi yaralanmaların önüne geçerek hayat kurtarabiliyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 18 Aralık 2026, 11:55</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/karli-ve-buzlu-zeminlerde-dogru-yuruyus-ve-dusus-teknikleri-hayat-kurtarabilir/4163528" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ankara&#x27;da suç örgütleriyle irtibatlı gruplara yönelik operasyonda 13 şüpheli gözaltına alındı ankara&#x27;da yeni nesil suç örgütleri ile irtibatı olduğu değerlendirilen gruplara yönelik operasyonda 13 şüpheli yakalandı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 18 Aralık 2026, 11:33</span>
+        </div>
+        <h3>Ankara&#x27;da suç örgütleriyle irtibatlı gruplara yönelik operasyonda 13 şüpheli gözaltına alındı</h3>
+        <p>Ankara&#x27;da yeni nesil suç örgütleri ile irtibatı olduğu değerlendirilen gruplara yönelik operasyonda 13 şüpheli yakalandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 18 Aralık 2026, 11:33</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ankarada-suc-orgutleriyle-irtibatli-gruplara-yonelik-operasyonda-13-supheli-gozaltina-alindi/4163510" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">4 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="ab ve hindistan, 20 yıldır üzerinde çalışılan ticaret anlaşmasını imzaladı hindistan ve avrupa birliği, yaklaşık 20 yıldır üzerinde çalışılan ticaret anlaşmasını imzaladı. anlaşma, yaklaşık iki milyar kişilik bir pazarı kapsıyor. hindistan ve 27 üyeli ab, birlikte küresel gayrisafi yurt içi hasılanın yaklaşık dörtte birini, dünya ticaretinin ise üçte birini oluşturuyor. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 17 Aralık 2026, 10:48</span>
+        </div>
+        <h3>AB ve Hindistan, 20 yıldır üzerinde çalışılan ticaret anlaşmasını imzaladı</h3>
+        <p>Hindistan ve Avrupa Birliği, yaklaşık 20 yıldır üzerinde çalışılan ticaret anlaşmasını imzaladı. Anlaşma, yaklaşık iki milyar kişilik bir pazarı kapsıyor. Hindistan ve 27 üyeli AB, birlikte küresel gayrisafi yurt içi hasılanın yaklaşık dörtte birini, dünya ticaretinin ise üçte birini oluşturuyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 17 Aralık 2026, 10:48</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c65y114jl85vo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇ran, abd&#x27;nin deniz ablukasına karşı hürmüz boğazı&#x27;nda ticari gemilere yönelik saldırılarını artırdı i̇ran, petrol ihracatını büyük ölçüde sekteye uğratan abd&#x27;nin deniz ablukasına karşı hürmüz boğazı ve çevresinde ticari gemilere yönelik saldırılarını artırırken ablukayı kırmaya yönelik askeri hazırlıkların da başlatıldığını duyurdu. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 18 Aralık 2026, 12:00</span>
+        </div>
+        <h3>İran, ABD&#x27;nin deniz ablukasına karşı Hürmüz Boğazı&#x27;nda ticari gemilere yönelik saldırılarını artırdı</h3>
+        <p>İran, petrol ihracatını büyük ölçüde sekteye uğratan ABD&#x27;nin deniz ablukasına karşı Hürmüz Boğazı ve çevresinde ticari gemilere yönelik saldırılarını artırırken ablukayı kırmaya yönelik askeri hazırlıkların da başlatıldığını duyurdu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 18 Aralık 2026, 12:00</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/iran-abdnin-deniz-ablukasina-karsi-hurmuz-bogazinda-ticari-gemilere-yonelik-saldirilarini-artirdi-967065.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇ran&#x27;da enerji arzındaki sorunlar elektrik kesintileriyle günlük yaşamı ve işletmeleri olumsuz etkiliyor i̇ran&#x27;da enerji arz-talep dengesizliği, kış aylarında elektrik kesintileri ve sanayiye yönelik enerji kısıtlamalarıyla günlük yaşamı ve ticari faaliyetleri olumsuz etkiliyor. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 18 Aralık 2026, 12:37</span>
+        </div>
+        <h3>İran&#x27;da enerji arzındaki sorunlar elektrik kesintileriyle günlük yaşamı ve işletmeleri olumsuz etkiliyor</h3>
+        <p>İran&#x27;da enerji arz-talep dengesizliği, kış aylarında elektrik kesintileri ve sanayiye yönelik enerji kısıtlamalarıyla günlük yaşamı ve ticari faaliyetleri olumsuz etkiliyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 18 Aralık 2026, 12:37</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/iranda-enerji-arzindaki-sorunlar-elektrik-kesintileriyle-gunluk-yasami-ve-isletmeleri-olumsuz-etkiliyor-967069.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇ngiltere&#x27;de otomobil üretiminde 1952&#x27;den bu yana görülen en zayıf kasım ayı performansı i̇ngiltere&#x27;de otomobil üretiminde 1952&#x27;den bu yana en zayıf kasım ayı performansı kaydedildi. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 18 Aralık 2026, 11:57</span>
+        </div>
+        <h3>İngiltere&#x27;de otomobil üretiminde 1952&#x27;den bu yana görülen en zayıf kasım ayı performansı</h3>
+        <p>İngiltere&#x27;de otomobil üretiminde 1952&#x27;den bu yana en zayıf kasım ayı performansı kaydedildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 18 Aralık 2026, 11:57</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/ingilterede-otomobil-uretiminde-1952den-bu-yana-gorulen-en-zayif-kasim-ayi-performansi-967064.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">SPOR</h2>
+        <p class="category-count">2 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="türkiye&#x27;de 15 yaş ve üzeri her 4 kişiden 1&#x27;i düzenli spor yapıyor 2025 yılı &quot;türkiye spor kültürü araştırması&quot;na göre 15 ve daha yukarı yaştaki fertlerin 26,6&#x27;sı düzenli spor yapıyor. bu oran; eğitim ve öğretimine devam edenlerde yüzde 35,7, emekli veya işten ayrılanlarda yüzde 23,5, ev işleriyle meşgul olanlarda ise yüzde 18,7 olarak belirlendi. spor trt haber" data-category="spor">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">SPOR</span>
+            <span class="source source-inline">TRT Haber · 18 Aralık 2026, 11:55</span>
+        </div>
+        <h3>Türkiye&#x27;de 15 yaş ve üzeri her 4 kişiden 1&#x27;i düzenli spor yapıyor</h3>
+        <p>2025 yılı &quot;Türkiye Spor Kültürü Araştırması&quot;na göre 15 ve daha yukarı yaştaki fertlerin 26,6&#x27;sı düzenli spor yapıyor. Bu oran; eğitim ve öğretimine devam edenlerde yüzde 35,7, emekli veya işten ayrılanlarda yüzde 23,5, ev işleriyle meşgul olanlarda ise yüzde 18,7 olarak belirlendi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 18 Aralık 2026, 11:55</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/turkiyede-15-yas-ve-uzeri-her-4-kisiden-1i-duzenli-spor-yapiyor-967067.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="futbolda bahis soruşturması: tff yöneticisi tahir ediz kıray gözaltına alındı türkiye futbol federasyonu (tff) a milli takım&#x27;dan sorumlu yönetim kurulu üyesi tahir ediz kıray, yasadışı bahis soruşturması kapsamında 18 aralık cuma günü i̇stanbul&#x27;da gözaltına alındı. spor bbc türkçe" data-category="spor">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">SPOR</span>
+            <span class="source source-inline">BBC Türkçe · 18 Aralık 2026, 11:20</span>
+        </div>
+        <h3>Futbolda bahis soruşturması: TFF yöneticisi Tahir Ediz Kıray gözaltına alındı</h3>
+        <p>Türkiye Futbol Federasyonu (TFF) A Milli Takım&#x27;dan sorumlu yönetim kurulu üyesi Tahir Ediz Kıray, yasadışı bahis soruşturması kapsamında 18 Aralık Cuma günü İstanbul&#x27;da gözaltına alındı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 18 Aralık 2026, 11:20</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cjg4669qw3rqo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GÜMRÜK</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="i̇stanbul havalimanı&#x27;nda yurt dışına çıkarılmak istenen 29 bin 817 kutu ilaç ele geçirildi i̇stanbul havalimanı&#x27;nda yurt dışına çıkarılmaya çalışılan 29 bin 817 kutu faturasız ilaç ele geçirildi, 4 şüpheli gözaltına alındı. gümrük anadolu ajansı" data-category="gümrük">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GÜMRÜK</span>
+            <span class="source source-inline">Anadolu Ajansı · 18 Aralık 2026, 11:28</span>
+        </div>
+        <h3>İstanbul Havalimanı&#x27;nda yurt dışına çıkarılmak istenen 29 bin 817 kutu ilaç ele geçirildi</h3>
+        <p>İstanbul Havalimanı&#x27;nda yurt dışına çıkarılmaya çalışılan 29 bin 817 kutu faturasız ilaç ele geçirildi, 4 şüpheli gözaltına alındı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 18 Aralık 2026, 11:28</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/istanbul-havalimaninda-yurt-disina-cikarilmak-istenen-29-bin-817-kutu-ilac-ele-gecirildi/4163502" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
