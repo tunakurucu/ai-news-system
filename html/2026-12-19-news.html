@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">19 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">19 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 30</span><span class="stat-item"><strong>teknoloji</strong> 4</span><span class="stat-item"><strong>ekonomi</strong> 5</span><span class="stat-item"><strong>dünya</strong> 4</span><span class="stat-item"><strong>genel</strong> 16</span><span class="stat-item"><strong>spor</strong> 1</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">TEKNOLOJI</span>
+        </div>
+        <h3>Yapay zeka gençlerin iş fırsatlarını daraltıyor: Giriş seviyesi alımlar düştü</h3>
+        <p>Yapay zekanın yaygınlaşmasıyla birlikte Hindistan&#x27;dan ABD&#x27;ye ve Avrupa&#x27;ya kadar pek çok ülkede yeni mezunlara yönelik beyaz yaka iş alımları keskin biçimde azaldı. Araştırmalar, önceki teknolojilerin aksine yapay zekanın iş gücüne yeni katılan gençlerin fırsatlarını daralttığını ortaya koyuyor.</p>
+        <div class="card-footer">
+            <span class="source">TRT Haber · 19 Aralık 2026, 11:25</span>
+            <a class="read-link" href="https://www.trthaber.com/haber/dunya/yapay-zeka-genclerin-is-firsatlarini-daraltiyor-giris-seviyesi-alimlar-dustu-967152.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">BBC Türkçe · 19 Aralık 2026, 11:05</span>
+            </div>
+            <h3>Konut piyasasında neler oluyor, uzmanlar gelişmeleri nasıl yorumluyor?</h3>
+            <p>Türkiye Cumhuriyeti Merkez Bankası&#x27;nın (TCMB) açıkladığı verilere göre Konut Fiyat Endeksi, kasımda bir önceki aya kıyasla %1,3 artış gösterirken, geçen yılın aynı dönemine göre nominal artış % 19,5 olarak kaydedildi. Öte yandan enflasyondan arındırılmış reel değişim ise % 8,1 düştü.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cqdj147x9ljwo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">TEKNOLOJI</span>
+                <span class="source">BBC Türkçe · 19 Aralık 2026, 11:32</span>
+            </div>
+            <h3>Almanya&#x27;da Sol Parti&#x27;nin cumhurbaşkanı adayı Seda Başay-Yıldız kimdir?</h3>
+            <p>Almanya&#x27;da aşırı sağcı teröre karşı mücadele eden Türkiye kökenli avukat Seda Başay-Yıldız cumhurbaşkanlığına aday gösterildi. Yıldız, AfD&#x27;nin güçlenmesinden endişe duyduğunu ama bunun onu cumhurbaşkanlığını üstlenmek için daha da motive ettiğini söyledi.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cqn700345y3ko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 19 Aralık 2026, 03:03</span>
+            </div>
+            <h3>&#x27;İnsan hayvanat bahçeleri&#x27;: Eğlence ve eğitim kisvesi altında ırkçılık nasıl meşrulaştı?</h3>
+            <p>Bir yüzyılı aşkın süre boyunca yerli halklar, Afrikalılar, Asyalılar ve sömürgeleştirilmiş diğer toplulukların üyeleri, Avrupa ve Kuzey Amerika&#x27;da ücret ödeyerek gelen kalabalıklara canlı sergi nesneleri olarak gösterildi.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c9rkgke23xxmo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">TEKNOLOJI</span>
+                <span class="source">TRT Haber · 19 Aralık 2026, 11:31</span>
+            </div>
+            <h3>ABD&#x27;de hava trafik kontrolünde yapay zeka dönemi gündemde</h3>
+            <p>ABD Federal Havacılık İdaresi yönetiminin, hava trafik kontrolörlerinin yürüttüğü bazı görevlerin yapay zekaya devredilmesi için çalışma başlattığı bildirildi. Kurum içi toplantılarda yüksek irtifadaki uçakların yapay zeka tarafından yönlendirilmesi planlanırken, bu hızlı geçiş kurum içinde ve siyasette endişelere yol açtı.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/dunya/abdde-hava-trafik-kontrolunde-yapay-zeka-donemi-gundemde-967154.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">4 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="yapay zeka gençlerin iş fırsatlarını daraltıyor: giriş seviyesi alımlar düştü yapay zekanın yaygınlaşmasıyla birlikte hindistan&#x27;dan abd&#x27;ye ve avrupa&#x27;ya kadar pek çok ülkede yeni mezunlara yönelik beyaz yaka iş alımları keskin biçimde azaldı. araştırmalar, önceki teknolojilerin aksine yapay zekanın iş gücüne yeni katılan gençlerin fırsatlarını daralttığını ortaya koyuyor. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 19 Aralık 2026, 11:25</span>
+        </div>
+        <h3>Yapay zeka gençlerin iş fırsatlarını daraltıyor: Giriş seviyesi alımlar düştü</h3>
+        <p>Yapay zekanın yaygınlaşmasıyla birlikte Hindistan&#x27;dan ABD&#x27;ye ve Avrupa&#x27;ya kadar pek çok ülkede yeni mezunlara yönelik beyaz yaka iş alımları keskin biçimde azaldı. Araştırmalar, önceki teknolojilerin aksine yapay zekanın iş gücüne yeni katılan gençlerin fırsatlarını daralttığını ortaya koyuyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 19 Aralık 2026, 11:25</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/yapay-zeka-genclerin-is-firsatlarini-daraltiyor-giris-seviyesi-alimlar-dustu-967152.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="almanya&#x27;da sol parti&#x27;nin cumhurbaşkanı adayı seda başay-yıldız kimdir? almanya&#x27;da aşırı sağcı teröre karşı mücadele eden türkiye kökenli avukat seda başay-yıldız cumhurbaşkanlığına aday gösterildi. yıldız, afd&#x27;nin güçlenmesinden endişe duyduğunu ama bunun onu cumhurbaşkanlığını üstlenmek için daha da motive ettiğini söyledi. teknoloji bbc türkçe" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">BBC Türkçe · 19 Aralık 2026, 11:32</span>
+        </div>
+        <h3>Almanya&#x27;da Sol Parti&#x27;nin cumhurbaşkanı adayı Seda Başay-Yıldız kimdir?</h3>
+        <p>Almanya&#x27;da aşırı sağcı teröre karşı mücadele eden Türkiye kökenli avukat Seda Başay-Yıldız cumhurbaşkanlığına aday gösterildi. Yıldız, AfD&#x27;nin güçlenmesinden endişe duyduğunu ama bunun onu cumhurbaşkanlığını üstlenmek için daha da motive ettiğini söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 19 Aralık 2026, 11:32</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqn700345y3ko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="abd&#x27;de hava trafik kontrolünde yapay zeka dönemi gündemde abd federal havacılık i̇daresi yönetiminin, hava trafik kontrolörlerinin yürüttüğü bazı görevlerin yapay zekaya devredilmesi için çalışma başlattığı bildirildi. kurum içi toplantılarda yüksek irtifadaki uçakların yapay zeka tarafından yönlendirilmesi planlanırken, bu hızlı geçiş kurum içinde ve siyasette endişelere yol açtı. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 19 Aralık 2026, 11:31</span>
+        </div>
+        <h3>ABD&#x27;de hava trafik kontrolünde yapay zeka dönemi gündemde</h3>
+        <p>ABD Federal Havacılık İdaresi yönetiminin, hava trafik kontrolörlerinin yürüttüğü bazı görevlerin yapay zekaya devredilmesi için çalışma başlattığı bildirildi. Kurum içi toplantılarda yüksek irtifadaki uçakların yapay zeka tarafından yönlendirilmesi planlanırken, bu hızlı geçiş kurum içinde ve siyasette endişelere yol açtı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 19 Aralık 2026, 11:31</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/abdde-hava-trafik-kontrolunde-yapay-zeka-donemi-gundemde-967154.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="alzheimer ve parkinson&#x27;da erken tanı için yapay zeka desteği prof. dr. murat terzi, yapay zeka destekli sistemlerle alzheimer, parkinson ve multipl skleroz (ms) gibi nörolojik hastalıkların belirtiler ortaya çıkmadan tespit edilmesine yönelik çalışmalar yürüttüklerini bildirdi. teknoloji anadolu ajansı" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">Anadolu Ajansı · 19 Aralık 2026, 11:34</span>
+        </div>
+        <h3>Alzheimer ve Parkinson&#x27;da erken tanı için yapay zeka desteği</h3>
+        <p>Prof. Dr. Murat Terzi, yapay zeka destekli sistemlerle Alzheimer, Parkinson ve multipl skleroz (MS) gibi nörolojik hastalıkların belirtiler ortaya çıkmadan tespit edilmesine yönelik çalışmalar yürüttüklerini bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 19 Aralık 2026, 11:34</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/alzheimer-ve-parkinsonda-erken-tani-icin-yapay-zeka-destegi/4164465" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">5 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="konut piyasasında neler oluyor, uzmanlar gelişmeleri nasıl yorumluyor? türkiye cumhuriyeti merkez bankası&#x27;nın (tcmb) açıkladığı verilere göre konut fiyat endeksi, kasımda bir önceki aya kıyasla %1,3 artış gösterirken, geçen yılın aynı dönemine göre nominal artış % 19,5 olarak kaydedildi. öte yandan enflasyondan arındırılmış reel değişim ise % 8,1 düştü. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 19 Aralık 2026, 11:05</span>
+        </div>
+        <h3>Konut piyasasında neler oluyor, uzmanlar gelişmeleri nasıl yorumluyor?</h3>
+        <p>Türkiye Cumhuriyeti Merkez Bankası&#x27;nın (TCMB) açıkladığı verilere göre Konut Fiyat Endeksi, kasımda bir önceki aya kıyasla %1,3 artış gösterirken, geçen yılın aynı dönemine göre nominal artış % 19,5 olarak kaydedildi. Öte yandan enflasyondan arındırılmış reel değişim ise % 8,1 düştü.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 19 Aralık 2026, 11:05</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqdj147x9ljwo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="abd nüfus artışında tarihi düşüş: göç edenlerin sayısı arttı abd nüfusunun, kayıtların tutulmaya başlandığı tarihten bu yana en düşük büyüme hızını kaydettiği açıklandı. abd nüfus sayım bürosu&#x27;nun perşembe günü yayımladığı tahmine göre ülke nüfusu, temmuz 2025 ile temmuz 2026 arasında yaklaşık 507 bin kişi arttı. bu, &quot;oldukça düşük bir artış&quot; olarak kayıtlara geçti. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 18 Aralık 2026, 16:21</span>
+        </div>
+        <h3>ABD nüfus artışında tarihi düşüş: Göç edenlerin sayısı arttı</h3>
+        <p>ABD nüfusunun, kayıtların tutulmaya başlandığı tarihten bu yana en düşük büyüme hızını kaydettiği açıklandı. ABD Nüfus Sayım Bürosu&#x27;nun perşembe günü yayımladığı tahmine göre ülke nüfusu, Temmuz 2025 ile Temmuz 2026 arasında yaklaşık 507 bin kişi arttı. Bu, &quot;oldukça düşük bir artış&quot; olarak kayıtlara geçti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 18 Aralık 2026, 16:21</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6ly555252z5o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="&#x27;made in eu&#x27;da anlaşmazlık sürüyor: ab ülkeleri yine uzlaşamadı ab&#x27;nin sanayi politikasını belirgin şekilde değiştirecek sanayi hızlandırma yasası ve onun odağındaki &quot;made in eu&quot; konusunda son viraja yaklaşılıyor. gelinen aşamada bu yasadan doğrudan etkilenecek türkiye açısından tablo hala olumsuz. ap geçtiğimiz günlerde müzakere pozisyonunu belirleyip onaylarken üye devletler arasındaki anlaşmazlık sürüyor. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 18 Aralık 2026, 18:14</span>
+        </div>
+        <h3>&#x27;Made in EU&#x27;da anlaşmazlık sürüyor: AB ülkeleri yine uzlaşamadı</h3>
+        <p>AB&#x27;nin sanayi politikasını belirgin şekilde değiştirecek Sanayi Hızlandırma Yasası ve onun odağındaki &quot;Made in EU&quot; konusunda son viraja yaklaşılıyor. Gelinen aşamada bu yasadan doğrudan etkilenecek Türkiye açısından tablo hala olumsuz. AP geçtiğimiz günlerde müzakere pozisyonunu belirleyip onaylarken üye devletler arasındaki anlaşmazlık sürüyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 18 Aralık 2026, 18:14</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ckx28qv33z8qo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="epdk, konutlarda doğal gaz serbest tüketici limitini değiştirmedi enerji piyasası düzenleme kurumu (epdk), konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 19 Aralık 2026, 12:04</span>
+        </div>
+        <h3>EPDK, konutlarda doğal gaz serbest tüketici limitini değiştirmedi</h3>
+        <p>Enerji Piyasası Düzenleme Kurumu (EPDK), konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 19 Aralık 2026, 12:04</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/epdk-konutlarda-dogal-gaz-serbest-tuketici-limitini-degistirmedi-967158.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="türksat 5b uzaydaki 5 yılında 150 milyon liralık ihracata katkı sağladı türksat 5b üzerinden sunulan veri hizmetleriyle yurt dışına 150 milyon liranın üzerinde ihracat gerçekleştirilirken, yine aynı uydu üzerinden 500 milyon liranın üzerinde satış hacmine ulaşıldı. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 19 Aralık 2026, 11:49</span>
+        </div>
+        <h3>Türksat 5B uzaydaki 5 yılında 150 milyon liralık ihracata katkı sağladı</h3>
+        <p>Türksat 5B üzerinden sunulan veri hizmetleriyle yurt dışına 150 milyon liranın üzerinde ihracat gerçekleştirilirken, yine aynı uydu üzerinden 500 milyon liranın üzerinde satış hacmine ulaşıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 19 Aralık 2026, 11:49</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/turksat-5b-uzaydaki-5-yilinda-150-milyon-liralik-ihracata-katki-sagladi-967156.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">4 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="&#x27;i̇nsan hayvanat bahçeleri&#x27;: eğlence ve eğitim kisvesi altında ırkçılık nasıl meşrulaştı? bir yüzyılı aşkın süre boyunca yerli halklar, afrikalılar, asyalılar ve sömürgeleştirilmiş diğer toplulukların üyeleri, avrupa ve kuzey amerika&#x27;da ücret ödeyerek gelen kalabalıklara canlı sergi nesneleri olarak gösterildi. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 19 Aralık 2026, 03:03</span>
+        </div>
+        <h3>&#x27;İnsan hayvanat bahçeleri&#x27;: Eğlence ve eğitim kisvesi altında ırkçılık nasıl meşrulaştı?</h3>
+        <p>Bir yüzyılı aşkın süre boyunca yerli halklar, Afrikalılar, Asyalılar ve sömürgeleştirilmiş diğer toplulukların üyeleri, Avrupa ve Kuzey Amerika&#x27;da ücret ödeyerek gelen kalabalıklara canlı sergi nesneleri olarak gösterildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 19 Aralık 2026, 03:03</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c9rkgke23xxmo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="abd&#x27;de sigorta şirketi ceo&#x27;su cinayetinin zanlısı luigi mangione&#x27;ye 35 yıl hapis cezası luigi mangione, unitedhealthcare yöneticisi brian thompson&#x27;ı takip ederek öldürmekten 35 yıldan fazla hapis cezasına çarptırıldı. 28 yaşındaki mangione, abd&#x27;de artan sağlık hizmetleri maliyetlerine ilişkin tartışmaların odak noktası haline gelen 2024&#x27;teki cinayetle bağlantılı suçlamaları ağustos ayında kabul etmişti. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 19 Aralık 2026, 02:20</span>
+        </div>
+        <h3>ABD&#x27;de sigorta şirketi CEO&#x27;su cinayetinin zanlısı Luigi Mangione&#x27;ye 35 yıl hapis cezası</h3>
+        <p>Luigi Mangione, UnitedHealthcare yöneticisi Brian Thompson&#x27;ı takip ederek öldürmekten 35 yıldan fazla hapis cezasına çarptırıldı. 28 yaşındaki Mangione, ABD&#x27;de artan sağlık hizmetleri maliyetlerine ilişkin tartışmaların odak noktası haline gelen 2024&#x27;teki cinayetle bağlantılı suçlamaları Ağustos ayında kabul etmişti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 19 Aralık 2026, 02:20</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cknv4vzry8pmo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ukrayna&#x27;dan kırım&#x27;ı rusya&#x27;ya bağlayan stratejik köprüye yeni saldırı rusya&#x27;yı işgal ettiği kırım&#x27;a bağlayan stratejik öneme sahip kerç köprüsü&#x27;ne ukrayna&#x27;nın yeni bir saldırı düzenlediği bildirildi. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 19 Aralık 2026, 00:44</span>
+        </div>
+        <h3>Ukrayna&#x27;dan Kırım&#x27;ı Rusya&#x27;ya bağlayan stratejik köprüye yeni saldırı</h3>
+        <p>Rusya&#x27;yı işgal ettiği Kırım&#x27;a bağlayan stratejik öneme sahip Kerç Köprüsü&#x27;ne Ukrayna&#x27;nın yeni bir saldırı düzenlediği bildirildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 19 Aralık 2026, 00:44</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cvwy0yp2kr0yo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇ş yerinde kreş yok diye istifa eden işçiye yargıtay&#x27;dan kötü haber yargıtay 9. hukuk dairesi, kreş açma yükümlülüğü bulunan işverenine önceden kreş ihtiyacını bildirmeyen işçinin, bu gerekçeyle iş sözleşmesini feshedemeyeceğine hükmetti. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 19 Aralık 2026, 12:34</span>
+        </div>
+        <h3>İş yerinde kreş yok diye istifa eden işçiye Yargıtay&#x27;dan kötü haber</h3>
+        <p>Yargıtay 9. Hukuk Dairesi, kreş açma yükümlülüğü bulunan işverenine önceden kreş ihtiyacını bildirmeyen işçinin, bu gerekçeyle iş sözleşmesini feshedemeyeceğine hükmetti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 19 Aralık 2026, 12:34</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/is-yerinde-kres-yok-diye-istifa-eden-isciye-yargitaydan-kotu-haber-967160.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">16 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="17. büyükelçiler konferansı antalya&#x27;da başlıyor dışişleri bakanlığı tarafından tertiplenen büyükelçiler konferansı&#x27;nın 17&#x27;ncisi 19-23 aralık&#x27;ta antalya&#x27;da düzenlenecek. konferansta,2026&#x27;da yaşanan bölgesel ve küresel gelişmelerin yanı sıra türkiye&#x27;nin dış politika öncelikleri temelinde önümüzdeki dönemde atılacak kısa, orta ve uzun vadeli adımlar ele alınacak. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 19 Aralık 2026, 11:52</span>
+        </div>
+        <h3>17. Büyükelçiler Konferansı Antalya&#x27;da başlıyor</h3>
+        <p>Dışişleri Bakanlığı tarafından tertiplenen Büyükelçiler Konferansı&#x27;nın 17&#x27;ncisi 19-23 Aralık&#x27;ta Antalya&#x27;da düzenlenecek. Konferansta,2026&#x27;da yaşanan bölgesel ve küresel gelişmelerin yanı sıra Türkiye&#x27;nin dış politika öncelikleri temelinde önümüzdeki dönemde atılacak kısa, orta ve uzun vadeli adımlar ele alınacak.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 19 Aralık 2026, 11:52</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/17-buyukelciler-konferansi-antalyada-basliyor-967157.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇çişleri bakanı çiftçi: gönüllü, güvenli ve onurlu geri dönüşleri desteklemeye devam ediyoruz i̇çişleri bakanı mustafa çiftçi, göç yönetiminde insan onurunu gözetmenin temel sorumluluklarından biri olduğunu belirterek, suriyelilerin gönüllü, güvenli ve onurlu geri dönüşlerini desteklemeyi sürdürdüklerini söyledi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 19 Aralık 2026, 12:32</span>
+        </div>
+        <h3>İçişleri Bakanı Çiftçi: Gönüllü, güvenli ve onurlu geri dönüşleri desteklemeye devam ediyoruz</h3>
+        <p>İçişleri Bakanı Mustafa Çiftçi, göç yönetiminde insan onurunu gözetmenin temel sorumluluklarından biri olduğunu belirterek, Suriyelilerin gönüllü, güvenli ve onurlu geri dönüşlerini desteklemeyi sürdürdüklerini söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 19 Aralık 2026, 12:32</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-gonullu-guvenli-ve-onurlu-geri-donusleri-desteklemeye-devam-ediyoruz/4164497" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="türkiye savaşlardan etkilenen ülkelere yükseköğretim desteği sunuyor türkiye, savaş ve insani krizler nedeniyle eğitimleri yarım kalan öğrencilere, bilimsel çalışmaları kesintiye uğrayan akademisyenlere ve eğitim altyapıları zarar gören üniversitelere destek sağlıyor. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 19 Aralık 2026, 11:44</span>
+        </div>
+        <h3>Türkiye savaşlardan etkilenen ülkelere yükseköğretim desteği sunuyor</h3>
+        <p>Türkiye, savaş ve insani krizler nedeniyle eğitimleri yarım kalan öğrencilere, bilimsel çalışmaları kesintiye uğrayan akademisyenlere ve eğitim altyapıları zarar gören üniversitelere destek sağlıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 19 Aralık 2026, 11:44</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/turkiye-savaslardan-etkilenen-ulkelere-yuksekogretim-destegi-sunuyor/4164471" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="van&#x27;da deprem riski taşıyan fay hattı hendeklerle incelenecek van yüzüncü yıl üniversitesi (yyü) afet yönetimi ve deprem araştırma merkezi müdürü dr. öğr. üyesi sacit mutlu öncülüğündeki 4 akademisyen, özalp ilçesindeki fay hattında hendekler açarak geçmiş depremlerin izlerini araştıracak. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 19 Aralık 2026, 11:34</span>
+        </div>
+        <h3>Van&#x27;da deprem riski taşıyan fay hattı hendeklerle incelenecek</h3>
+        <p>Van Yüzüncü Yıl Üniversitesi (YYÜ) Afet Yönetimi ve Deprem Araştırma Merkezi Müdürü Dr. Öğr. Üyesi Sacit Mutlu öncülüğündeki 4 akademisyen, Özalp ilçesindeki fay hattında hendekler açarak geçmiş depremlerin izlerini araştıracak.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 19 Aralık 2026, 11:34</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/vanda-deprem-riski-tasiyan-fay-hatti-hendeklerle-incelenecek/4164464" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tbmm başkanlığınca &quot;milli egemenliğin hafızası: anayasa ve parlamentonun 150. yılı&quot; programı düzenlenecek kanun-i esasi&#x27;nin kabulü ve ilk parlamentonun kuruluşunun 150. yılı dolayısıyla cumhurbaşkanı erdoğan&#x27;ın ev sahipliğinde &quot;milli egemenliğin hafızası: anayasa ve parlamentonun 150. yılı&quot; programı düzenleneceği bildirildi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 19 Aralık 2026, 11:30</span>
+        </div>
+        <h3>TBMM Başkanlığınca &quot;Milli Egemenliğin Hafızası: Anayasa ve Parlamentonun 150. Yılı&quot; programı düzenlenecek</h3>
+        <p>Kanun-i Esasi&#x27;nin kabulü ve ilk parlamentonun kuruluşunun 150. yılı dolayısıyla Cumhurbaşkanı Erdoğan&#x27;ın ev sahipliğinde &quot;Milli Egemenliğin Hafızası: Anayasa ve Parlamentonun 150. Yılı&quot; programı düzenleneceği bildirildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 19 Aralık 2026, 11:30</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/tbmm-baskanliginca-milli-egemenligin-hafizasi-anayasa-ve-parlamentonun-150-yili-programi-duzenlenecek/4164460" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="20 çocuklu aileden uluslararası ödül listesine: diyarbakırlı öğretmen ferda salık&#x27;ın hikayesi diyarbakır&#x27;da görev yapan tarih öğretmeni ferda salık, dünyanın farklı ülkelerinden öğretmenlerin başvurduğu küresel öğretmen ödülü&#x27;nün (global teacher prize) 50 kişilik listesine seçildi. çocukluğunda eğitimine ara vermek zorunda kalan salık, bugün özellikle kız öğrencilerin özgüven kazanmalarını ve toplumsal hayata katılmalarını amaçlayan projeler yürütüyor. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 19 Aralık 2026, 11:08</span>
+        </div>
+        <h3>20 çocuklu aileden uluslararası ödül listesine: Diyarbakırlı öğretmen Ferda Salık&#x27;ın hikayesi</h3>
+        <p>Diyarbakır&#x27;da görev yapan tarih öğretmeni Ferda Salık, dünyanın farklı ülkelerinden öğretmenlerin başvurduğu Küresel Öğretmen Ödülü&#x27;nün (Global Teacher Prize) 50 kişilik listesine seçildi. Çocukluğunda eğitimine ara vermek zorunda kalan Salık, bugün özellikle kız öğrencilerin özgüven kazanmalarını ve toplumsal hayata katılmalarını amaçlayan projeler yürütüyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 19 Aralık 2026, 11:08</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c8r4gy229qv4o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="akp, lgbti̇+ düzenlemesini 13. yargı paketi&#x27;ne taşıyor: hangi seçenekler tartışılıyor? adalet ve kalkınma partisi (akp) daha önce 11. ve 12. yargı paketlerinin hazırlık sürecinde tartışılan ancak ancak tepkiler üzerine meclis gündemine taşımadığı lgbti̇+ bireylere yönelik yasal düzenlemeleri yeniden gündemine aldı. ankara&#x27;dan ayşe sayın&#x27;ın haberi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 19 Aralık 2026, 11:06</span>
+        </div>
+        <h3>AKP, LGBTİ+ düzenlemesini 13. Yargı Paketi&#x27;ne taşıyor: Hangi seçenekler tartışılıyor?</h3>
+        <p>Adalet ve Kalkınma Partisi (AKP) daha önce 11. ve 12. Yargı paketlerinin hazırlık sürecinde tartışılan ancak ancak tepkiler üzerine Meclis gündemine taşımadığı LGBTİ+ bireylere yönelik yasal düzenlemeleri yeniden gündemine aldı. Ankara&#x27;dan Ayşe Sayın&#x27;ın haberi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 19 Aralık 2026, 11:06</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6x292895zkgo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kiracılara kentsel dönüşüm uyarısı: emlakçının beyanıyla yetinmeyin uzmanlar, kentsel dönüşümün yoğun olduğu bölgelerde bazı emlakçıların binaların dönüşüm sürecine ilişkin bilgileri kiracılardan gizleyebildiğini belirterek, vatandaşların konut kiralamadan ya da satın almadan önce komşulardan, muhtarlıklardan ve belediyelerden bilgi almasını tavsiye etti. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 19 Aralık 2026, 11:30</span>
+        </div>
+        <h3>Kiracılara kentsel dönüşüm uyarısı: Emlakçının beyanıyla yetinmeyin</h3>
+        <p>Uzmanlar, kentsel dönüşümün yoğun olduğu bölgelerde bazı emlakçıların binaların dönüşüm sürecine ilişkin bilgileri kiracılardan gizleyebildiğini belirterek, vatandaşların konut kiralamadan ya da satın almadan önce komşulardan, muhtarlıklardan ve belediyelerden bilgi almasını tavsiye etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 19 Aralık 2026, 11:30</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/kiracilara-kentsel-donusum-uyarisi-emlakcinin-beyaniyla-yetinmeyin-967153.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="yolcu taşımada kullanılan taksi, minibüs ve otobüslerde kamera zorunluluğunda takvim değişti taksi, taksi dolmuş, ticari yolcu taşımacılığında kullanılan minibüs ve otobüsler ile belediye toplu taşıma araçlarında kamera sistemi ve görüntü kayıt cihazı bulundurma şartının uygulanacağı takvimde değişikliğe gidildi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 19 Aralık 2026, 12:30</span>
+        </div>
+        <h3>Yolcu taşımada kullanılan taksi, minibüs ve otobüslerde kamera zorunluluğunda takvim değişti</h3>
+        <p>Taksi, taksi dolmuş, ticari yolcu taşımacılığında kullanılan minibüs ve otobüsler ile belediye toplu taşıma araçlarında kamera sistemi ve görüntü kayıt cihazı bulundurma şartının uygulanacağı takvimde değişikliğe gidildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 19 Aralık 2026, 12:30</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/yolcu-tasimada-kullanilan-taksi-minibus-ve-otobuslerde-kamera-zorunlulugunda-takvim-degisti/4164495" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kırmızı bültenle aranan suç örgütü elebaşı camgöz, arjantin&#x27;den türkiye&#x27;ye getiriliyor i̇çişleri bakanlığı, kırmızı bültenle ve 16 ayrı yakalama emriyle aranan suç örgütü elebaşı lider camgöz&#x27;ün arjantin&#x27;de yakalandığını ve türkiye&#x27;ye iade sürecinin başladığını bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 19 Aralık 2026, 11:33</span>
+        </div>
+        <h3>Kırmızı bültenle aranan suç örgütü elebaşı Camgöz, Arjantin&#x27;den Türkiye&#x27;ye getiriliyor</h3>
+        <p>İçişleri Bakanlığı, kırmızı bültenle ve 16 ayrı yakalama emriyle aranan suç örgütü elebaşı Lider Camgöz&#x27;ün Arjantin&#x27;de yakalandığını ve Türkiye&#x27;ye iade sürecinin başladığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 19 Aralık 2026, 11:33</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/kirmizi-bultenle-aranan-suc-orgutu-elebasi-camgoz-arjantinden-turkiyeye-getiriliyor/4164463" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bbc&#x27;nin viral &#x27;eşitlik&#x27; videosundaki kız öğrenciler bugün ne yapıyorlar? polly weitzman&#x27;ın yer aldığı 1971 tarihli bir video, kendisi ve vivienne cole&#x27;un cinsiyet eşitliği hakkındaki yanıtlarının ardından viral oldu. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 18 Aralık 2026, 18:09</span>
+        </div>
+        <h3>BBC&#x27;nin viral &#x27;eşitlik&#x27; videosundaki kız öğrenciler bugün ne yapıyorlar?</h3>
+        <p>Polly Weitzman&#x27;ın yer aldığı 1971 tarihli bir video, kendisi ve Vivienne Cole&#x27;un cinsiyet eşitliği hakkındaki yanıtlarının ardından viral oldu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 18 Aralık 2026, 18:09</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c3zxvxlp0vrgo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ardahan&#x27;ın göle ilçesi eksi 31,2 dereceyle türkiye&#x27;nin en soğuk yeri oldu ardahan&#x27;ın göle ilçesi, gece sıfırın altında 31,2 dereceyle türkiye&#x27;nin en soğuk yeri olarak kayıtlara geçti. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 19 Aralık 2026, 12:06</span>
+        </div>
+        <h3>Ardahan&#x27;ın Göle ilçesi eksi 31,2 dereceyle Türkiye&#x27;nin en soğuk yeri oldu</h3>
+        <p>Ardahan&#x27;ın Göle ilçesi, gece sıfırın altında 31,2 dereceyle Türkiye&#x27;nin en soğuk yeri olarak kayıtlara geçti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 19 Aralık 2026, 12:06</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/ardahanin-gole-ilcesi-eksi-312-dereceyle-turkiyenin-en-soguk-yeri-oldu-967159.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇ran: hürmüz boğazında 2 petrol tankeri mayına çarparak patladı i̇ran devrim muhafızları ordusu, hürmüz boğazı&#x27;nda &quot;izinsiz güzergahı&quot; kullanan 2 petrol tankerinin deniz mayınına çarparak patladığını duyurdu. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 19 Aralık 2026, 11:45</span>
+        </div>
+        <h3>İran: Hürmüz Boğazında 2 petrol tankeri mayına çarparak patladı</h3>
+        <p>İran Devrim Muhafızları Ordusu, Hürmüz Boğazı&#x27;nda &quot;izinsiz güzergahı&quot; kullanan 2 petrol tankerinin deniz mayınına çarparak patladığını duyurdu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 19 Aralık 2026, 11:45</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-2-petrol-tankeri-mayina-carparak-patladi-967155.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="trafiğe açılan sivas geminbeli tüneli sürücüleri mutlu etti sivas&#x27;ın karadeniz&#x27;e açılan kapısı geminbeli tüneli&#x27;nin trafiğe açılmasının ardından sürücüler memnuniyetlerini dile getirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 19 Aralık 2026, 13:07</span>
+        </div>
+        <h3>Trafiğe açılan Sivas Geminbeli Tüneli sürücüleri mutlu etti</h3>
+        <p>Sivas&#x27;ın Karadeniz&#x27;e açılan kapısı Geminbeli Tüneli&#x27;nin trafiğe açılmasının ardından sürücüler memnuniyetlerini dile getirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 19 Aralık 2026, 13:07</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/trafige-acilan-sivas-geminbeli-tuneli-suruculeri-mutlu-etti/4164522" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kalp masajında doğru ve zamanında müdahale hayat kurtarıyor kalp durması gibi hayati tehlike oluşturan durumlarda sağlık ekipleri ulaşana kadar yapılan ilk yardım müdahalesi, kişinin yaşama tutunmasında belirleyici olabiliyor. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 19 Aralık 2026, 11:03</span>
+        </div>
+        <h3>Kalp masajında doğru ve zamanında müdahale hayat kurtarıyor</h3>
+        <p>Kalp durması gibi hayati tehlike oluşturan durumlarda sağlık ekipleri ulaşana kadar yapılan ilk yardım müdahalesi, kişinin yaşama tutunmasında belirleyici olabiliyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 19 Aralık 2026, 11:03</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/kalp-masajinda-dogru-ve-zamaninda-mudahale-hayat-kurtariyor/4164427" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="türkiye&#x27;de çevre koruma harcamaları 5 yılda 9 katına çıktı türkiye&#x27;de çevre koruma harcamaları, 2021-2025 döneminde 9 katına çıkarak 66,4 milyardan 603,9 milyar liraya çıktı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 19 Aralık 2026, 11:23</span>
+        </div>
+        <h3>Türkiye&#x27;de çevre koruma harcamaları 5 yılda 9 katına çıktı</h3>
+        <p>Türkiye&#x27;de çevre koruma harcamaları, 2021-2025 döneminde 9 katına çıkarak 66,4 milyardan 603,9 milyar liraya çıktı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 19 Aralık 2026, 11:23</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/turkiyede-cevre-koruma-harcamalari-5-yilda-9-katina-cikti/4164454" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">SPOR</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="mhp&#x27;de kurultay tarihi belli oldu mhp genel başkanı devlet bahçeli, &quot;15’inci olağan büyük kongremiz, merkez yönetim kurulumuzun kararı uyarınca, milliyetçi hareket partisi’nin kuruluşunun 58’inci yıldönümünü de idrak edeceğimiz bir dönemde, 7 şubat 2027 tarihinde ankara kapalı spor salonunda gerçekleştirilecektir&quot; açıklamasını yaptı. spor trt haber" data-category="spor">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">SPOR</span>
+            <span class="source source-inline">TRT Haber · 19 Aralık 2026, 12:39</span>
+        </div>
+        <h3>MHP&#x27;de kurultay tarihi belli oldu</h3>
+        <p>MHP Genel Başkanı Devlet Bahçeli, &quot;15’inci Olağan Büyük Kongremiz, Merkez Yönetim Kurulumuzun kararı uyarınca, Milliyetçi Hareket Partisi’nin kuruluşunun 58’inci yıldönümünü de idrak edeceğimiz bir dönemde, 7 Şubat 2027 tarihinde Ankara Kapalı Spor Salonunda gerçekleştirilecektir&quot; açıklamasını yaptı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 19 Aralık 2026, 12:39</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/mhpde-kurultay-tarihi-belli-oldu-967162.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
