@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">20 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">20 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 29</span><span class="stat-item"><strong>ekonomi</strong> 1</span><span class="stat-item"><strong>genel</strong> 22</span><span class="stat-item"><strong>dünya</strong> 5</span><span class="stat-item"><strong>teknoloji</strong> 1</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">EKONOMI</span>
+        </div>
+        <h3>Avrasya Tüneli&#x27;nden ülke ekonomisine 3,1 milyar dolarlık katkı</h3>
+        <p>Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, İstanbul&#x27;un Avrupa ve Anadolu yakalarını birbirine bağlayan Avrasya Tüneli&#x27;nin 10 yılda ülke ekonomisine 3,1 milyar dolarlık katkı sağladığını açıkladı.</p>
+        <div class="card-footer">
+            <span class="source">TRT Haber · 20 Aralık 2026, 11:47</span>
+            <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/avrasya-tunelinden-ulke-ekonomisine-31-milyar-dolarlik-katki-967221.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">BBC Türkçe · 20 Aralık 2026, 10:55</span>
+            </div>
+            <h3>Van&#x27;daki 5.7 büyüklüğünde depremde can kaybı yok</h3>
+            <p>İçişleri Bakanı Mustafa Çiftçi, Van&#x27;ın Muradiye ilçesindeki 5,7 büyüklüğünde depremde can kaybı olmadığını açıklandı.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cmgqq2257qq9o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">TRT Haber · 20 Aralık 2026, 11:38</span>
+            </div>
+            <h3>Kafatasında sıvı birikmesi olan Gazzeli Emel Ebu Arar yarın İstanbul&#x27;da ameliyat olacak</h3>
+            <p>Sağlık Bakanı Kemal Memişoğlu, kafatasında sıvı birikmesi olan, tedavisi için Ürdün üzerinden Türk Hava Yollarına (THY) ait tarifeli uçakla İstanbul&#x27;a getirilen 9 aylık Gazzeli Emel Ebu Arar&#x27;ın yarın ameliyat olacağını açıkladı.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/saglik/kafatasinda-sivi-birikmesi-olan-gazzeli-emel-ebu-arar-yarin-istanbulda-ameliyat-olacak-967220.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">TEKNOLOJI</span>
+                <span class="source">Anadolu Ajansı · 20 Aralık 2026, 11:15</span>
+            </div>
+            <h3>Yayıncılık sektöründen yapay zeka eğitiminde kullanılan eserler için telif çağrısı</h3>
+            <p>Yapı Kredi Yayınları Satış ve Pazarlama Direktörü Akın, &quot;Bir kitap, bir metin, bir içerik yapay zeka eğitiminde kullanılıyorsa bir telif ödemesi olması gerekiyor. Yapay zeka hayatta olduğu sürece bunun olması gerekiyor.&quot; dedi.</p>
+            <a class="read-link" href="https://www.aa.com.tr/tr/gundem/yayincilik-sektorunden-yapay-zeka-egitiminde-kullanilan-eserler-icin-telif-cagrisi/4164979" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">BBC Türkçe · 20 Aralık 2026, 11:57</span>
+            </div>
+            <h3>İsrail&#x27;de Netanyahu destekli protestolar: Eisenkot&#x27;tan &#x27;teslim olmayacağım&#x27; sözü</h3>
+            <p>İsrail&#x27;de Başbakan Gadi Eisenkot&#x27;un kurduğu hükümete karşı düzenlenen protestoların en büyüğünde cumartesi akşamı binlerce sağ görüşlü protestocu polisle çatıştı. Bazı protestocuların &quot;Araplara ölüm&quot; diye bağırdığı duyuldu.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c51kk33klgrjo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="avrasya tüneli&#x27;nden ülke ekonomisine 3,1 milyar dolarlık katkı ulaştırma ve altyapı bakanı abdulkadir uraloğlu, i̇stanbul&#x27;un avrupa ve anadolu yakalarını birbirine bağlayan avrasya tüneli&#x27;nin 10 yılda ülke ekonomisine 3,1 milyar dolarlık katkı sağladığını açıkladı. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 20 Aralık 2026, 11:47</span>
+        </div>
+        <h3>Avrasya Tüneli&#x27;nden ülke ekonomisine 3,1 milyar dolarlık katkı</h3>
+        <p>Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, İstanbul&#x27;un Avrupa ve Anadolu yakalarını birbirine bağlayan Avrasya Tüneli&#x27;nin 10 yılda ülke ekonomisine 3,1 milyar dolarlık katkı sağladığını açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 20 Aralık 2026, 11:47</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/avrasya-tunelinden-ulke-ekonomisine-31-milyar-dolarlik-katki-967221.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">22 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="van&#x27;daki 5.7 büyüklüğünde depremde can kaybı yok i̇çişleri bakanı mustafa çiftçi, van&#x27;ın muradiye ilçesindeki 5,7 büyüklüğünde depremde can kaybı olmadığını açıklandı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 20 Aralık 2026, 10:55</span>
+        </div>
+        <h3>Van&#x27;daki 5.7 büyüklüğünde depremde can kaybı yok</h3>
+        <p>İçişleri Bakanı Mustafa Çiftçi, Van&#x27;ın Muradiye ilçesindeki 5,7 büyüklüğünde depremde can kaybı olmadığını açıklandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 20 Aralık 2026, 10:55</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmgqq2257qq9o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇srail&#x27;de netanyahu destekli protestolar: eisenkot&#x27;tan &#x27;teslim olmayacağım&#x27; sözü i̇srail&#x27;de başbakan gadi eisenkot&#x27;un kurduğu hükümete karşı düzenlenen protestoların en büyüğünde cumartesi akşamı binlerce sağ görüşlü protestocu polisle çatıştı. bazı protestocuların &quot;araplara ölüm&quot; diye bağırdığı duyuldu. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 20 Aralık 2026, 11:57</span>
+        </div>
+        <h3>İsrail&#x27;de Netanyahu destekli protestolar: Eisenkot&#x27;tan &#x27;teslim olmayacağım&#x27; sözü</h3>
+        <p>İsrail&#x27;de Başbakan Gadi Eisenkot&#x27;un kurduğu hükümete karşı düzenlenen protestoların en büyüğünde cumartesi akşamı binlerce sağ görüşlü protestocu polisle çatıştı. Bazı protestocuların &quot;Araplara ölüm&quot; diye bağırdığı duyuldu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 20 Aralık 2026, 11:57</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c51kk33klgrjo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="van&#x27;daki deprem bu yıl kaydedilen en büyük deprem oldu gazi üniversitesi mühendislik fakültesi öğretim üyesi ve afet yönetimi uzmanı doç. dr. bülent özmen, van&#x27;ın muradiye ilçesinde meydana gelen 5,7 büyüklüğündeki depremin, bu yıl türkiye&#x27;de bugüne kadar kaydedilen en büyük deprem olduğunu açıkladı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 20 Aralık 2026, 13:02</span>
+        </div>
+        <h3>Van&#x27;daki deprem bu yıl kaydedilen en büyük deprem oldu</h3>
+        <p>Gazi Üniversitesi Mühendislik Fakültesi Öğretim Üyesi ve Afet Yönetimi Uzmanı Doç. Dr. Bülent Özmen, Van&#x27;ın Muradiye ilçesinde meydana gelen 5,7 büyüklüğündeki depremin, bu yıl Türkiye&#x27;de bugüne kadar kaydedilen en büyük deprem olduğunu açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 20 Aralık 2026, 13:02</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/vandaki-deprem-bu-yil-kaydedilen-en-buyuk-deprem-oldu-967227.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="van&#x27;daki 5,7&#x27;lik deprem, türkiye&#x27;de bu yıl şimdiye kadar kaydedilen en büyük deprem oldu gazi üniversitesi mühendislik fakültesi öğretim üyesi ve afet yönetimi uzmanı doç. dr. bülent özmen, van&#x27;ın muradiye ilçesinde meydana gelen 5,7 büyüklüğündeki depremin, bu yıl türkiye&#x27;de bugüne kadar kaydedilen en büyük deprem olduğunu bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 20 Aralık 2026, 12:58</span>
+        </div>
+        <h3>Van&#x27;daki 5,7&#x27;lik deprem, Türkiye&#x27;de bu yıl şimdiye kadar kaydedilen en büyük deprem oldu</h3>
+        <p>Gazi Üniversitesi Mühendislik Fakültesi Öğretim Üyesi ve Afet Yönetimi Uzmanı Doç. Dr. Bülent Özmen, Van&#x27;ın Muradiye ilçesinde meydana gelen 5,7 büyüklüğündeki depremin, bu yıl Türkiye&#x27;de bugüne kadar kaydedilen en büyük deprem olduğunu bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 20 Aralık 2026, 12:58</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/vandaki-5-7lik-deprem-turkiyede-bu-yil-simdiye-kadar-kaydedilen-en-buyuk-deprem-oldu/4165035" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="orta asya&#x27;da yeni nesil cumhurbaşkanı kızlarının yükselişi orta asya ülkelerinde cumhurbaşkanlarının kızlarının ön plana çıkması bir yandan kadın haklarının geliştirilmesi açısından önemli bir gelişme, bir yandan da kayırmacılık olarak görülüyor. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 20 Aralık 2026, 11:02</span>
+        </div>
+        <h3>Orta Asya&#x27;da yeni nesil cumhurbaşkanı kızlarının yükselişi</h3>
+        <p>Orta Asya ülkelerinde Cumhurbaşkanlarının kızlarının ön plana çıkması bir yandan kadın haklarının geliştirilmesi açısından önemli bir gelişme, bir yandan da kayırmacılık olarak görülüyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 20 Aralık 2026, 11:02</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmqlqqlp0dgvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="akp, lgbti̇+ düzenlemesini 13. yargı paketi&#x27;ne taşıyor: hangi seçenekler tartışılıyor? adalet ve kalkınma partisi (akp) daha önce 11. ve 12. yargı paketlerinin hazırlık sürecinde tartışılan ancak ancak tepkiler üzerine meclis gündemine taşımadığı lgbti̇+ bireylere yönelik yasal düzenlemeleri yeniden gündemine aldı. ankara&#x27;dan ayşe sayın&#x27;ın haberi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 19 Aralık 2026, 11:06</span>
+        </div>
+        <h3>AKP, LGBTİ+ düzenlemesini 13. Yargı Paketi&#x27;ne taşıyor: Hangi seçenekler tartışılıyor?</h3>
+        <p>Adalet ve Kalkınma Partisi (AKP) daha önce 11. ve 12. Yargı paketlerinin hazırlık sürecinde tartışılan ancak ancak tepkiler üzerine Meclis gündemine taşımadığı LGBTİ+ bireylere yönelik yasal düzenlemeleri yeniden gündemine aldı. Ankara&#x27;dan Ayşe Sayın&#x27;ın haberi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 19 Aralık 2026, 11:06</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6x292895zkgo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="64 ilde dondurucu gece: göle&#x27;de sıcaklık eksi 31 dereceye indi türkiye genelinde dün gece 64 ilde hava sıcaklığı sıfırın altına düşerken, 17 ilde 121 noktada eksi 10, 14 ilde 64 noktada ise eksi 15 derecenin altında sıcaklık ölçüldü. en düşük hava sıcaklığı sıfırın altında 31 dereceyle ardahan&#x27;ın göle ilçesinde ölçüldü. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 20 Aralık 2026, 11:56</span>
+        </div>
+        <h3>64 ilde dondurucu gece: Göle&#x27;de sıcaklık eksi 31 dereceye indi</h3>
+        <p>Türkiye genelinde dün gece 64 ilde hava sıcaklığı sıfırın altına düşerken, 17 ilde 121 noktada eksi 10, 14 ilde 64 noktada ise eksi 15 derecenin altında sıcaklık ölçüldü. En düşük hava sıcaklığı sıfırın altında 31 dereceyle Ardahan&#x27;ın Göle ilçesinde ölçüldü.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 20 Aralık 2026, 11:56</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/64-ilde-dondurucu-gece-golede-sicaklik-eksi-31-dereceye-indi-967222.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kan bağışında mevsimsel düşüşe karşı düzenli bağış uyarısı türk kızılay batı akdeniz bölge kan merkezi müdürü tufan ertop, &quot;özellikle mevsimsel soğuk ya da çok sıcak aylarda bağışlarda düşüşler yaşanabiliyor. stokları canlı tutabilmek adına bu düşüşün olduğu aylarda da kan bağışı çok önemli.&quot; dedi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 20 Aralık 2026, 12:42</span>
+        </div>
+        <h3>Kan bağışında mevsimsel düşüşe karşı düzenli bağış uyarısı</h3>
+        <p>Türk Kızılay Batı Akdeniz Bölge Kan Merkezi Müdürü Tufan Ertop, &quot;Özellikle mevsimsel soğuk ya da çok sıcak aylarda bağışlarda düşüşler yaşanabiliyor. Stokları canlı tutabilmek adına bu düşüşün olduğu aylarda da kan bağışı çok önemli.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 20 Aralık 2026, 12:42</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/kan-bagisinda-mevsimsel-dususe-karsi-duzenli-bagis-uyarisi/4165030" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="pilotlar gökyüzünde, dispeçerler yerde uçuşları planlıyor havacılıkta &quot;yer pilotu&quot; olarak da adlandırılan dispeçerler, uçuş öncesinde rota, yakıt ve hava durumu planlamalarını yaparken havalanan uçakları da takip ederek olumsuz hava koşulları ve acil durumlarda pilotlara alternatif çözümler sunuyor. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 20 Aralık 2026, 11:04</span>
+        </div>
+        <h3>Pilotlar gökyüzünde, dispeçerler yerde uçuşları planlıyor</h3>
+        <p>Havacılıkta &quot;yer pilotu&quot; olarak da adlandırılan dispeçerler, uçuş öncesinde rota, yakıt ve hava durumu planlamalarını yaparken havalanan uçakları da takip ederek olumsuz hava koşulları ve acil durumlarda pilotlara alternatif çözümler sunuyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 20 Aralık 2026, 11:04</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/pilotlar-gokyuzunde-dispecerler-yerde-ucuslari-planliyor/4164962" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="son osmanlı padişahı vahdettin&#x27;in mezarı neden şam&#x27;da? osmanlı i̇mparatorluğu&#x27;nun son padişahı vahdettin sürgün günlerini nasıl geçirdi? i̇talya&#x27;da hayatını kaybettikten sonra neden şam&#x27;a gömüldü? genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 20 Aralık 2026, 10:37</span>
+        </div>
+        <h3>Son Osmanlı padişahı Vahdettin&#x27;in mezarı neden Şam&#x27;da?</h3>
+        <p>Osmanlı İmparatorluğu&#x27;nun son padişahı Vahdettin sürgün günlerini nasıl geçirdi? İtalya&#x27;da hayatını kaybettikten sonra neden Şam&#x27;a gömüldü?</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 20 Aralık 2026, 10:37</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cr9d7zl8p7zxo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="vücudunuzda başka insanların hücrelerini taşıyor olabilirsiniz pek çoğumuz vücudumuzda annemizin, büyükannemizin, kardeşlerimizin ve &quot;kayıp ikizlerimizin&quot; hücrelerini taşıyoruz, ve bu hücreler sağlığımıza ciddi bir biçimde etki ediyor. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 20 Aralık 2026, 10:38</span>
+        </div>
+        <h3>Vücudunuzda başka insanların hücrelerini taşıyor olabilirsiniz</h3>
+        <p>Pek çoğumuz vücudumuzda annemizin, büyükannemizin, kardeşlerimizin ve &quot;kayıp ikizlerimizin&quot; hücrelerini taşıyoruz, ve bu hücreler sağlığımıza ciddi bir biçimde etki ediyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 20 Aralık 2026, 10:38</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ck9q8r5z21w5o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="epstein belgeleri: trump&#x27;ın vetosu aşıldı ancak yeni dosyalar açıklanabilecek mi? trump yönetimi, yeni epstein yasasına karşı uzun soluklu bir hukuki sürece hazırlanıyor. hukukçular bunun yeni belgelerin yayınlanmasını geciktirebileceğini söylüyor. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 19 Aralık 2026, 17:45</span>
+        </div>
+        <h3>Epstein belgeleri: Trump&#x27;ın vetosu aşıldı ancak yeni dosyalar açıklanabilecek mi?</h3>
+        <p>Trump yönetimi, yeni Epstein yasasına karşı uzun soluklu bir hukuki sürece hazırlanıyor. Hukukçular bunun yeni belgelerin yayınlanmasını geciktirebileceğini söylüyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 19 Aralık 2026, 17:45</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c893r31e4x0zo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kayıp malezya uçağının esrarı enkaz bulunursa çözülebilecek mi? malaysia havayolları&#x27;na ait uçak 2014&#x27;te kayboldu ve hala en büyük havacılık gizemlerinden biri. pekti, enkaz bulunsa bile ne olduğuna dair bir şey öğrenebilir miyiz? genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 19 Aralık 2026, 14:39</span>
+        </div>
+        <h3>Kayıp Malezya uçağının esrarı enkaz bulunursa çözülebilecek mi?</h3>
+        <p>Malaysia Havayolları&#x27;na ait uçak 2014&#x27;te kayboldu ve hala en büyük havacılık gizemlerinden biri. Pekti, enkaz bulunsa bile ne olduğuna dair bir şey öğrenebilir miyiz?</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 19 Aralık 2026, 14:39</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqp8302d5vl8o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="gezi tutuklusu tayfun kahraman: &#x27;beni öldürmelerine izin vermeyin&#x27; i̇stanbul 13. ağır ceza mahkemesi ikinci kez anayasa mahkemesi&#x27;nin (aym) kahraman hakkında verdiği hak ihlali kararına uymayarak tutukluluğunun devamına hükmetti. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 19 Aralık 2026, 16:04</span>
+        </div>
+        <h3>Gezi tutuklusu Tayfun Kahraman: &#x27;Beni öldürmelerine izin vermeyin&#x27;</h3>
+        <p>İstanbul 13. Ağır Ceza Mahkemesi ikinci kez Anayasa Mahkemesi&#x27;nin (AYM) Kahraman hakkında verdiği hak ihlali kararına uymayarak tutukluluğunun devamına hükmetti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 19 Aralık 2026, 16:04</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cq7424v97gwyo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="antalya&#x27;da dereye düşen çocuğu arama çalışmaları sürüyor antalya&#x27;nın serik ilçesinde dereye düşüp kaybolan 10 yaşındaki murat çakar&#x27;ı arama çalışmalarına 8&#x27;inci günde devam ediliyor. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 20 Aralık 2026, 13:21</span>
+        </div>
+        <h3>Antalya&#x27;da dereye düşen çocuğu arama çalışmaları sürüyor</h3>
+        <p>Antalya&#x27;nın Serik ilçesinde dereye düşüp kaybolan 10 yaşındaki Murat Çakar&#x27;ı arama çalışmalarına 8&#x27;inci günde devam ediliyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 20 Aralık 2026, 13:21</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/antalyada-dereye-dusen-cocugu-arama-calismalari-suruyor-967229.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="rize&#x27;de korkutan heyelan kamerada rize’nin fındıklı ilçesinden geçen karadeniz sahil yolu’nun sümeryalı mevkiinde heyelan meydana geldi. rize-artvin kara yolu ulaşıma kapanırken, heyelan anı kameraya yansıdı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 20 Aralık 2026, 12:44</span>
+        </div>
+        <h3>Rize&#x27;de korkutan heyelan kamerada</h3>
+        <p>Rize’nin Fındıklı ilçesinden geçen Karadeniz Sahil Yolu’nun Sümeryalı mevkiinde heyelan meydana geldi. Rize-Artvin kara yolu ulaşıma kapanırken, heyelan anı kameraya yansıdı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 20 Aralık 2026, 12:44</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/rizede-korkutan-heyelan-kamerada-967226.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cihannüma kasrı yaklaşık 1,5 asır sonra yeniden edirne silüetinde osmanlı devletinin ikinci başkenti edirne&#x27;de fatih sultan mehmet&#x27;in yaptırdığı edirne sarayı&#x27;nın simge yapılarından cihannüma kasrı, yaklaşık 150 yıl sonra yeniden kent silüetindeki yerini aldı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 20 Aralık 2026, 12:25</span>
+        </div>
+        <h3>Cihannüma Kasrı yaklaşık 1,5 asır sonra yeniden Edirne silüetinde</h3>
+        <p>Osmanlı Devletinin ikinci başkenti Edirne&#x27;de Fatih Sultan Mehmet&#x27;in yaptırdığı Edirne Sarayı&#x27;nın simge yapılarından Cihannüma Kasrı, yaklaşık 150 yıl sonra yeniden kent silüetindeki yerini aldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 20 Aralık 2026, 12:25</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/cihannuma-kasri-yaklasik-15-asir-sonra-yeniden-edirne-siluetinde-967225.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="katil i̇srail&#x27;in gazze&#x27;ye düzenlediği saldırılarda 11 filistinli daha hayatını kaybetti katil i̇srail ordusunun ateşkese rağmen gazze şeridi&#x27;ne düzenlediği saldırılarda son 24 saatte 11 kişi yaşamını yitirdi, 14 kişi yaralandı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 20 Aralık 2026, 12:01</span>
+        </div>
+        <h3>Katil İsrail&#x27;in Gazze&#x27;ye düzenlediği saldırılarda 11 Filistinli daha hayatını kaybetti</h3>
+        <p>Katil İsrail ordusunun ateşkese rağmen Gazze Şeridi&#x27;ne düzenlediği saldırılarda son 24 saatte 11 kişi yaşamını yitirdi, 14 kişi yaralandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 20 Aralık 2026, 12:01</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/katil-israilin-gazzeye-duzenledigi-saldirilarda-11-filistinli-daha-hayatini-kaybetti-967223.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="türkiye&#x27;de en düşük hava sıcaklığı son 10 günün 8&#x27;inde ardahan göle&#x27;de ölçüldü türkiye&#x27;de son 10 günün 8&#x27;inde en düşük hava sıcaklığı ardahan&#x27;ın göle ilçesinde ölçüldü. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 20 Aralık 2026, 12:46</span>
+        </div>
+        <h3>Türkiye&#x27;de en düşük hava sıcaklığı son 10 günün 8&#x27;inde Ardahan Göle&#x27;de ölçüldü</h3>
+        <p>Türkiye&#x27;de son 10 günün 8&#x27;inde en düşük hava sıcaklığı Ardahan&#x27;ın Göle ilçesinde ölçüldü.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 20 Aralık 2026, 12:46</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/turkiyede-en-dusuk-hava-sicakligi-son-10-gunun-8inde-ardahan-golede-olculdu/4165032" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kasımda en düşük sıcaklık ardahan&#x27;da, en yüksek sıcaklık ordu&#x27;da ölçüldü kasımda en düşük sıcaklık sıfırın altında 15,6 dereceyle ardahan&#x27;da, en yüksek sıcaklık ise 29,1 dereceyle ordu&#x27;da ölçüldü. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 20 Aralık 2026, 12:32</span>
+        </div>
+        <h3>Kasımda en düşük sıcaklık Ardahan&#x27;da, en yüksek sıcaklık Ordu&#x27;da ölçüldü</h3>
+        <p>Kasımda en düşük sıcaklık sıfırın altında 15,6 dereceyle Ardahan&#x27;da, en yüksek sıcaklık ise 29,1 dereceyle Ordu&#x27;da ölçüldü.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 20 Aralık 2026, 12:32</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/kasimda-en-dusuk-sicaklik-ardahanda-en-yuksek-sicaklik-orduda-olculdu/4165025" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="türkiye&#x27;de dün gece 64 ilde hava sıcaklığı sıfırın altına düştü yurt genelinde 793 meteoroloji istasyonunda termometreler sıfırın altını gösterirken, 8 ilde 26 noktada hava sıcaklığı eksi 20 derecenin altında seyretti. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 20 Aralık 2026, 11:21</span>
+        </div>
+        <h3>Türkiye&#x27;de dün gece 64 ilde hava sıcaklığı sıfırın altına düştü</h3>
+        <p>Yurt genelinde 793 meteoroloji istasyonunda termometreler sıfırın altını gösterirken, 8 ilde 26 noktada hava sıcaklığı eksi 20 derecenin altında seyretti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 20 Aralık 2026, 11:21</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/turkiyede-dun-gece-64-ilde-hava-sicakligi-sifirin-altina-dustu/4164981" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="türkiye, göz kapağı estetiğinde dünyanın önde gelen ülkeleri arasında dünya genelinde 2025&#x27;te hem kadınlarda hem de erkeklerde en çok yapılan estetik ameliyat olan göz kapağı estetiği, türkiye&#x27;de de burun estetiğini geride bırakarak ilk sıraya yerleşti. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 20 Aralık 2026, 11:03</span>
+        </div>
+        <h3>Türkiye, göz kapağı estetiğinde dünyanın önde gelen ülkeleri arasında</h3>
+        <p>Dünya genelinde 2025&#x27;te hem kadınlarda hem de erkeklerde en çok yapılan estetik ameliyat olan göz kapağı estetiği, Türkiye&#x27;de de burun estetiğini geride bırakarak ilk sıraya yerleşti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 20 Aralık 2026, 11:03</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/turkiye-goz-kapagi-estetiginde-dunyanin-onde-gelen-ulkeleri-arasinda/4164961" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">5 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="kafatasında sıvı birikmesi olan gazzeli emel ebu arar yarın i̇stanbul&#x27;da ameliyat olacak sağlık bakanı kemal memişoğlu, kafatasında sıvı birikmesi olan, tedavisi için ürdün üzerinden türk hava yollarına (thy) ait tarifeli uçakla i̇stanbul&#x27;a getirilen 9 aylık gazzeli emel ebu arar&#x27;ın yarın ameliyat olacağını açıkladı. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 20 Aralık 2026, 11:38</span>
+        </div>
+        <h3>Kafatasında sıvı birikmesi olan Gazzeli Emel Ebu Arar yarın İstanbul&#x27;da ameliyat olacak</h3>
+        <p>Sağlık Bakanı Kemal Memişoğlu, kafatasında sıvı birikmesi olan, tedavisi için Ürdün üzerinden Türk Hava Yollarına (THY) ait tarifeli uçakla İstanbul&#x27;a getirilen 9 aylık Gazzeli Emel Ebu Arar&#x27;ın yarın ameliyat olacağını açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 20 Aralık 2026, 11:38</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/saglik/kafatasinda-sivi-birikmesi-olan-gazzeli-emel-ebu-arar-yarin-istanbulda-ameliyat-olacak-967220.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="karadeniz&#x27;de üç gemiye i̇ha saldırısı: romanya rusya&#x27;yı suçladı, türk kaptan kayıp romanya devlet başkanı nicușor danr, romanya açıklarında üç kargo gemisine düzenlenen insansız hava aracı saldırılarından rusya&#x27;yı sorumlu tuttu. gemilerden birinin kaptanının türk olduğu ve halen kayıp olduğu bildirildi. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 19 Aralık 2026, 19:18</span>
+        </div>
+        <h3>Karadeniz&#x27;de üç gemiye İHA saldırısı: Romanya Rusya&#x27;yı suçladı, Türk kaptan kayıp</h3>
+        <p>Romanya Devlet Başkanı Nicușor Danr, Romanya açıklarında üç kargo gemisine düzenlenen insansız hava aracı saldırılarından Rusya&#x27;yı sorumlu tuttu. Gemilerden birinin kaptanının Türk olduğu ve halen kayıp olduğu bildirildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 19 Aralık 2026, 19:18</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cr9303j7velvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="hamas&#x27;tan uluslararası topluma i̇srail&#x27;in gazze&#x27;deki öldürme politikalarını durdurun çağrısı hamas, birleşmiş milletler (bm) ve uluslararası topluma &quot;i̇srail&#x27;e gazze şeridi&#x27;ndeki öldürme ve aç bırakma politikalarına son vermesi, sınır kapılarını açması ve insani yardımların bölgeye girişine izin vermesi için baskı yapma&quot; çağrısında bulundu. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 20 Aralık 2026, 13:17</span>
+        </div>
+        <h3>Hamas&#x27;tan uluslararası topluma İsrail&#x27;in Gazze&#x27;deki öldürme politikalarını durdurun çağrısı</h3>
+        <p>Hamas, Birleşmiş Milletler (BM) ve uluslararası topluma &quot;İsrail&#x27;e Gazze Şeridi&#x27;ndeki öldürme ve aç bırakma politikalarına son vermesi, sınır kapılarını açması ve insani yardımların bölgeye girişine izin vermesi için baskı yapma&quot; çağrısında bulundu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 20 Aralık 2026, 13:17</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/hamastan-uluslararasi-topluma-israilin-gazzedeki-oldurme-politikalarini-durdurun-cagrisi-967228.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="öğrenci affıyla 443 bin 869 kişi yeniden üniversiteli oldu öğrenci affından yararlanan 443 bin 869 kişi, yarım kalan eğitimlerini tamamlamak için yeniden üniversite sıralarına döndü. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 20 Aralık 2026, 12:24</span>
+        </div>
+        <h3>Öğrenci affıyla 443 bin 869 kişi yeniden üniversiteli oldu</h3>
+        <p>Öğrenci affından yararlanan 443 bin 869 kişi, yarım kalan eğitimlerini tamamlamak için yeniden üniversite sıralarına döndü.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 20 Aralık 2026, 12:24</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/egitim/ogrenci-affiyla-443-bin-869-kisi-yeniden-universiteli-oldu-967224.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kızılırmak deltası binlerce göçmen kuşla şenlendi unesco dünya mirası geçici listesi&#x27;nde bulunan kızılırmak deltası kuş cenneti, sibirya ve kuzey avrupa&#x27;dan sonbahar göçüyle gelen binlerce göçmen kuşu ağırlıyor. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 20 Aralık 2026, 11:02</span>
+        </div>
+        <h3>Kızılırmak Deltası binlerce göçmen kuşla şenlendi</h3>
+        <p>UNESCO Dünya Mirası Geçici Listesi&#x27;nde bulunan Kızılırmak Deltası Kuş Cenneti, Sibirya ve Kuzey Avrupa&#x27;dan sonbahar göçüyle gelen binlerce göçmen kuşu ağırlıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 20 Aralık 2026, 11:02</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/kizilirmak-deltasi-binlerce-gocmen-kusla-senlendi/4164954" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="yayıncılık sektöründen yapay zeka eğitiminde kullanılan eserler için telif çağrısı yapı kredi yayınları satış ve pazarlama direktörü akın, &quot;bir kitap, bir metin, bir içerik yapay zeka eğitiminde kullanılıyorsa bir telif ödemesi olması gerekiyor. yapay zeka hayatta olduğu sürece bunun olması gerekiyor.&quot; dedi. teknoloji anadolu ajansı" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">Anadolu Ajansı · 20 Aralık 2026, 11:15</span>
+        </div>
+        <h3>Yayıncılık sektöründen yapay zeka eğitiminde kullanılan eserler için telif çağrısı</h3>
+        <p>Yapı Kredi Yayınları Satış ve Pazarlama Direktörü Akın, &quot;Bir kitap, bir metin, bir içerik yapay zeka eğitiminde kullanılıyorsa bir telif ödemesi olması gerekiyor. Yapay zeka hayatta olduğu sürece bunun olması gerekiyor.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 20 Aralık 2026, 11:15</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/yayincilik-sektorunden-yapay-zeka-egitiminde-kullanilan-eserler-icin-telif-cagrisi/4164979" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
