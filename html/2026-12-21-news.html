@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">21 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">21 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 30</span><span class="stat-item"><strong>dünya</strong> 4</span><span class="stat-item"><strong>genel</strong> 23</span><span class="stat-item"><strong>ekonomi</strong> 1</span><span class="stat-item"><strong>gümrük</strong> 1</span><span class="stat-item"><strong>teknoloji</strong> 1</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">DÜNYA</span>
+        </div>
+        <h3>Sırbistan&#x27;da fabrika patlaması: &#x27;Rusya&#x27; iddiasının ardından soruşturmaya uluslararası destek</h3>
+        <p>Sırbistan hükümeti, bir hafta önce Belgrad yakınlarındaki bir fabrikada meydana gelen büyük patlamayla ilgili yürütülen soruşturma için uluslararası destek alacak. ABD&#x27;de The New York Times gazetesi, Amerikan istihbaratının, patlamanın arkasında Rusya&#x27;nın olduğuna inandığını yazdı.</p>
+        <div class="card-footer">
+            <span class="source">BBC Türkçe · 21 Aralık 2026, 14:13</span>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c3rrrl58rzdko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">Anadolu Ajansı · 21 Aralık 2026, 14:55</span>
+            </div>
+            <h3>Bakan Göktaş, Van&#x27;daki depremden etkilenen vatandaşlar için 10 milyon lira kaynak aktarıldığını duyurdu</h3>
+            <p>Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Van&#x27;ın Muradiye ilçesinde meydana gelen 5,7 büyüklüğündeki depremden etkilenen vatandaşların temel ihtiyaçlarının karşılanması amacıyla 10 milyon lira kaynak aktarıldığını bildirdi.</p>
+            <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bakan-goktas-vandaki-depremden-etkilenen-vatandaslar-icin-10-milyon-lira-kaynak-aktarildigini-duyurdu/4165934" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">TRT Haber · 21 Aralık 2026, 14:42</span>
+            </div>
+            <h3>Deprem bölgesine 10 milyon liralık kaynak</h3>
+            <p>Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Van’ın Muradiye ilçesinde meydana gelen depremden etkilenen vatandaşların temel ihtiyaçlarının karşılanması amacıyla ilk etapta 10 milyon lira kaynak aktardıklarını duyurdu.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/gundem/deprem-bolgesine-10-milyon-liralik-kaynak-967338.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">BBC Türkçe · 21 Aralık 2026, 10:09</span>
+            </div>
+            <h3>Tecavüz zanlısı iki Suudi diplomatın kaçmasından sonra İngiltere Riyad&#x27;ı uyardı</h3>
+            <p>İngiltere&#x27;de iki kadının tecavüz suçlamalarının ardından iki Suudi diplomatın ülkeden kaçtığı haberleri sonrası İngiltere Dışişleri Bakanlığı açıklama yaptı. Açıklamada ülkede görev yapan tüm diplomatların ülke yasalarına uyması gerektiği konusunda &quot;Suudi Arabistan hükümetine gerekli uyarıyı yaptıkları&quot; belirtildi.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/ckx22eyr49vzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">BBC Türkçe · 21 Aralık 2026, 03:33</span>
+            </div>
+            <h3>Made in EU nedir, Türkiye açısından ne anlama geliyor?</h3>
+            <p>&quot;Made in EU&quot; Avrupa sanayisini güçlendirmeyi ve Birliğin stratejik sektörlerde diğer ülkelere bağımlılığını azaltmayı hedefliyor. Ancak bu düzenleme, AB&#x27;nin en büyük ticaret ortaklarından biri olan Türkiye açısından da önemli sonuçlar doğurabilir.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cmzx99xk0q3no?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">4 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="sırbistan&#x27;da fabrika patlaması: &#x27;rusya&#x27; iddiasının ardından soruşturmaya uluslararası destek sırbistan hükümeti, bir hafta önce belgrad yakınlarındaki bir fabrikada meydana gelen büyük patlamayla ilgili yürütülen soruşturma için uluslararası destek alacak. abd&#x27;de the new york times gazetesi, amerikan istihbaratının, patlamanın arkasında rusya&#x27;nın olduğuna inandığını yazdı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 21 Aralık 2026, 14:13</span>
+        </div>
+        <h3>Sırbistan&#x27;da fabrika patlaması: &#x27;Rusya&#x27; iddiasının ardından soruşturmaya uluslararası destek</h3>
+        <p>Sırbistan hükümeti, bir hafta önce Belgrad yakınlarındaki bir fabrikada meydana gelen büyük patlamayla ilgili yürütülen soruşturma için uluslararası destek alacak. ABD&#x27;de The New York Times gazetesi, Amerikan istihbaratının, patlamanın arkasında Rusya&#x27;nın olduğuna inandığını yazdı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 21 Aralık 2026, 14:13</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c3rrrl58rzdko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan göktaş, van&#x27;daki depremden etkilenen vatandaşlar için 10 milyon lira kaynak aktarıldığını duyurdu aile ve sosyal hizmetler bakanı mahinur özdemir göktaş, van&#x27;ın muradiye ilçesinde meydana gelen 5,7 büyüklüğündeki depremden etkilenen vatandaşların temel ihtiyaçlarının karşılanması amacıyla 10 milyon lira kaynak aktarıldığını bildirdi. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 21 Aralık 2026, 14:55</span>
+        </div>
+        <h3>Bakan Göktaş, Van&#x27;daki depremden etkilenen vatandaşlar için 10 milyon lira kaynak aktarıldığını duyurdu</h3>
+        <p>Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Van&#x27;ın Muradiye ilçesinde meydana gelen 5,7 büyüklüğündeki depremden etkilenen vatandaşların temel ihtiyaçlarının karşılanması amacıyla 10 milyon lira kaynak aktarıldığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 21 Aralık 2026, 14:55</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bakan-goktas-vandaki-depremden-etkilenen-vatandaslar-icin-10-milyon-lira-kaynak-aktarildigini-duyurdu/4165934" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="turistik doğu ekspresi&#x27;ne bahar müjdesi ulaştırma ve altyapı bakanı abdulkadir uraloğlu, turistik doğu ekspresi seferlerinde 2019&#x27;dan bugüne kadar 91 bin 597 yolcuyu misafir ettiklerini belirterek, milletvekillerinin de isteğiyle bu sezona nisan ve mayıs aylarını da dahil etmeyi planladıklarını açıkladı. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 21 Aralık 2026, 14:53</span>
+        </div>
+        <h3>Turistik Doğu Ekspresi&#x27;ne bahar müjdesi</h3>
+        <p>Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Turistik Doğu Ekspresi seferlerinde 2019&#x27;dan bugüne kadar 91 bin 597 yolcuyu misafir ettiklerini belirterek, milletvekillerinin de isteğiyle bu sezona nisan ve mayıs aylarını da dahil etmeyi planladıklarını açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 21 Aralık 2026, 14:53</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/turistik-dogu-ekspresine-bahar-mujdesi-967340.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="avustralya&#x27;da iki youtuber, i̇ngiltere&#x27;ye ait uçak gemisine gizlice takip cihazı yerleştirdi avustralya&#x27;da iki youtuber, yayımladıkları videoda i̇ngiltere&#x27;ye ait uçak gemisine &quot;hiçbir kontrole takılmadan&quot; girdiklerini, tuvalete takip cihazı yerleştirdiklerini ve geminin koordinatlarını satmak üzere çin&#x27;e gittiklerini bildirdi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 21 Aralık 2026, 14:22</span>
+        </div>
+        <h3>Avustralya&#x27;da iki YouTuber, İngiltere&#x27;ye ait uçak gemisine gizlice takip cihazı yerleştirdi</h3>
+        <p>Avustralya&#x27;da iki YouTuber, yayımladıkları videoda İngiltere&#x27;ye ait uçak gemisine &quot;hiçbir kontrole takılmadan&quot; girdiklerini, tuvalete takip cihazı yerleştirdiklerini ve geminin koordinatlarını satmak üzere Çin&#x27;e gittiklerini bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 21 Aralık 2026, 14:22</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/avustralyada-iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi-967337.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">23 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="deprem bölgesine 10 milyon liralık kaynak aile ve sosyal hizmetler bakanı mahinur özdemir göktaş, van’ın muradiye ilçesinde meydana gelen depremden etkilenen vatandaşların temel ihtiyaçlarının karşılanması amacıyla ilk etapta 10 milyon lira kaynak aktardıklarını duyurdu. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 21 Aralık 2026, 14:42</span>
+        </div>
+        <h3>Deprem bölgesine 10 milyon liralık kaynak</h3>
+        <p>Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Van’ın Muradiye ilçesinde meydana gelen depremden etkilenen vatandaşların temel ihtiyaçlarının karşılanması amacıyla ilk etapta 10 milyon lira kaynak aktardıklarını duyurdu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 21 Aralık 2026, 14:42</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/deprem-bolgesine-10-milyon-liralik-kaynak-967338.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tecavüz zanlısı iki suudi diplomatın kaçmasından sonra i̇ngiltere riyad&#x27;ı uyardı i̇ngiltere&#x27;de iki kadının tecavüz suçlamalarının ardından iki suudi diplomatın ülkeden kaçtığı haberleri sonrası i̇ngiltere dışişleri bakanlığı açıklama yaptı. açıklamada ülkede görev yapan tüm diplomatların ülke yasalarına uyması gerektiği konusunda &quot;suudi arabistan hükümetine gerekli uyarıyı yaptıkları&quot; belirtildi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 21 Aralık 2026, 10:09</span>
+        </div>
+        <h3>Tecavüz zanlısı iki Suudi diplomatın kaçmasından sonra İngiltere Riyad&#x27;ı uyardı</h3>
+        <p>İngiltere&#x27;de iki kadının tecavüz suçlamalarının ardından iki Suudi diplomatın ülkeden kaçtığı haberleri sonrası İngiltere Dışişleri Bakanlığı açıklama yaptı. Açıklamada ülkede görev yapan tüm diplomatların ülke yasalarına uyması gerektiği konusunda &quot;Suudi Arabistan hükümetine gerekli uyarıyı yaptıkları&quot; belirtildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 21 Aralık 2026, 10:09</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ckx22eyr49vzo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kırgızistan&#x27;da salgın tedbiri kapsamında eğitime ara verildi ve mesai saatleri kısaltıldı kırgızistan bakanlar kurulu, grip ve akut solunum yolu viral enfeksiyonlarının yayılmasını önlemek, epidemiyolojik durumu istikrara kavuşturmak amacıyla 22-31 aralık tarihlerinde eğitim kurumlarında tatil ve kamu kurumlarında kısaltılmış mesai uygulanmasına karar verdi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 21 Aralık 2026, 15:09</span>
+        </div>
+        <h3>Kırgızistan&#x27;da salgın tedbiri kapsamında eğitime ara verildi ve mesai saatleri kısaltıldı</h3>
+        <p>Kırgızistan Bakanlar Kurulu, grip ve akut solunum yolu viral enfeksiyonlarının yayılmasını önlemek, epidemiyolojik durumu istikrara kavuşturmak amacıyla 22-31 Aralık tarihlerinde eğitim kurumlarında tatil ve kamu kurumlarında kısaltılmış mesai uygulanmasına karar verdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 21 Aralık 2026, 15:09</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/kirgizistanda-salgin-tedbiri-kapsaminda-egitime-ara-verildi-ve-mesai-saatleri-kisaltildi-967341.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı erdoğan: yeni anayasa milletin yazdığı, parametrelerini milletin belirlediği bir metin olmalıdır cumhurbaşkanı recep tayyip erdoğan, cumhurbaşkanlığı külliyesi&#x27;nde &quot;milli egemenliğin hafızası: anayasa ve parlamentonun 150. yılı&quot; programında konuştu. cumhurbaşkanı erdoğan, &quot;yıllardır şunu söylüyoruz; darbe anayasasından ilanihaye kurtulmak türk demokrasisi açısından bir rüştünü ispat sınavıdır&quot; dedi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 21 Aralık 2026, 14:43</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan: Yeni anayasa milletin yazdığı, parametrelerini milletin belirlediği bir metin olmalıdır</h3>
+        <p>Cumhurbaşkanı Recep Tayyip Erdoğan, Cumhurbaşkanlığı Külliyesi&#x27;nde &quot;Milli Egemenliğin Hafızası: Anayasa ve Parlamentonun 150. Yılı&quot; programında konuştu. Cumhurbaşkanı Erdoğan, &quot;Yıllardır şunu söylüyoruz; darbe anayasasından ilanihaye kurtulmak Türk demokrasisi açısından bir rüştünü ispat sınavıdır&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 21 Aralık 2026, 14:43</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yeni-anayasa-milletin-yazdigi-parametrelerini-milletin-belirledigi-bir-metin-olmalidir-967336.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="hrant dink suikastına ilişkin yeni soruşturma açıldı agos gazetesi genel yayın yönetmeni gazeteci hrant dink&#x27;in öldürülmesine ilişkin, dink ailesinin avukatı tarafından i̇stanbul cumhuriyet başsavcılığına sunulan şikayet dilekçesi üzerine soruşturma başlatıldı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 21 Aralık 2026, 13:21</span>
+        </div>
+        <h3>Hrant Dink suikastına ilişkin yeni soruşturma açıldı</h3>
+        <p>Agos Gazetesi Genel Yayın Yönetmeni gazeteci Hrant Dink&#x27;in öldürülmesine ilişkin, Dink Ailesinin avukatı tarafından İstanbul Cumhuriyet Başsavcılığına sunulan şikayet dilekçesi üzerine soruşturma başlatıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 21 Aralık 2026, 13:21</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6wyy7dk471go?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="en uzun gece: kış gün dönümü tarih boyunca neden ve nasıl kutlandı? kuzey yarım küre&#x27;de kış mevsimi resmen başlıyor. ekvator&#x27;un kuzeyinde yaşayanlar kış gün dönümü ile 24 saat boyunca yılın en kısa gününü yaşayacak. bu nedenle o gün en kısa gün, en uzun gece ya da en karanlık gün adlarıyla anılıyor. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 21 Aralık 2026, 00:35</span>
+        </div>
+        <h3>En uzun gece: Kış gün dönümü tarih boyunca neden ve nasıl kutlandı?</h3>
+        <p>Kuzey Yarım Küre&#x27;de kış mevsimi resmen başlıyor. Ekvator&#x27;un kuzeyinde yaşayanlar kış gün dönümü ile 24 saat boyunca yılın en kısa gününü yaşayacak. Bu nedenle o gün en kısa gün, en uzun gece ya da en karanlık gün adlarıyla anılıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 21 Aralık 2026, 00:35</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cx2vlmpkll5o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="chp lideri kemal kılıçdaroğlu diyarbakır ve mardin&#x27;de hangi mesajları verdi? chp genel başkanı kemal kılıçdaroğlu, mutlak butlan kararıyla yeniden döndüğü parti liderliğinde ilk kez diyarbakır ve mardin&#x27;e gitti. kılıçdaroğlu, mardin ziyaretinde görevine iade edilen belediye başkanı ahmet türk&#x27;le görüştü. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 21 Aralık 2026, 11:45</span>
+        </div>
+        <h3>CHP lideri Kemal Kılıçdaroğlu Diyarbakır ve Mardin&#x27;de hangi mesajları verdi?</h3>
+        <p>CHP Genel Başkanı Kemal Kılıçdaroğlu, mutlak butlan kararıyla yeniden döndüğü parti liderliğinde ilk kez Diyarbakır ve Mardin&#x27;e gitti. Kılıçdaroğlu, Mardin ziyaretinde görevine iade edilen belediye başkanı Ahmet Türk&#x27;le görüştü.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 21 Aralık 2026, 11:45</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c60rrw5wkg22o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="lübnan&#x27;da on binlerce hizbullah destekçisi başkent beyrut&#x27;ta protesto düzenledi lübnan&#x27;da hizbullah destekçileri üç haftadır protestolar düzenliyor. hizbullah&#x27;ın talepleri neler, lübnan hükümeti protestolara nasıl yanıt veriyor? prof. dr. yasin atlıoğlu, protestoların nedenlerini ve lübnan&#x27;daki siyasi dengelere olası etkilerini bbc türkçe&#x27;ye değerlendirdi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 20 Aralık 2026, 21:15</span>
+        </div>
+        <h3>Lübnan&#x27;da on binlerce Hizbullah destekçisi başkent Beyrut&#x27;ta protesto düzenledi</h3>
+        <p>Lübnan&#x27;da Hizbullah destekçileri üç haftadır protestolar düzenliyor. Hizbullah&#x27;ın talepleri neler, Lübnan hükümeti protestolara nasıl yanıt veriyor? Prof. Dr. Yasin Atlıoğlu, protestoların nedenlerini ve Lübnan&#x27;daki siyasi dengelere olası etkilerini BBC Türkçe&#x27;ye değerlendirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 20 Aralık 2026, 21:15</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cvkg5w3jdggxo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="eyüpsultanda zincirleme trafik kazası i̇stanbul eyüpsultan&#x27;da kuzey marmara otoyolu fenertepe gişeleri mevkiinde çok sayıda aracın karıştığı zincirleme kaza meydana geldi. i̇hbar üzerine olay yerine çok sayıda sağlık, itfaiye ve jandarma ekibi sevk edildi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 21 Aralık 2026, 15:08</span>
+        </div>
+        <h3>Eyüpsultanda zincirleme trafik kazası</h3>
+        <p>İstanbul Eyüpsultan&#x27;da Kuzey Marmara Otoyolu Fenertepe Gişeleri mevkiinde çok sayıda aracın karıştığı zincirleme kaza meydana geldi. İhbar üzerine olay yerine çok sayıda sağlık, itfaiye ve jandarma ekibi sevk edildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 21 Aralık 2026, 15:08</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/eyupsultanda-zincirleme-trafik-kazasi-967342.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan işıkhan: asgari ücret tespit komisyonunun yapısına ilişkin çalıştay düzenleyeceğiz çalışma ve sosyal güvenlik bakanı vedat işıkhan, asgari ücret tespit komisyonunun yapısına ilişkin ocak ya da şubat ayının başında çalıştay düzenlemeyi planladıklarını bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 21 Aralık 2026, 14:49</span>
+        </div>
+        <h3>Bakan Işıkhan: Asgari Ücret Tespit Komisyonunun yapısına ilişkin çalıştay düzenleyeceğiz</h3>
+        <p>Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Asgari Ücret Tespit Komisyonunun yapısına ilişkin ocak ya da şubat ayının başında çalıştay düzenlemeyi planladıklarını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 21 Aralık 2026, 14:49</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bakan-isikhan-asgari-ucret-tespit-komisyonunun-yapisina-iliskin-calistay-duzenleyecegiz/4165923" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı erdoğan: yeni anayasa milletin yazdığı bir metin olmalıdır cumhurbaşkanı erdoğan, &quot;yeni anayasa milletin yazdığı, parametrelerini bizzat milletin belirlediği bir metin olmalıdır.&quot; dedi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 21 Aralık 2026, 12:39</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan: Yeni anayasa milletin yazdığı bir metin olmalıdır</h3>
+        <p>Cumhurbaşkanı Erdoğan, &quot;Yeni anayasa milletin yazdığı, parametrelerini bizzat milletin belirlediği bir metin olmalıdır.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 21 Aralık 2026, 12:39</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-yeni-anayasa-milletin-yazdigi-bir-metin-olmalidir/4165774" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tgtv mütevelli heyeti başkanı erdoğan&#x27;dan galata köprüsü&#x27;ndeki gazze yürüyüşüne davet türkiye gönüllü teşekküller vakfı (tgtv) mütevelli heyeti başkanı ve türkiye gençlik vakfı (tügva) yüksek i̇stişare kurulu üyesi necmeddin bilal erdoğan, vatandaşları 1 ocak sabahı galata köprüsü&#x27;nde düzenlenecek gazze yürüyüşüne davet etti. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 21 Aralık 2026, 14:03</span>
+        </div>
+        <h3>TGTV Mütevelli Heyeti Başkanı Erdoğan&#x27;dan Galata Köprüsü&#x27;ndeki Gazze yürüyüşüne davet</h3>
+        <p>Türkiye Gönüllü Teşekküller Vakfı (TGTV) Mütevelli Heyeti Başkanı ve Türkiye Gençlik Vakfı (TÜGVA) Yüksek İstişare Kurulu Üyesi Necmeddin Bilal Erdoğan, vatandaşları 1 Ocak sabahı Galata Köprüsü&#x27;nde düzenlenecek Gazze yürüyüşüne davet etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 21 Aralık 2026, 14:03</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/tgtv-mutevelli-heyeti-baskani-erdogandan-galata-koprusundeki-gazze-yuruyusune-davet/4165869" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="meb&#x27;in veli randevu sistemi&#x27;nden 400 binden fazla veli randevu oluşturdu milli eğitim bakanlığınca (meb) okul-aile işbirliğinin güçlendirilmesi amacıyla hayata geçirilen veli randevu sistemi&#x27;ni bugüne kadar 400 bin 483 veli kullandı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 21 Aralık 2026, 11:14</span>
+        </div>
+        <h3>MEB&#x27;in Veli Randevu Sistemi&#x27;nden 400 binden fazla veli randevu oluşturdu</h3>
+        <p>Milli Eğitim Bakanlığınca (MEB) okul-aile işbirliğinin güçlendirilmesi amacıyla hayata geçirilen Veli Randevu Sistemi&#x27;ni bugüne kadar 400 bin 483 veli kullandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 21 Aralık 2026, 11:14</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/mebin-veli-randevu-sisteminden-400-binden-fazla-veli-randevu-olusturdu/4165653" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kuzey kore lideri kim jong un&#x27;un konutlarındaki değişiklikler ne anlama geliyor? uzmanlar bbc&#x27;ye verdikleri demeçte, tadilatların zamanlamasının ve biçiminin &quot;alışılmadık&quot; olduğunu söylüyor. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 21 Aralık 2026, 14:56</span>
+        </div>
+        <h3>Kuzey Kore lideri Kim Jong Un&#x27;un konutlarındaki değişiklikler ne anlama geliyor?</h3>
+        <p>Uzmanlar BBC&#x27;ye verdikleri demeçte, tadilatların zamanlamasının ve biçiminin &quot;alışılmadık&quot; olduğunu söylüyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 21 Aralık 2026, 14:56</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmewwlge2k2yo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="birleşik arap emirlikleri&#x27;nin bm genel sekreterliği adayı neden tepki çekiyor? birleşik arap emirlikleri&#x27;nin (bae), diplomat lana zaki nusseibeh&#x27;i bm genel sekreterliği görevine aday göstermesi, arap medyasında farklı tepkilere yol açtı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 21 Aralık 2026, 03:34</span>
+        </div>
+        <h3>Birleşik Arap Emirlikleri&#x27;nin BM Genel Sekreterliği adayı neden tepki çekiyor?</h3>
+        <p>Birleşik Arap Emirlikleri&#x27;nin (BAE), diplomat Lana Zaki Nusseibeh&#x27;i BM Genel Sekreterliği görevine aday göstermesi, Arap medyasında farklı tepkilere yol açtı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 21 Aralık 2026, 03:34</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c50mddm2lnj3o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="davet&#x27;ten la bola negra&#x27;ya: 2026&#x27;nın en iyi 26 filmi bbc&#x27;nin sinema eleştirmenleri caryn james ve nicholas barber yılın en iyi filmlerini seçti. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 20 Aralık 2026, 18:58</span>
+        </div>
+        <h3>Davet&#x27;ten La Bola Negra&#x27;ya: 2026&#x27;nın en iyi 26 filmi</h3>
+        <p>BBC&#x27;nin sinema eleştirmenleri Caryn James ve Nicholas Barber yılın en iyi filmlerini seçti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 20 Aralık 2026, 18:58</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cwjd7vndxk08o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="gazze&#x27;de 12 günlük bir kız bebek soğuktan hayatını kaybetti katil i̇srail&#x27;in ateşkes anlaşmasına rağmen saldırıları sürdürerek insani yardımların girişini kısıtladığı gazze şeridi&#x27;nde 12 günlük bir kız bebek daha soğuk hava nedeniyle yaşamını yitirdi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 21 Aralık 2026, 15:10</span>
+        </div>
+        <h3>Gazze&#x27;de 12 günlük bir kız bebek soğuktan hayatını kaybetti</h3>
+        <p>Katil İsrail&#x27;in ateşkes anlaşmasına rağmen saldırıları sürdürerek insani yardımların girişini kısıtladığı Gazze Şeridi&#x27;nde 12 günlük bir kız bebek daha soğuk hava nedeniyle yaşamını yitirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 21 Aralık 2026, 15:10</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/gazzede-12-gunluk-bir-kiz-bebek-soguktan-hayatini-kaybetti-967343.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="katil i̇srail&#x27;in ateşkese rağmen gazze&#x27;ye düzenlediği saldırılarda son 24 saatte 3 filistinli hayatını kaybetti soykırımcı i̇srail ordusunun ateşkese rağmen gazze şeridi&#x27;ne düzenlediği saldırılarda son 24 saatte 3 kişi yaşamını yitirdi, 26 kişi yaralandı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 21 Aralık 2026, 13:52</span>
+        </div>
+        <h3>Katil İsrail&#x27;in ateşkese rağmen Gazze&#x27;ye düzenlediği saldırılarda son 24 saatte 3 Filistinli hayatını kaybetti</h3>
+        <p>Soykırımcı İsrail ordusunun ateşkese rağmen Gazze Şeridi&#x27;ne düzenlediği saldırılarda son 24 saatte 3 kişi yaşamını yitirdi, 26 kişi yaralandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 21 Aralık 2026, 13:52</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/katil-israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-son-24-saatte-3-filistinli-hayatini-kaybetti-967335.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="250 kiloya ulaşan ramazan i̇zgi, 1,5 ayda 57 kilo vererek yeniden yürümeye başladı afyonkarahisar&#x27;da tükettiği paketli gıdaların da etkisiyle 250 kiloya ulaşan ramazan i̇zgi, mide küçültme ameliyatının ardından 1,5 ayda 57 kilo vererek yeniden yürümeye başladı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 21 Aralık 2026, 13:38</span>
+        </div>
+        <h3>250 kiloya ulaşan Ramazan İzgi, 1,5 ayda 57 kilo vererek yeniden yürümeye başladı</h3>
+        <p>Afyonkarahisar&#x27;da tükettiği paketli gıdaların da etkisiyle 250 kiloya ulaşan Ramazan İzgi, mide küçültme ameliyatının ardından 1,5 ayda 57 kilo vererek yeniden yürümeye başladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 21 Aralık 2026, 13:38</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/saglik/250-kiloya-ulasan-ramazan-izgi-15-ayda-57-kilo-vererek-yeniden-yurumeye-basladi-967334.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tbmm başkanı kurtulmuş: tbmm&#x27;nin yeni bir anayasa yapma konusunda muktedir olduğu kanaatindeyim tbmm başkanı numan kurtulmuş, &quot;terörsüz türkiye konusunda bu kadar açık bir iradeyi ortaya koyan tbmm&#x27;nin yeni bir anayasa yapma konusunda da muktedir olduğu kanaatindeyim.&quot; dedi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 21 Aralık 2026, 14:43</span>
+        </div>
+        <h3>TBMM Başkanı Kurtulmuş: TBMM&#x27;nin yeni bir anayasa yapma konusunda muktedir olduğu kanaatindeyim</h3>
+        <p>TBMM Başkanı Numan Kurtulmuş, &quot;Terörsüz Türkiye konusunda bu kadar açık bir iradeyi ortaya koyan TBMM&#x27;nin yeni bir anayasa yapma konusunda da muktedir olduğu kanaatindeyim.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 21 Aralık 2026, 14:43</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-tbmmnin-yeni-bir-anayasa-yapma-konusunda-muktedir-oldugu-kanaatindeyim/4165914" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="rize&#x27;de heyelanın meydana geldiği bölgede riskli kayalar temizleniyor karadeniz sahil yolu&#x27;nun rize&#x27;nin fındıklı ilçesi kıyıcık köyü mevkisindeki heyelanın ardından yamaçta bulunan kayalar endüstriyel dağcılar tarafından temizleniyor. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 21 Aralık 2026, 14:19</span>
+        </div>
+        <h3>Rize&#x27;de heyelanın meydana geldiği bölgede riskli kayalar temizleniyor</h3>
+        <p>Karadeniz Sahil Yolu&#x27;nun Rize&#x27;nin Fındıklı ilçesi Kıyıcık köyü mevkisindeki heyelanın ardından yamaçta bulunan kayalar endüstriyel dağcılar tarafından temizleniyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 21 Aralık 2026, 14:19</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/rizede-heyelanin-meydana-geldigi-bolgede-riskli-kayalar-temizleniyor/4165890" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="anadolu üniversitesi öncülüğünde somali&#x27;de uzaktan eğitim altyapısı kurulacak anadolu üniversitesi koordinatörlüğünde, esogü ve uluslararası ortakların katılımıyla yürütülecek ab destekli proje, somali&#x27;de uzaktan eğitim altyapısını geliştirmeyi hedefliyor. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 21 Aralık 2026, 13:23</span>
+        </div>
+        <h3>Anadolu Üniversitesi öncülüğünde Somali&#x27;de uzaktan eğitim altyapısı kurulacak</h3>
+        <p>Anadolu Üniversitesi koordinatörlüğünde, ESOGÜ ve uluslararası ortakların katılımıyla yürütülecek AB destekli proje, Somali&#x27;de uzaktan eğitim altyapısını geliştirmeyi hedefliyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 21 Aralık 2026, 13:23</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/anadolu-universitesi-onculugunde-somalide-uzaktan-egitim-altyapisi-kurulacak/4165828" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="anadolu ajansının ilk genel müdürü alaeddin bey&#x27;in vefatının üzerinden 96 yıl geçti gazi mustafa kemal atatürk&#x27;ün talimatıyla 6 nisan 1920&#x27;de kurulan anadolu ajansının (aa) ilk genel müdürü alaeddin bey&#x27;in vefatının üzerinden 96 yıl geçti. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 21 Aralık 2026, 11:11</span>
+        </div>
+        <h3>Anadolu Ajansının ilk Genel Müdürü Alaeddin Bey&#x27;in vefatının üzerinden 96 yıl geçti</h3>
+        <p>Gazi Mustafa Kemal Atatürk&#x27;ün talimatıyla 6 Nisan 1920&#x27;de kurulan Anadolu Ajansının (AA) ilk Genel Müdürü Alaeddin Bey&#x27;in vefatının üzerinden 96 yıl geçti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 21 Aralık 2026, 11:11</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/anadolu-ajansinin-ilk-genel-muduru-alaeddin-beyin-vefatinin-uzerinden-96-yil-gecti/4165646" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="made in eu nedir, türkiye açısından ne anlama geliyor? &quot;made in eu&quot; avrupa sanayisini güçlendirmeyi ve birliğin stratejik sektörlerde diğer ülkelere bağımlılığını azaltmayı hedefliyor. ancak bu düzenleme, ab&#x27;nin en büyük ticaret ortaklarından biri olan türkiye açısından da önemli sonuçlar doğurabilir. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 21 Aralık 2026, 03:33</span>
+        </div>
+        <h3>Made in EU nedir, Türkiye açısından ne anlama geliyor?</h3>
+        <p>&quot;Made in EU&quot; Avrupa sanayisini güçlendirmeyi ve Birliğin stratejik sektörlerde diğer ülkelere bağımlılığını azaltmayı hedefliyor. Ancak bu düzenleme, AB&#x27;nin en büyük ticaret ortaklarından biri olan Türkiye açısından da önemli sonuçlar doğurabilir.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 21 Aralık 2026, 03:33</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmzx99xk0q3no?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GÜMRÜK</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="beyrut limanı patlaması soruşturmasında eski ordu komutanı dahil 10 kişi hakkında tutuklama kararı lübnan&#x27;da 2020&#x27;de beyrut limanı&#x27;nda meydana gelen patlamaya ilişkin soruşturmayı yürüten yargıç tarık bitar, eski ordu komutanı general jean kahveci ile eski üst düzey askeri ve güvenlik yetkililerin de aralarında bulunduğu 10 kişi hakkında tutuklama emri verdi. gümrük trt haber" data-category="gümrük">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GÜMRÜK</span>
+            <span class="source source-inline">TRT Haber · 21 Aralık 2026, 14:57</span>
+        </div>
+        <h3>Beyrut Limanı patlaması soruşturmasında eski Ordu Komutanı dahil 10 kişi hakkında tutuklama kararı</h3>
+        <p>Lübnan&#x27;da 2020&#x27;de Beyrut Limanı&#x27;nda meydana gelen patlamaya ilişkin soruşturmayı yürüten Yargıç Tarık Bitar, eski Ordu Komutanı General Jean Kahveci ile eski üst düzey askeri ve güvenlik yetkililerin de aralarında bulunduğu 10 kişi hakkında tutuklama emri verdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 21 Aralık 2026, 14:57</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/beyrut-limani-patlamasi-sorusturmasinda-eski-ordu-komutani-dahil-10-kisi-hakkinda-tutuklama-karari-967339.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="siber suçlarla mücadele kapsamında 15 ilde düzenlenen operasyonlarda yakalanan 196 şüpheli tutuklandı i̇çişleri bakanlığı, siber suçlarla mücadele kapsamında 15 ilde düzenlenen operasyonlarda yakalanan 249 şüpheliden 196&#x27;sının tutuklandığını bildirdi. teknoloji anadolu ajansı" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">Anadolu Ajansı · 21 Aralık 2026, 13:12</span>
+        </div>
+        <h3>Siber suçlarla mücadele kapsamında 15 ilde düzenlenen operasyonlarda yakalanan 196 şüpheli tutuklandı</h3>
+        <p>İçişleri Bakanlığı, siber suçlarla mücadele kapsamında 15 ilde düzenlenen operasyonlarda yakalanan 249 şüpheliden 196&#x27;sının tutuklandığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 21 Aralık 2026, 13:12</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/siber-suclarla-mucadele-kapsaminda-15-ilde-duzenlenen-operasyonlarda-yakalanan-196-supheli-tutuklandi/4165816" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
