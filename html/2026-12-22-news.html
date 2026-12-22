@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">22 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">22 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 30</span><span class="stat-item"><strong>ekonomi</strong> 3</span><span class="stat-item"><strong>dünya</strong> 11</span><span class="stat-item"><strong>genel</strong> 14</span><span class="stat-item"><strong>teknoloji</strong> 2</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">EKONOMI</span>
+        </div>
+        <h3>Bakan Şimşek: 2027&#x27;de dezenflasyon hızlanacak, finansal koşullar daha destekleyici hale gelecek</h3>
+        <p>Hazine ve Maliye Bakanı Mehmet Şimşek 2027 beklentilerine ilişkin, &quot;Türkiye için öncelikle şunu söyleyeyim, dezenflasyon hızlanacak. Bununla birlikte finansal koşullar daha destekleyici hale gelecek&quot; diye konuştu.</p>
+        <div class="card-footer">
+            <span class="source">TRT Haber · 22 Aralık 2026, 14:32</span>
+            <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/bakan-simsek-2027de-dezenflasyon-hizlanacak-finansal-kosullar-daha-destekleyici-hale-gelecek-967482.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">TRT Haber · 22 Aralık 2026, 14:11</span>
+            </div>
+            <h3>Bakan Kacır: &#x27;Made in Türkiye&#x27;yi kapsamayan &#x27;Made in Europe&#x27; eksik kalır</h3>
+            <p>Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, &quot;&#x27;Made in Türkiye&#x27;yi kapsamayan &#x27;Made in Europe&#x27; eksik kalır. Biz otomotivde, makinede, beyaz eşyada başardığımız işbirliğini elektrikli araçlarda, batarya teknolojilerinde, yarı iletkenlerde ve yeni nesil enerji teknolojilerinde de sürdürmeye, birlikte üretmeye, büyümeye, kazanmaya hazırız&quot; dedi.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir-967478.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">BBC Türkçe · 22 Aralık 2026, 11:28</span>
+            </div>
+            <h3>Nvidia skandalından sonra ABD Kongresi&#x27;nden yapay zeka çipleri ihracatına kısıtlama</h3>
+            <p>ABD Kongresi, Amerikan yapımı yapay zekâ çiplerini kullanan ekipmanlar üreten ülkelere yönelik ihracat denetimleri getiren ve şirketlere, kısıtlamalara tabi ülkelere kaçakçılığı önlemek amacıyla yarı iletkenlerin takibini zorunlu kılan bir yasa tasarısını kabul etti.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cvrll8k99yz4o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">TRT Haber · 22 Aralık 2026, 14:24</span>
+            </div>
+            <h3>Almanya Başbakanı Merz, AfDnin geri göç planlarını etnik temizlik olarak nitelendirdi</h3>
+            <p>Almanya Başbakanı Friedrich Merz, sağ popülist Almanya için Alternatif (AfD) partisinin &quot;geri göç (remigration)&quot; planlarına işaret ederek, yabancıları kökenlerine ve ten rengine göre sınır dışı etmenin etnik temizlikten başka bir şey olmadığını söyledi.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/dunya/almanya-basbakani-merz-afdnin-geri-goc-planlarini-etnik-temizlik-olarak-nitelendirdi-967480.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">Anadolu Ajansı · 22 Aralık 2026, 14:12</span>
+            </div>
+            <h3>Konya&#x27;da kısmen çöken binadan çıkarılan depremzedenin aklı enkaz altındaki eşinde</h3>
+            <p>Kahramanmaraş merkezli 6 Şubat 2023&#x27;teki depremlerde evi hasar gördüğü için Konya&#x27;ya yerleşen 51 yaşındaki Lütfi Nur, oturduğu binanın kısmen çökmesi sonucu enkazdan kurtarılmasının ardından eşinden gelecek iyi haberi bekliyor.</p>
+            <a class="read-link" href="https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-binadan-cikarilan-depremzedenin-akli-enkaz-altindaki-esinde/4167209" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">3 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="bakan şimşek: 2027&#x27;de dezenflasyon hızlanacak, finansal koşullar daha destekleyici hale gelecek hazine ve maliye bakanı mehmet şimşek 2027 beklentilerine ilişkin, &quot;türkiye için öncelikle şunu söyleyeyim, dezenflasyon hızlanacak. bununla birlikte finansal koşullar daha destekleyici hale gelecek&quot; diye konuştu. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 22 Aralık 2026, 14:32</span>
+        </div>
+        <h3>Bakan Şimşek: 2027&#x27;de dezenflasyon hızlanacak, finansal koşullar daha destekleyici hale gelecek</h3>
+        <p>Hazine ve Maliye Bakanı Mehmet Şimşek 2027 beklentilerine ilişkin, &quot;Türkiye için öncelikle şunu söyleyeyim, dezenflasyon hızlanacak. Bununla birlikte finansal koşullar daha destekleyici hale gelecek&quot; diye konuştu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 22 Aralık 2026, 14:32</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/bakan-simsek-2027de-dezenflasyon-hizlanacak-finansal-kosullar-daha-destekleyici-hale-gelecek-967482.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan kacır: &#x27;made in türkiye&#x27;yi kapsamayan &#x27;made in europe&#x27; eksik kalır sanayi ve teknoloji bakanı mehmet fatih kacır, &quot;&#x27;made in türkiye&#x27;yi kapsamayan &#x27;made in europe&#x27; eksik kalır. biz otomotivde, makinede, beyaz eşyada başardığımız işbirliğini elektrikli araçlarda, batarya teknolojilerinde, yarı iletkenlerde ve yeni nesil enerji teknolojilerinde de sürdürmeye, birlikte üretmeye, büyümeye, kazanmaya hazırız&quot; dedi. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 22 Aralık 2026, 14:11</span>
+        </div>
+        <h3>Bakan Kacır: &#x27;Made in Türkiye&#x27;yi kapsamayan &#x27;Made in Europe&#x27; eksik kalır</h3>
+        <p>Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, &quot;&#x27;Made in Türkiye&#x27;yi kapsamayan &#x27;Made in Europe&#x27; eksik kalır. Biz otomotivde, makinede, beyaz eşyada başardığımız işbirliğini elektrikli araçlarda, batarya teknolojilerinde, yarı iletkenlerde ve yeni nesil enerji teknolojilerinde de sürdürmeye, birlikte üretmeye, büyümeye, kazanmaya hazırız&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 22 Aralık 2026, 14:11</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir-967478.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="nvidia skandalından sonra abd kongresi&#x27;nden yapay zeka çipleri ihracatına kısıtlama abd kongresi, amerikan yapımı yapay zekâ çiplerini kullanan ekipmanlar üreten ülkelere yönelik ihracat denetimleri getiren ve şirketlere, kısıtlamalara tabi ülkelere kaçakçılığı önlemek amacıyla yarı iletkenlerin takibini zorunlu kılan bir yasa tasarısını kabul etti. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 22 Aralık 2026, 11:28</span>
+        </div>
+        <h3>Nvidia skandalından sonra ABD Kongresi&#x27;nden yapay zeka çipleri ihracatına kısıtlama</h3>
+        <p>ABD Kongresi, Amerikan yapımı yapay zekâ çiplerini kullanan ekipmanlar üreten ülkelere yönelik ihracat denetimleri getiren ve şirketlere, kısıtlamalara tabi ülkelere kaçakçılığı önlemek amacıyla yarı iletkenlerin takibini zorunlu kılan bir yasa tasarısını kabul etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 22 Aralık 2026, 11:28</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cvrll8k99yz4o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">11 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="almanya başbakanı merz, afdnin geri göç planlarını etnik temizlik olarak nitelendirdi almanya başbakanı friedrich merz, sağ popülist almanya için alternatif (afd) partisinin &quot;geri göç (remigration)&quot; planlarına işaret ederek, yabancıları kökenlerine ve ten rengine göre sınır dışı etmenin etnik temizlikten başka bir şey olmadığını söyledi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 22 Aralık 2026, 14:24</span>
+        </div>
+        <h3>Almanya Başbakanı Merz, AfDnin geri göç planlarını etnik temizlik olarak nitelendirdi</h3>
+        <p>Almanya Başbakanı Friedrich Merz, sağ popülist Almanya için Alternatif (AfD) partisinin &quot;geri göç (remigration)&quot; planlarına işaret ederek, yabancıları kökenlerine ve ten rengine göre sınır dışı etmenin etnik temizlikten başka bir şey olmadığını söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 22 Aralık 2026, 14:24</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/almanya-basbakani-merz-afdnin-geri-goc-planlarini-etnik-temizlik-olarak-nitelendirdi-967480.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="konya&#x27;da kısmen çöken binadan çıkarılan depremzedenin aklı enkaz altındaki eşinde kahramanmaraş merkezli 6 şubat 2023&#x27;teki depremlerde evi hasar gördüğü için konya&#x27;ya yerleşen 51 yaşındaki lütfi nur, oturduğu binanın kısmen çökmesi sonucu enkazdan kurtarılmasının ardından eşinden gelecek iyi haberi bekliyor. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 22 Aralık 2026, 14:12</span>
+        </div>
+        <h3>Konya&#x27;da kısmen çöken binadan çıkarılan depremzedenin aklı enkaz altındaki eşinde</h3>
+        <p>Kahramanmaraş merkezli 6 Şubat 2023&#x27;teki depremlerde evi hasar gördüğü için Konya&#x27;ya yerleşen 51 yaşındaki Lütfi Nur, oturduğu binanın kısmen çökmesi sonucu enkazdan kurtarılmasının ardından eşinden gelecek iyi haberi bekliyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 22 Aralık 2026, 14:12</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-binadan-cikarilan-depremzedenin-akli-enkaz-altindaki-esinde/4167209" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇bb davası: mütalaada neler var, i̇mamoğlu ne tepki verdi? i̇stanbul büyükşehir belediyesi&#x27;nde (i̇bb) yolsuzluk iddiasıyla açılan ve ekrem i̇mamoğlu dahil 400&#x27;ü aşkın sanığın yargılandığı davada savcılık, esas hakkındaki mütalaasını mahkemeye sundu. hakkında &quot;çıkar amaçlı suç örgütü lideri&quot; suçlaması yöneltilen i̇mamoğlu, mütalaa için &quot;yok hükmündedir&quot; dedi. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 22 Aralık 2026, 14:38</span>
+        </div>
+        <h3>İBB davası: Mütalaada neler var, İmamoğlu ne tepki verdi?</h3>
+        <p>İstanbul Büyükşehir Belediyesi&#x27;nde (İBB) yolsuzluk iddiasıyla açılan ve Ekrem İmamoğlu dahil 400&#x27;ü aşkın sanığın yargılandığı davada savcılık, esas hakkındaki mütalaasını mahkemeye sundu. Hakkında &quot;çıkar amaçlı suç örgütü lideri&quot; suçlaması yöneltilen İmamoğlu, mütalaa için &quot;yok hükmündedir&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 22 Aralık 2026, 14:38</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6kggwqnevdko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="trump - eisenkot görüşmesinden neler bekleniyor? abd başkanı donald trump, i̇srail&#x27;in yeni başbakanı gadi eisenkot&#x27;u salı günü mar-a-lago&#x27;daki malikanesinde ağırlayacak. i̇ki liderin ilk yüz yüze görüşmesi, i̇ran, gazze, suriye ve lübnan politikalarında belirleyici olabilir. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 22 Aralık 2026, 11:53</span>
+        </div>
+        <h3>Trump - Eisenkot görüşmesinden neler bekleniyor?</h3>
+        <p>ABD Başkanı Donald Trump, İsrail&#x27;in yeni başbakanı Gadi Eisenkot&#x27;u salı günü Mar-a-Lago&#x27;daki malikanesinde ağırlayacak. İki liderin ilk yüz yüze görüşmesi, İran, Gazze, Suriye ve Lübnan politikalarında belirleyici olabilir.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 22 Aralık 2026, 11:53</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c91448ngz354o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇ran&#x27;dan enerji tasarrufu için aralık ayında üçüncü kez kapanma kararı i̇ran yönetimi, aralık ayında üçüncü kez enerji tasarrufu amacıyla ulusal ölçekte kapanmaya gitti. tahran yönetimi 9 ve 12 aralık tarihlerinde de ülke genelinde kamu kurumlarının kapatılması kararı almıştı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 22 Aralık 2026, 09:40</span>
+        </div>
+        <h3>İran&#x27;dan enerji tasarrufu için Aralık ayında üçüncü kez kapanma kararı</h3>
+        <p>İran yönetimi, Aralık ayında üçüncü kez enerji tasarrufu amacıyla ulusal ölçekte kapanmaya gitti. Tahran yönetimi 9 ve 12 Aralık tarihlerinde de ülke genelinde kamu kurumlarının kapatılması kararı almıştı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 22 Aralık 2026, 09:40</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cq39g23wmkejo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇srail&#x27;in yıktığı gazze&#x27;de enkazdaki metalleri avrupa&#x27;ya sattığı şüphesiyle uluslararası soruşturma talebi gazze&#x27;deki hükümetin medya ofisi müdürü i̇smail es-sevabite, i̇srail&#x27;in gazze şeridi&#x27;nde yıkılan bina ve tesislerin enkazına el koyduğu, buradan çıkardığı metalleri satılmak üzere avrupa ülkelerine gönderdiği şüphesine ilişkin &quot;bağımsız ve acil uluslararası soruşturma&quot; açılmasını istedi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 22 Aralık 2026, 14:46</span>
+        </div>
+        <h3>İsrail&#x27;in yıktığı Gazze&#x27;de enkazdaki metalleri Avrupa&#x27;ya sattığı şüphesiyle uluslararası soruşturma talebi</h3>
+        <p>Gazze&#x27;deki hükümetin Medya Ofisi Müdürü İsmail es-Sevabite, İsrail&#x27;in Gazze Şeridi&#x27;nde yıkılan bina ve tesislerin enkazına el koyduğu, buradan çıkardığı metalleri satılmak üzere Avrupa ülkelerine gönderdiği şüphesine ilişkin &quot;bağımsız ve acil uluslararası soruşturma&quot; açılmasını istedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 22 Aralık 2026, 14:46</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/israilin-yiktigi-gazzede-enkazdaki-metalleri-avrupaya-sattigi-suphesiyle-uluslararasi-sorusturma-talebi-967484.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kirli hava özellikle çocuklar ve yaşlılar için tehdit oluşturuyor prof. dr. lokman hakan tecer, hava kirliliğinin yoğun olduğu saatlerde özellikle çocukların, yaşlıların ve solunum rahatsızlığı bulunan kişilerin dışarıda geçirdikleri süreyi azaltmaları gerektiğini söyledi. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 22 Aralık 2026, 14:06</span>
+        </div>
+        <h3>Kirli hava özellikle çocuklar ve yaşlılar için tehdit oluşturuyor</h3>
+        <p>Prof. Dr. Lokman Hakan Tecer, hava kirliliğinin yoğun olduğu saatlerde özellikle çocukların, yaşlıların ve solunum rahatsızlığı bulunan kişilerin dışarıda geçirdikleri süreyi azaltmaları gerektiğini söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 22 Aralık 2026, 14:06</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/kirli-hava-ozellikle-cocuklar-ve-yaslilar-icin-tehdit-olusturuyor/4167203" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan uraloğlu: antalya&#x27;da açılışı yapılan kavşaklarla 1 milyar 880 milyon lira tasarruf edeceğiz ulaştırma ve altyapı bakanı abdulkadir uraloğlu, &quot;üç kavşağımız sayesinde zamandan 1 milyar 678 milyon lira, akaryakıttan 202 milyon lira olmak üzere toplam 1 milyar 880 milyon lira tasarruf edeceğiz.&quot; dedi. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 22 Aralık 2026, 14:01</span>
+        </div>
+        <h3>Bakan Uraloğlu: Antalya&#x27;da açılışı yapılan kavşaklarla 1 milyar 880 milyon lira tasarruf edeceğiz</h3>
+        <p>Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, &quot;Üç kavşağımız sayesinde zamandan 1 milyar 678 milyon lira, akaryakıttan 202 milyon lira olmak üzere toplam 1 milyar 880 milyon lira tasarruf edeceğiz.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 22 Aralık 2026, 14:01</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bakan-uraloglu-antalyada-acilisi-yapilan-kavsaklarla-1-milyar-880-milyon-lira-tasarruf-edecegiz/4167196" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="asgari ücret tespit komisyonu&#x27;nun üçüncü toplantısı bugün yapılacak asgari ücret tespit komisyonu 2027 yılında geçerli olacak yeni asgari ücreti belirlemek için üçüncü toplantı bugün 16.30&#x27;da yapılacak. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 22 Aralık 2026, 14:32</span>
+        </div>
+        <h3>Asgari Ücret Tespit Komisyonu&#x27;nun üçüncü toplantısı bugün yapılacak</h3>
+        <p>Asgari Ücret Tespit Komisyonu 2027 yılında geçerli olacak yeni asgari ücreti belirlemek için üçüncü toplantı bugün 16.30&#x27;da yapılacak.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 22 Aralık 2026, 14:32</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqlykj3lmlv2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="grönland başbakanı: abd tarafından kaçırılma ihtimaline karşı hazırlık yapıldı jens-frederik nielsen, abd’nin venezuela liderini yakalamasının benzer bir operasyon endişelerini artırdığını ve bir planın devreye sokulduğunu söylüyor. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 21 Aralık 2026, 21:50</span>
+        </div>
+        <h3>Grönland Başbakanı: ABD tarafından kaçırılma ihtimaline karşı hazırlık yapıldı</h3>
+        <p>Jens-Frederik Nielsen, ABD’nin Venezuela liderini yakalamasının benzer bir operasyon endişelerini artırdığını ve bir planın devreye sokulduğunu söylüyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 21 Aralık 2026, 21:50</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqrmmwyz92kjo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tbmm başkanı kurtulmuş: yeni, sivil, demokrat, katılımcı bir anayasayı yapmak için kolları sıvamak zorundayız türkiye büyük millet meclisi başkanı numan kurtulmuş, &quot;diyoruz ki yeni, sivil, demokrat, katılımcı bir anayasayı yapmak için kolları sıvamak zorundayız. &quot; dedi. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 22 Aralık 2026, 14:59</span>
+        </div>
+        <h3>TBMM Başkanı Kurtulmuş: Yeni, sivil, demokrat, katılımcı bir anayasayı yapmak için kolları sıvamak zorundayız</h3>
+        <p>Türkiye Büyük Millet Meclisi Başkanı Numan Kurtulmuş, &quot;Diyoruz ki yeni, sivil, demokrat, katılımcı bir anayasayı yapmak için kolları sıvamak zorundayız. &quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 22 Aralık 2026, 14:59</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-yeni-sivil-demokrat-katilimci-bir-anayasayi-yapmak-icin-kollari-sivamak-zorundayiz/4167273" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">14 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="i̇srail genelkurmay başkanı: savaş henüz sona ermedi i̇srail genelkurmay başkanı eyal zamir, i̇ran&#x27;a yönelik askeri saldırıların yeniden başlatılması tartışmaları sürerken, &quot;savaşın hala sona ermediğini ve tüm cephelerde çatışmaların sürdüğünü&quot; söyledi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 22 Aralık 2026, 13:55</span>
+        </div>
+        <h3>İsrail Genelkurmay Başkanı: Savaş henüz sona ermedi</h3>
+        <p>İsrail Genelkurmay Başkanı Eyal Zamir, İran&#x27;a yönelik askeri saldırıların yeniden başlatılması tartışmaları sürerken, &quot;savaşın hala sona ermediğini ve tüm cephelerde çatışmaların sürdüğünü&quot; söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 22 Aralık 2026, 13:55</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/israil-genelkurmay-baskani-savas-henuz-sona-ermedi-967477.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="türkiye, gazzeli 9 aylık emel&#x27;e umut oldu kafatasında sıvı birikmesi nedeniyle tedavi edilmek üzere türkiye&#x27;ye getirilen 9 aylık gazzeli emel ebu arar, başakşehir çam ve sakura şehir hastanesi&#x27;nde ameliyat edildi. doç. dr. serdar onur aydın, ameliyatın başarıyla tamamlandığını aktararak &quot;takipleri sürecek. santim santim zaman içerisinde büyüdüğü gibi kafasının küçülmesini bekliyoruz&quot; dedi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 22 Aralık 2026, 14:54</span>
+        </div>
+        <h3>Türkiye, Gazzeli 9 aylık Emel&#x27;e umut oldu</h3>
+        <p>Kafatasında sıvı birikmesi nedeniyle tedavi edilmek üzere Türkiye&#x27;ye getirilen 9 aylık Gazzeli Emel Ebu Arar, Başakşehir Çam ve Sakura Şehir Hastanesi&#x27;nde ameliyat edildi. Doç. Dr. Serdar Onur Aydın, ameliyatın başarıyla tamamlandığını aktararak &quot;Takipleri sürecek. Santim santim zaman içerisinde büyüdüğü gibi kafasının küçülmesini bekliyoruz&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 22 Aralık 2026, 14:54</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/saglik/turkiye-gazzeli-9-aylik-emele-umut-oldu-967485.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇mamoğlu davasının mütalaasında i̇stanbul senin ve i̇bb hanem uygulamalarıyla seçmenin profillendiği belirtildi i̇mamoğlu davasının mütalaasında, &quot;i̇stanbul senin&quot; ve &quot;i̇bb hanem&quot; uygulamalarının seçmen davranışlarının profillenmesi ve siyasi tercihlerin belirlenmesi amacıyla oluşturulduğu, milyonlarca vatandaşın kişisel verilerinin hukuka aykırı şekilde ele geçirilerek işlendiği, yurt dışına aktarıldığı ve üçüncü kişilerle paylaşıldığı belirtildi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 22 Aralık 2026, 14:41</span>
+        </div>
+        <h3>İmamoğlu davasının mütalaasında İstanbul Senin ve İBB Hanem uygulamalarıyla seçmenin profillendiği belirtildi</h3>
+        <p>İmamoğlu davasının mütalaasında, &quot;İstanbul Senin&quot; ve &quot;İBB Hanem&quot; uygulamalarının seçmen davranışlarının profillenmesi ve siyasi tercihlerin belirlenmesi amacıyla oluşturulduğu, milyonlarca vatandaşın kişisel verilerinin hukuka aykırı şekilde ele geçirilerek işlendiği, yurt dışına aktarıldığı ve üçüncü kişilerle paylaşıldığı belirtildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 22 Aralık 2026, 14:41</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/imamoglu-davasinin-mutalaasinda-istanbul-senin-ve-ibb-hanem-uygulamalariyla-secmenin-profillendigi-belirtildi-967483.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bm: yeni i̇srail hükümeti gazze&#x27;ye insani yardım girişlerinde somut bir değişim getirmedi birleşmiş milletler (bm) orta doğu barış süreci özel koordinatörü vekili ramiz alakbarov, i̇srail&#x27;de gadi eisenkot liderliğindeki yeni hükümetin gazze&#x27;ye insani yardımların girişlerinde somut bir değişiklik yapmadığını söyledi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 22 Aralık 2026, 14:27</span>
+        </div>
+        <h3>BM: Yeni İsrail hükümeti Gazze&#x27;ye insani yardım girişlerinde somut bir değişim getirmedi</h3>
+        <p>Birleşmiş Milletler (BM) Orta Doğu Barış Süreci Özel Koordinatörü Vekili Ramiz Alakbarov, İsrail&#x27;de Gadi Eisenkot liderliğindeki yeni hükümetin Gazze&#x27;ye insani yardımların girişlerinde somut bir değişiklik yapmadığını söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 22 Aralık 2026, 14:27</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/bm-yeni-israil-hukumeti-gazzeye-insani-yardim-girislerinde-somut-bir-degisim-getirmedi-967481.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="gaziantep&#x27;te ofiste çıkan yangında 3 kişi hayatını kaybetti gaziantep&#x27;in şahinbey ilçesindeki bir ofiste çıkan yangında dumandan etkilenen 3 kişi hayatını kaybetti. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 22 Aralık 2026, 15:16</span>
+        </div>
+        <h3>Gaziantep&#x27;te ofiste çıkan yangında 3 kişi hayatını kaybetti</h3>
+        <p>Gaziantep&#x27;in Şahinbey ilçesindeki bir ofiste çıkan yangında dumandan etkilenen 3 kişi hayatını kaybetti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 22 Aralık 2026, 15:16</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/gaziantepte-ofiste-cikan-yanginda-3-kisi-hayatini-kaybetti/4167303" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="&quot;i̇mamoğlu çıkar amaçlı suç örgütü&quot; davasının mütalaasında uygulamalara seçmenin profillendiği belirtildi mütalaada, &quot;i̇stanbul senin&quot; ve &quot;i̇bb hanem&quot; uygulamalarının seçmen davranışlarının profillenmesi amacıyla oluşturulduğu, vatandaşın kişisel verilerinin hukuka aykırı şekilde ele geçirilerek üçüncü kişilerle paylaşıldığı belirtildi genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 22 Aralık 2026, 14:24</span>
+        </div>
+        <h3>&quot;İmamoğlu çıkar amaçlı suç örgütü&quot; davasının mütalaasında uygulamalara seçmenin profillendiği belirtildi</h3>
+        <p>Mütalaada, &quot;İstanbul Senin&quot; ve &quot;İBB Hanem&quot; uygulamalarının seçmen davranışlarının profillenmesi amacıyla oluşturulduğu, vatandaşın kişisel verilerinin hukuka aykırı şekilde ele geçirilerek üçüncü kişilerle paylaşıldığı belirtildi</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 22 Aralık 2026, 14:24</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-uygulamalara-secmenin-profillendigi-belirtildi/4167232" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="msb, sarıkamış şehitlerini andı milli savunma bakanlığı (msb), sarıkamış harekatı&#x27;nın 112. yılında şehitleri andı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 22 Aralık 2026, 13:56</span>
+        </div>
+        <h3>MSB, Sarıkamış şehitlerini andı</h3>
+        <p>Milli Savunma Bakanlığı (MSB), Sarıkamış Harekatı&#x27;nın 112. yılında şehitleri andı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 22 Aralık 2026, 13:56</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/msb-sarikamis-sehitlerini-andi/4167184" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="konya&#x27;da güçlendirme çalışması yapılan binadaki çökmede can kaybı 2&#x27;ye çıktı konya&#x27;da altı katlı binadaki çökme sonucu toplam 11 kişi enkazdan çıkarılırken, aranan bir kişinin daha cenazesine ulaşılmasıyla can kaybı ikiye çıktı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 22 Aralık 2026, 14:54</span>
+        </div>
+        <h3>Konya&#x27;da güçlendirme çalışması yapılan binadaki çökmede can kaybı 2&#x27;ye çıktı</h3>
+        <p>Konya&#x27;da altı katlı binadaki çökme sonucu toplam 11 kişi enkazdan çıkarılırken, aranan bir kişinin daha cenazesine ulaşılmasıyla can kaybı ikiye çıktı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 22 Aralık 2026, 14:54</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqd00518dprjo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="&#x27;bir nesli travmaya uğratmak istiyorlar&#x27;: i̇ranlılar artan işkence ve idamları anlatıyor i̇nsan hakları örgütleri, i̇ran&#x27;da siyasi tutukluların onlarca yıldır görülmemiş bir hızla idam edildiğini söylüyor. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 22 Aralık 2026, 13:37</span>
+        </div>
+        <h3>&#x27;Bir nesli travmaya uğratmak istiyorlar&#x27;: İranlılar artan işkence ve idamları anlatıyor</h3>
+        <p>İnsan hakları örgütleri, İran&#x27;da siyasi tutukluların onlarca yıldır görülmemiş bir hızla idam edildiğini söylüyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 22 Aralık 2026, 13:37</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cw244peg83l7o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cem küçük ve tahir sarıkaya serbest bırakıldı i̇stanbul cumhuriyet başsavcılığı tarafından yürütülen soruşturma kapsamında tutuklanan tv yorumcusu cem küçük tahliye edildi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 22 Aralık 2026, 12:32</span>
+        </div>
+        <h3>Cem Küçük ve Tahir Sarıkaya serbest bırakıldı</h3>
+        <p>İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen soruşturma kapsamında tutuklanan TV yorumcusu Cem Küçük tahliye edildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 22 Aralık 2026, 12:32</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cwyqe433j9no?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kartlı ödemelerin tutarı kasımda 3 trilyon lirayı aştı kredi kartları, banka kartları ve ön ödemeli kartlarla kasım ayında yapılan ödemelerin toplam tutarı, geçen yılın aynı ayına göre yüzde 34 artarak 3 trilyon 27,7 milyar liraya ulaştı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 22 Aralık 2026, 14:17</span>
+        </div>
+        <h3>Kartlı ödemelerin tutarı kasımda 3 trilyon lirayı aştı</h3>
+        <p>Kredi kartları, banka kartları ve ön ödemeli kartlarla kasım ayında yapılan ödemelerin toplam tutarı, geçen yılın aynı ayına göre yüzde 34 artarak 3 trilyon 27,7 milyar liraya ulaştı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 22 Aralık 2026, 14:17</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/kartli-odemelerin-tutari-kasimda-3-trilyon-lirayi-asti-967479.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="sapanca gölü&#x27;nde su samurları görüntülendi sapanca gölü&#x27;nün sakinlerinden su samurları doğal yaşam alanında kayda alındı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 22 Aralık 2026, 11:42</span>
+        </div>
+        <h3>Sapanca Gölü&#x27;nde su samurları görüntülendi</h3>
+        <p>Sapanca Gölü&#x27;nün sakinlerinden su samurları doğal yaşam alanında kayda alındı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 22 Aralık 2026, 11:42</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/sapanca-golunde-su-samurlari-goruntulendi/4166983" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bağcılar&#x27;da göztepe millet bahçesi hizmete açıldı bağcılar belediyesi tarafından 13 bin metrekarelik alanda inşa edilen göztepe millet bahçesi hizmete açıldı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 22 Aralık 2026, 11:34</span>
+        </div>
+        <h3>Bağcılar&#x27;da Göztepe Millet Bahçesi hizmete açıldı</h3>
+        <p>Bağcılar Belediyesi tarafından 13 bin metrekarelik alanda inşa edilen Göztepe Millet Bahçesi hizmete açıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 22 Aralık 2026, 11:34</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bagcilarda-goztepe-millet-bahcesi-hizmete-acildi/4166970" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ak parti sözcüsü çelik, suudi arabistan ve yemen&#x27;e yönelik saldırıları kınadı ak parti genel başkan yardımcısı ve parti sözcüsü ömer çelik, suudi arabistan ve yemen&#x27;i hedef alan saldırıları kınadı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 22 Aralık 2026, 14:00</span>
+        </div>
+        <h3>AK Parti Sözcüsü Çelik, Suudi Arabistan ve Yemen&#x27;e yönelik saldırıları kınadı</h3>
+        <p>AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, Suudi Arabistan ve Yemen&#x27;i hedef alan saldırıları kınadı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 22 Aralık 2026, 14:00</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celik-suudi-arabistan-ve-yemene-yonelik-saldirilari-kinadi/4167193" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">2 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="kanada neden vatandaşlarından nakit para bulundurmalarını istiyor? kanada&#x27;da devlet yetkilileri, finans kuruluşlarına yönelik yapay zeka destekli siber saldırı endişesinin artması üzerine sisteme güveni artırıcı açıklamalar yapmaya devam ediyor. teknoloji bbc türkçe" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">BBC Türkçe · 22 Aralık 2026, 09:57</span>
+        </div>
+        <h3>Kanada neden vatandaşlarından nakit para bulundurmalarını istiyor?</h3>
+        <p>Kanada&#x27;da devlet yetkilileri, finans kuruluşlarına yönelik yapay zeka destekli siber saldırı endişesinin artması üzerine sisteme güveni artırıcı açıklamalar yapmaya devam ediyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 22 Aralık 2026, 09:57</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cm4ggd2vd4d9o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="belçika&#x27;daki siber saldırı dalgasında bu kez eğitim teknolojileri şirketi signpost hedef alındı belçika&#x27;da son günlerde çok sayıda şirketi hedef alan siber saldırılara bir yenisi eklenirken, eğitim alanında bilişim hizmetleri sunan signpost da saldırıya uğradı. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 22 Aralık 2026, 15:10</span>
+        </div>
+        <h3>Belçika&#x27;daki siber saldırı dalgasında bu kez eğitim teknolojileri şirketi Signpost hedef alındı</h3>
+        <p>Belçika&#x27;da son günlerde çok sayıda şirketi hedef alan siber saldırılara bir yenisi eklenirken, eğitim alanında bilişim hizmetleri sunan Signpost da saldırıya uğradı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 22 Aralık 2026, 15:10</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/belcikadaki-siber-saldiri-dalgasinda-bu-kez-egitim-teknolojileri-sirketi-signpost-hedef-alindi-967486.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
