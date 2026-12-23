@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">23 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">23 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 30</span><span class="stat-item"><strong>ekonomi</strong> 1</span><span class="stat-item"><strong>dünya</strong> 8</span><span class="stat-item"><strong>genel</strong> 20</span><span class="stat-item"><strong>teknoloji</strong> 1</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">EKONOMI</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan: Türkiye, barışın mücadelesini veriyor</h3>
+        <p>Cumhurbaşkanı Erdoğan, &quot;Türkiye ekonomisi sapasağlam ayakta. Türkiye, barış ve istikrar adası olarak tüm kaos, çatışma, savaş ve soykırım çemberinde maruz kaldığı onca saldırıya karşın en güçlü, en etkin şekilde barışın mücadelesini veriyor.&quot; dedi.</p>
+        <div class="card-footer">
+            <span class="source">Anadolu Ajansı · 23 Aralık 2026, 11:24</span>
+            <a class="read-link" href="https://www.aa.com.tr/tr/gundem/-cumhurbaskani-erdogan-turkiye-barisin-mucadelesini-veriyor/4168172" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 23 Aralık 2026, 03:52</span>
+            </div>
+            <h3>CHP ile Yeni Parti arasında imza çuvalları tartışması</h3>
+            <p>CHP&#x27;nin teslim alınmasını istediği Ekrem İmamoğlu&#x27;nun cumhurbaşkanı adaylığı için toplanan imzaların bulunduğu çuvalları önce almaya karar veren Yeni Parti, iki parti arasında yapılan temasların ardından bu kararından vazgeçti</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cwn77ye1mk7lo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">TRT Haber · 23 Aralık 2026, 13:47</span>
+            </div>
+            <h3>ABD&#x27;de müzayedeye çıkarılan İznik çinileri ana vatanına dönüyor</h3>
+            <p>Kültür ve Turizm Bakanlığının kültür varlığı kaçakçılığıyla mücadele kapsamında yürüttüğü çalışmalar sonucunda, ABD’nin New York kentinde müzayedeye çıkarılan 16. yüzyıla ait 7 İznik çinisinin daha iadesi sağlandı.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/kultur-sanat/abdde-muzayedeye-cikarilan-iznik-cinileri-ana-vatanina-donuyor-967628.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">BBC Türkçe · 23 Aralık 2026, 13:17</span>
+            </div>
+            <h3>Adalet Bakanı Gürlek, Tayfun Kahraman&#x27;ın hukuki durumunu nasıl değerlendirdi?</h3>
+            <p>Adalet Bakanı Akın Gürlek, Gezi Parkı davası hükümlüsü şehir plancısı Tayfun Kahraman hakkında AYM&#x27;nin verdiği hak ihlali kararının gereğinin yerine getirildiğini savundu. Gürlek, &quot;Yerel mahkeme ihlal kararının gereğini yerine getirdi, gerekçesini yazdı; mahkemenin takdirine karışamıyoruz&quot; dedi.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/crlyy5j4lj86o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 23 Aralık 2026, 14:30</span>
+            </div>
+            <h3>&#x27;Casusluk&#x27; davası: Merdan Yanardağ&#x27;a ev hapsi, İmamoğlu, Özkan ve Gün için tutukluluğun devamı istendi</h3>
+            <p>Tutuklandıktan sonra görevden uzaklaştırılan İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu&#x27;nun &quot;siyasal casusluk&quot; suçlamasıyla yargılandığı davanın dördüncü duruşmasında savcı, gazeteci Merdan Yanardağ&#x27;ın ev hapsi şartıyla tahliyesini, İmamoğlu dahil üç sanığın tutukluluğunun devamını istedi.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c8r44xdk09eqo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="cumhurbaşkanı erdoğan: türkiye, barışın mücadelesini veriyor cumhurbaşkanı erdoğan, &quot;türkiye ekonomisi sapasağlam ayakta. türkiye, barış ve istikrar adası olarak tüm kaos, çatışma, savaş ve soykırım çemberinde maruz kaldığı onca saldırıya karşın en güçlü, en etkin şekilde barışın mücadelesini veriyor.&quot; dedi. ekonomi anadolu ajansı" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">Anadolu Ajansı · 23 Aralık 2026, 11:24</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan: Türkiye, barışın mücadelesini veriyor</h3>
+        <p>Cumhurbaşkanı Erdoğan, &quot;Türkiye ekonomisi sapasağlam ayakta. Türkiye, barış ve istikrar adası olarak tüm kaos, çatışma, savaş ve soykırım çemberinde maruz kaldığı onca saldırıya karşın en güçlü, en etkin şekilde barışın mücadelesini veriyor.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 23 Aralık 2026, 11:24</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/-cumhurbaskani-erdogan-turkiye-barisin-mucadelesini-veriyor/4168172" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">8 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="chp ile yeni parti arasında imza çuvalları tartışması chp&#x27;nin teslim alınmasını istediği ekrem i̇mamoğlu&#x27;nun cumhurbaşkanı adaylığı için toplanan imzaların bulunduğu çuvalları önce almaya karar veren yeni parti, iki parti arasında yapılan temasların ardından bu kararından vazgeçti dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 23 Aralık 2026, 03:52</span>
+        </div>
+        <h3>CHP ile Yeni Parti arasında imza çuvalları tartışması</h3>
+        <p>CHP&#x27;nin teslim alınmasını istediği Ekrem İmamoğlu&#x27;nun cumhurbaşkanı adaylığı için toplanan imzaların bulunduğu çuvalları önce almaya karar veren Yeni Parti, iki parti arasında yapılan temasların ardından bu kararından vazgeçti</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 23 Aralık 2026, 03:52</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cwn77ye1mk7lo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="abd&#x27;de müzayedeye çıkarılan i̇znik çinileri ana vatanına dönüyor kültür ve turizm bakanlığının kültür varlığı kaçakçılığıyla mücadele kapsamında yürüttüğü çalışmalar sonucunda, abd’nin new york kentinde müzayedeye çıkarılan 16. yüzyıla ait 7 i̇znik çinisinin daha iadesi sağlandı. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 23 Aralık 2026, 13:47</span>
+        </div>
+        <h3>ABD&#x27;de müzayedeye çıkarılan İznik çinileri ana vatanına dönüyor</h3>
+        <p>Kültür ve Turizm Bakanlığının kültür varlığı kaçakçılığıyla mücadele kapsamında yürüttüğü çalışmalar sonucunda, ABD’nin New York kentinde müzayedeye çıkarılan 16. yüzyıla ait 7 İznik çinisinin daha iadesi sağlandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 23 Aralık 2026, 13:47</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/kultur-sanat/abdde-muzayedeye-cikarilan-iznik-cinileri-ana-vatanina-donuyor-967628.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="&#x27;casusluk&#x27; davası: merdan yanardağ&#x27;a ev hapsi, i̇mamoğlu, özkan ve gün için tutukluluğun devamı istendi tutuklandıktan sonra görevden uzaklaştırılan i̇stanbul büyükşehir belediye başkanı ekrem i̇mamoğlu&#x27;nun &quot;siyasal casusluk&quot; suçlamasıyla yargılandığı davanın dördüncü duruşmasında savcı, gazeteci merdan yanardağ&#x27;ın ev hapsi şartıyla tahliyesini, i̇mamoğlu dahil üç sanığın tutukluluğunun devamını istedi. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 23 Aralık 2026, 14:30</span>
+        </div>
+        <h3>&#x27;Casusluk&#x27; davası: Merdan Yanardağ&#x27;a ev hapsi, İmamoğlu, Özkan ve Gün için tutukluluğun devamı istendi</h3>
+        <p>Tutuklandıktan sonra görevden uzaklaştırılan İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu&#x27;nun &quot;siyasal casusluk&quot; suçlamasıyla yargılandığı davanın dördüncü duruşmasında savcı, gazeteci Merdan Yanardağ&#x27;ın ev hapsi şartıyla tahliyesini, İmamoğlu dahil üç sanığın tutukluluğunun devamını istedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 23 Aralık 2026, 14:30</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c8r44xdk09eqo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="gazze, i̇ran, türkiye, suriye... trump-eisenkot görüşmesinde öne çıkan başlıklar abd başkanı donald trump, i̇srail&#x27;in yeni başbakanı gadi eisenkot ile yaptığı görüşmenin ardından, i̇ran&#x27;a yönelik yeni bir askeri operasyon için acil bir plan bulunmadığını söyledi. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 23 Aralık 2026, 14:24</span>
+        </div>
+        <h3>Gazze, İran, Türkiye, Suriye... Trump-Eisenkot görüşmesinde öne çıkan başlıklar</h3>
+        <p>ABD Başkanı Donald Trump, İsrail&#x27;in yeni Başbakanı Gadi Eisenkot ile yaptığı görüşmenin ardından, İran&#x27;a yönelik yeni bir askeri operasyon için acil bir plan bulunmadığını söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 23 Aralık 2026, 14:24</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c91448ngz354o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="yeni asgari ücret 36 bin 521 lira: tepkiler ne oldu? 2027 yılı için asgari ücret 36 bin 521 lira olarak belirlendi. bu bir önceki döneme göre yaklaşık %30 artış anlamına geliyor. türk-i̇ş &quot;açıklanan asgari ücretin işçilerin yaşadığı geçim sıkıntısını gidermekten ve insanca yaşam koşullarını sağlamaktan uzak&quot; olduğunu söyledi dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 23 Aralık 2026, 11:32</span>
+        </div>
+        <h3>Yeni asgari ücret 36 bin 521 lira: Tepkiler ne oldu?</h3>
+        <p>2027 yılı için asgari ücret 36 bin 521 lira olarak belirlendi. Bu bir önceki döneme göre yaklaşık %30 artış anlamına geliyor. TÜRK-İŞ &quot;açıklanan asgari ücretin işçilerin yaşadığı geçim sıkıntısını gidermekten ve insanca yaşam koşullarını sağlamaktan uzak&quot; olduğunu söyledi</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 23 Aralık 2026, 11:32</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqlykj3lmlv2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="clint eastwood: amerikan sinemasının devlerinden birine dönüşen &#x27;i̇simsiz adam&#x27; eastwood, western türünün yeniden yükselişine öncülük etti ve kamera arkasında da en az oyunculuktaki kadar başarılı olduğunu kanıtladı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 23 Aralık 2026, 12:12</span>
+        </div>
+        <h3>Clint Eastwood: Amerikan sinemasının devlerinden birine dönüşen &#x27;İsimsiz Adam&#x27;</h3>
+        <p>Eastwood, western türünün yeniden yükselişine öncülük etti ve kamera arkasında da en az oyunculuktaki kadar başarılı olduğunu kanıtladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 23 Aralık 2026, 12:12</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c3dxxr8v25e2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kaza mı, rusya&#x27;nın saldırısı mı? sırbistan&#x27;daki patlayıcı fabrikasında yaşanan faciaya ilişkin teoriler sırbistan&#x27;da en az 16 kişinin hayatını kaybettiği patlayıcı fabrikasındaki patlamanın nedeni araştırılırken, batı&#x27;da bazı çevreler olayın arkasında rusya&#x27;nın olabileceğini düşünüyor. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 23 Aralık 2026, 03:12</span>
+        </div>
+        <h3>Kaza mı, Rusya&#x27;nın saldırısı mı? Sırbistan&#x27;daki patlayıcı fabrikasında yaşanan faciaya ilişkin teoriler</h3>
+        <p>Sırbistan&#x27;da en az 16 kişinin hayatını kaybettiği patlayıcı fabrikasındaki patlamanın nedeni araştırılırken, Batı&#x27;da bazı çevreler olayın arkasında Rusya&#x27;nın olabileceğini düşünüyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 23 Aralık 2026, 03:12</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cwj0041gm7g3o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="nato genel sekreteri rutte: biz çok daha güçlüyüz ve putin bunu biliyor nato genel sekreteri mark rutte, nato’nun rusya’dan daha güçlü olduğunu ve bunu rusya devlet başkanı vladimir putin’in bildiğini söyledi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 23 Aralık 2026, 14:14</span>
+        </div>
+        <h3>NATO Genel Sekreteri Rutte: Biz çok daha güçlüyüz ve Putin bunu biliyor</h3>
+        <p>NATO Genel Sekreteri Mark Rutte, NATO’nun Rusya’dan daha güçlü olduğunu ve bunu Rusya Devlet Başkanı Vladimir Putin’in bildiğini söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 23 Aralık 2026, 14:14</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/nato-genel-sekreteri-rutte-biz-cok-daha-gucluyuz-ve-putin-bunu-biliyor-967629.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">20 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="adalet bakanı gürlek, tayfun kahraman&#x27;ın hukuki durumunu nasıl değerlendirdi? adalet bakanı akın gürlek, gezi parkı davası hükümlüsü şehir plancısı tayfun kahraman hakkında aym&#x27;nin verdiği hak ihlali kararının gereğinin yerine getirildiğini savundu. gürlek, &quot;yerel mahkeme ihlal kararının gereğini yerine getirdi, gerekçesini yazdı; mahkemenin takdirine karışamıyoruz&quot; dedi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 23 Aralık 2026, 13:17</span>
+        </div>
+        <h3>Adalet Bakanı Gürlek, Tayfun Kahraman&#x27;ın hukuki durumunu nasıl değerlendirdi?</h3>
+        <p>Adalet Bakanı Akın Gürlek, Gezi Parkı davası hükümlüsü şehir plancısı Tayfun Kahraman hakkında AYM&#x27;nin verdiği hak ihlali kararının gereğinin yerine getirildiğini savundu. Gürlek, &quot;Yerel mahkeme ihlal kararının gereğini yerine getirdi, gerekçesini yazdı; mahkemenin takdirine karışamıyoruz&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 23 Aralık 2026, 13:17</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/crlyy5j4lj86o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="öğretmenlik mesleği kariyer basamakları kılavuzu yayımlandı milli eğitim bakanlığınca (meb) hazırlanan &quot;2027 yılı öğretmenlik mesleği kariyer basamaklarında i̇lerlemeye i̇lişkin kılavuz&quot; yayımlandı. buna göre öğretmenlik ve başöğretmenlik eğitim programlarına başvurular 30 aralık&#x27;ta başlayacak. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 23 Aralık 2026, 14:48</span>
+        </div>
+        <h3>Öğretmenlik mesleği kariyer basamakları kılavuzu yayımlandı</h3>
+        <p>Milli Eğitim Bakanlığınca (MEB) hazırlanan &quot;2027 Yılı Öğretmenlik Mesleği Kariyer Basamaklarında İlerlemeye İlişkin Kılavuz&quot; yayımlandı. Buna göre öğretmenlik ve başöğretmenlik eğitim programlarına başvurular 30 Aralık&#x27;ta başlayacak.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 23 Aralık 2026, 14:48</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/egitim/ogretmenlik-meslegi-kariyer-basamaklari-kilavuzu-yayimlandi-967634.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="meb&#x27;in öğretmenlik mesleği kariyer basamaklarında ilerlemeye ilişkin kılavuzu yayımlandı milli eğitim bakanlığınca (meb) yayımlanan öğretmenlik mesleği kariyer basamaklarında ilerlemeye ilişkin kılavuza göre uzman öğretmenlik ve başöğretmenlik eğitim programlarına başvurular 30 aralık&#x27;ta başlayacak. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 23 Aralık 2026, 14:36</span>
+        </div>
+        <h3>MEB&#x27;in öğretmenlik mesleği kariyer basamaklarında ilerlemeye ilişkin kılavuzu yayımlandı</h3>
+        <p>Milli Eğitim Bakanlığınca (MEB) yayımlanan öğretmenlik mesleği kariyer basamaklarında ilerlemeye ilişkin kılavuza göre uzman öğretmenlik ve başöğretmenlik eğitim programlarına başvurular 30 Aralık&#x27;ta başlayacak.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 23 Aralık 2026, 14:36</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/mebin-ogretmenlik-meslegi-kariyer-basamaklarinda-ilerlemeye-iliskin-kilavuzu-yayimlandi/4168520" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇çişleri bakanı çiftçi: terörsüz türkiye sürecinin her aşamasını değerlendireceğiz i̇çişleri bakanı mustafa çiftçi, terörsüz türkiye sürecine ilişkin, &quot;sürecin her aşamasını tespit, takip ve tasfiye esaslarına dayanan güvenlik anlayışımızla, sahadaki somut gelişmeler ve doğrulanabilir neticeler üzerinden değerlendireceğiz.&quot; dedi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 23 Aralık 2026, 13:08</span>
+        </div>
+        <h3>İçişleri Bakanı Çiftçi: Terörsüz Türkiye sürecinin her aşamasını değerlendireceğiz</h3>
+        <p>İçişleri Bakanı Mustafa Çiftçi, Terörsüz Türkiye sürecine ilişkin, &quot;Sürecin her aşamasını tespit, takip ve tasfiye esaslarına dayanan güvenlik anlayışımızla, sahadaki somut gelişmeler ve doğrulanabilir neticeler üzerinden değerlendireceğiz.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 23 Aralık 2026, 13:08</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-terorsuz-turkiye-surecinin-her-asamasini-degerlendirecegiz/4168386" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="adalet bakanı gürlek, i̇stanbul 13. ağır ceza mahkemesinin &quot;tayfun kahraman&quot; kararını değerlendirdi adalet bakanı akın gürlek, i̇stanbul 13. ağır ceza mahkemesinin &quot;tayfun kahraman&quot; ile ilgili kararına ilişkin, &quot;yerel mahkeme ihlal kararının gereğini yerine getirdi. orada ihlal kararı gerekçesini tam olarak mahkemenin yerine koymamasıydı.&quot; dedi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 23 Aralık 2026, 12:24</span>
+        </div>
+        <h3>Adalet Bakanı Gürlek, İstanbul 13. Ağır Ceza Mahkemesinin &quot;Tayfun Kahraman&quot; kararını değerlendirdi</h3>
+        <p>Adalet Bakanı Akın Gürlek, İstanbul 13. Ağır Ceza Mahkemesinin &quot;Tayfun Kahraman&quot; ile ilgili kararına ilişkin, &quot;Yerel mahkeme ihlal kararının gereğini yerine getirdi. Orada ihlal kararı gerekçesini tam olarak mahkemenin yerine koymamasıydı.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 23 Aralık 2026, 12:24</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-istanbul-13-agir-ceza-mahkemesinin-tayfun-kahraman-kararini-degerlendirdi/4168254" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="sırbistan&#x27;da öğrenci hareketi, vucic&#x27;i devirdikten iki ay sonra başbakan adayında uzlaştı sırbistan ulusal bankası&#x27;nın eski başkanı dejan soskic, öğrenci listesi&#x27;nde büyük bir devlet kurumunu yönetme deneyimine sahip az kişiden biri. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 23 Aralık 2026, 14:44</span>
+        </div>
+        <h3>Sırbistan&#x27;da öğrenci hareketi, Vucic&#x27;i devirdikten iki ay sonra başbakan adayında uzlaştı</h3>
+        <p>Sırbistan Ulusal Bankası&#x27;nın eski başkanı Dejan Soskic, Öğrenci Listesi&#x27;nde büyük bir devlet kurumunu yönetme deneyimine sahip az kişiden biri.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 23 Aralık 2026, 14:44</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/crq55exzyjveo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı recep tayyip erdoğan konuşuyor cumhurbaşkanı recep tayyip erdoğan, cumhurbaşkanlığı külliyesi&#x27;nde &quot;17. büyükelçiler konferansı öğle yemeği programı&quot;na katılıyor. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 23 Aralık 2026, 14:46</span>
+        </div>
+        <h3>Cumhurbaşkanı Recep Tayyip Erdoğan konuşuyor</h3>
+        <p>Cumhurbaşkanı Recep Tayyip Erdoğan, Cumhurbaşkanlığı Külliyesi&#x27;nde &quot;17. Büyükelçiler Konferansı Öğle Yemeği Programı&quot;na katılıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 23 Aralık 2026, 14:46</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/cumhurbaskani-recep-tayyip-erdogan-konusuyor-967632.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="2026&#x27;da çevre ve şehircilik yatırımları 2,3 trilyon lirayı aştı çevre, şehircilik ve i̇klim değişikliği bakanlığı, 2026 yılında sosyal konuttan kentsel dönüşüme, sıfır atıktan iklime kadar pek çok alanda 2,3 trilyon lirayı aşan yatırım gerçekleştirdi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 23 Aralık 2026, 14:24</span>
+        </div>
+        <h3>2026&#x27;da çevre ve şehircilik yatırımları 2,3 trilyon lirayı aştı</h3>
+        <p>Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, 2026 yılında sosyal konuttan kentsel dönüşüme, sıfır atıktan iklime kadar pek çok alanda 2,3 trilyon lirayı aşan yatırım gerçekleştirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 23 Aralık 2026, 14:24</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/2026da-cevre-ve-sehircilik-yatirimlari-23-trilyon-lirayi-asti-967630.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇stanbul&#x27;da ramazana özel indirim kampanyaları düzenlenecek i̇stanbul valisi davut gül, ramazan ayı hazırlıkları kapsamında esnaf ve iş dünyasıyla işbirliği içerisinde sektörlerin imkanlarına göre yüzde 10 ila yüzde 30 indirim kampanyaları düzenleyeceklerini söyledi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 23 Aralık 2026, 13:42</span>
+        </div>
+        <h3>İstanbul&#x27;da ramazana özel indirim kampanyaları düzenlenecek</h3>
+        <p>İstanbul Valisi Davut Gül, ramazan ayı hazırlıkları kapsamında esnaf ve iş dünyasıyla işbirliği içerisinde sektörlerin imkanlarına göre yüzde 10 ila yüzde 30 indirim kampanyaları düzenleyeceklerini söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 23 Aralık 2026, 13:42</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/istanbulda-ramazana-ozel-indirim-kampanyalari-duzenlenecek-967626.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="canli - cumhurbaşkanı erdoğan konuşuyor cumhurbaşkanı erdoğan, 17. büyükelçiler konferansı öğle yemeği programı&#x27;nda konuşuyor. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 23 Aralık 2026, 14:13</span>
+        </div>
+        <h3>CANLI - Cumhurbaşkanı Erdoğan konuşuyor</h3>
+        <p>Cumhurbaşkanı Erdoğan, 17. Büyükelçiler Konferansı Öğle Yemeği Programı&#x27;nda konuşuyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 23 Aralık 2026, 14:13</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4168480" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ak parti genel başkan yardımcısı zorlu: &quot;&#x27;made in turkic states&#x27; adlı çalışmayı tamamladık ak parti genel başkan yardımcısı ve türk devletleri ile i̇lişkiler başkanı kürşad zorlu, &quot;&#x27;made in turkic states&#x27; adlı çalışmayı tamamladık ve türk devletleri teşkilatı başta olmak üzere ilgili kurumlarımıza önümüzdeki hafta teslim edeceğiz.&quot; dedi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 23 Aralık 2026, 14:16</span>
+        </div>
+        <h3>AK Parti Genel Başkan Yardımcısı Zorlu: &quot;&#x27;Made in Turkic States&#x27; adlı çalışmayı tamamladık</h3>
+        <p>AK Parti Genel Başkan Yardımcısı ve Türk Devletleri ile İlişkiler Başkanı Kürşad Zorlu, &quot;&#x27;Made in Turkic States&#x27; adlı çalışmayı tamamladık ve Türk Devletleri Teşkilatı başta olmak üzere ilgili kurumlarımıza önümüzdeki hafta teslim edeceğiz.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 23 Aralık 2026, 14:16</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-made-in-turkic-states-adli-calismayi-tamamladik/4168483" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="milli eğitim bakanı tekin: eğitim öğretimde birçok ülke tarafından yakından takip edilen bir ülke haline geldik milli eğitim bakanı yusuf tekin, &quot;bugün geldiğimiz noktada eğitim öğretim süreçleriyle ilgili dünyada birçok ülke tarafından yakından takip edilen bir ülke haline geldik.&quot; dedi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 23 Aralık 2026, 14:16</span>
+        </div>
+        <h3>Milli Eğitim Bakanı Tekin: Eğitim öğretimde birçok ülke tarafından yakından takip edilen bir ülke haline geldik</h3>
+        <p>Milli Eğitim Bakanı Yusuf Tekin, &quot;Bugün geldiğimiz noktada eğitim öğretim süreçleriyle ilgili dünyada birçok ülke tarafından yakından takip edilen bir ülke haline geldik.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 23 Aralık 2026, 14:16</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/milli-egitim-bakani-tekin-egitim-ogretimde-bircok-ulke-tarafindan-yakindan-takip-edilen-bir-ulke-haline-geldik/4168484" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="aa&#x27;nın &quot;tanık&quot; eserindeki fotoğraflar &quot;gazze&#x27;nin susturulamayan tanıkları paneli&quot;nde sergilendi radyo ve televizyon üst kurulu (rtük) başkanı mehmet daniş, anadolu ajansının (aa) i̇srail&#x27;in gazze&#x27;deki saldırılarını belgelediği &quot;kanıt&quot;, &quot;tanık&quot; ve &quot;sanık&quot; üçlemesinin gelecek kuşaklara bıraktığı önemli bir tarihi vesika olduğunu söyledi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 23 Aralık 2026, 13:16</span>
+        </div>
+        <h3>AA&#x27;nın &quot;Tanık&quot; eserindeki fotoğraflar &quot;Gazze&#x27;nin Susturulamayan Tanıkları Paneli&quot;nde sergilendi</h3>
+        <p>Radyo ve Televizyon Üst Kurulu (RTÜK) Başkanı Mehmet Daniş, Anadolu Ajansının (AA) İsrail&#x27;in Gazze&#x27;deki saldırılarını belgelediği &quot;Kanıt&quot;, &quot;Tanık&quot; ve &quot;Sanık&quot; üçlemesinin gelecek kuşaklara bıraktığı önemli bir tarihi vesika olduğunu söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 23 Aralık 2026, 13:16</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/aanin-tanik-eserindeki-fotograflar-gazzenin-susturulamayan-taniklari-panelinde-sergilendi/4168417" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="okul servisinde merminin isabet ettiği çocuğun ölümüne ilişkin 2 tutuklama adalet bakanı akın gürlek, van&#x27;da okul servisine isabet eden mermi sonucu hayatını kaybeden 8 yaşındaki sümeyra sancar&#x27;ın ölümüne ilişkin başlatılan soruşturmada 2 şüphelinin tutuklandığını bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 23 Aralık 2026, 12:31</span>
+        </div>
+        <h3>Okul servisinde merminin isabet ettiği çocuğun ölümüne ilişkin 2 tutuklama</h3>
+        <p>Adalet Bakanı Akın Gürlek, Van&#x27;da okul servisine isabet eden mermi sonucu hayatını kaybeden 8 yaşındaki Sümeyra Sancar&#x27;ın ölümüne ilişkin başlatılan soruşturmada 2 şüphelinin tutuklandığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 23 Aralık 2026, 12:31</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/okul-servisinde-merminin-isabet-ettigi-cocugun-olumune-iliskin-2-tutuklama/4168270" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="clint eastwood 96 yaşında hayatını kaybetti oscar ödüllü yönetmen ve oyuncu clint eastwood 96 yaşında hayatını kaybetti genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 23 Aralık 2026, 09:38</span>
+        </div>
+        <h3>Clint Eastwood 96 yaşında hayatını kaybetti</h3>
+        <p>Oscar ödüllü yönetmen ve oyuncu Clint Eastwood 96 yaşında hayatını kaybetti</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 23 Aralık 2026, 09:38</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cr3wwplgvz11o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="konya&#x27;da çöken binada can kaybı 3&#x27;e çıktı konya&#x27;da altı katlı binadaki çökme sonucu toplam 11 kişi enkazdan çıkarılırken, aranan bir kişinin daha cenazesine ulaşılmasıyla can kaybı üçe çıktı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 23 Aralık 2026, 11:23</span>
+        </div>
+        <h3>Konya&#x27;da çöken binada can kaybı 3&#x27;e çıktı</h3>
+        <p>Konya&#x27;da altı katlı binadaki çökme sonucu toplam 11 kişi enkazdan çıkarılırken, aranan bir kişinin daha cenazesine ulaşılmasıyla can kaybı üçe çıktı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 23 Aralık 2026, 11:23</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqd00518dprjo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇stanbul&#x27;un &#x27;yeşil istilacıları&#x27; ev sahibi oldu ana vatanında nesli tehdit altında olan i̇skender papağanları ile yeşil papağanlar, kafesten kaçıp yerleştikleri i̇stanbul&#x27;da 500&#x27;ü aşkın sürüler kurarak yerli kuşları yuvalarından ediyor. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 23 Aralık 2026, 14:48</span>
+        </div>
+        <h3>İstanbul&#x27;un &#x27;yeşil istilacıları&#x27; ev sahibi oldu</h3>
+        <p>Ana vatanında nesli tehdit altında olan İskender papağanları ile yeşil papağanlar, kafesten kaçıp yerleştikleri İstanbul&#x27;da 500&#x27;ü aşkın sürüler kurarak yerli kuşları yuvalarından ediyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 23 Aralık 2026, 14:48</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/istanbulun-yesil-istilacilari-ev-sahibi-oldu-967633.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="babaannenin öksürüğü 6 kişilik aileyi ölümden kurtardı erzurum&#x27;da 79 yaşındaki babaannenin şiddetli öksürük ve nefes darlığı nedeniyle hastaneye kaldırılmasının ardından, aynı evdeki aile üyelerinin de karbonmonoksitten zehirlendiği ortaya çıktı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 23 Aralık 2026, 14:33</span>
+        </div>
+        <h3>Babaannenin öksürüğü 6 kişilik aileyi ölümden kurtardı</h3>
+        <p>Erzurum&#x27;da 79 yaşındaki babaannenin şiddetli öksürük ve nefes darlığı nedeniyle hastaneye kaldırılmasının ardından, aynı evdeki aile üyelerinin de karbonmonoksitten zehirlendiği ortaya çıktı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 23 Aralık 2026, 14:33</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/babaannenin-oksurugu-6-kisilik-aileyi-olumden-kurtardi-967631.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="yunanistan&#x27;da son 8 yılın en büyük grip salgını yaşanıyor yunanistan&#x27;da son 8 yılın en büyük grip salgını yaşanırken grip ve covid-19 nedeniyle bir haftada 13 kişi hayatını kaybetti. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 23 Aralık 2026, 13:38</span>
+        </div>
+        <h3>Yunanistan&#x27;da son 8 yılın en büyük grip salgını yaşanıyor</h3>
+        <p>Yunanistan&#x27;da son 8 yılın en büyük grip salgını yaşanırken grip ve COVID-19 nedeniyle bir haftada 13 kişi hayatını kaybetti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 23 Aralık 2026, 13:38</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/yunanistanda-son-8-yilin-en-buyuk-grip-salgini-yasaniyor-967627.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="türkiye diyanet vakfı müfettiş yardımcısı istihdam edecek türkiye diyanet vakfı (tdv), müfettiş yardımcısı alımı gerçekleştirecek. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 23 Aralık 2026, 13:17</span>
+        </div>
+        <h3>Türkiye Diyanet Vakfı müfettiş yardımcısı istihdam edecek</h3>
+        <p>Türkiye Diyanet Vakfı (TDV), müfettiş yardımcısı alımı gerçekleştirecek.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 23 Aralık 2026, 13:17</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/turkiye-diyanet-vakfi-mufettis-yardimcisi-istihdam-edecek/4168420" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="aselsan, gökbaği projesiyle 198 uyduluk haberleşme sistemi kuracak aselsan’ın haberleşme alanında yarım asra yaklaşan birikiminin uzay teknolojilerindeki yansıması olan gökbaği haberleşme uydu takımı, yurt içinde ve dışında stratejik kazanımlar sağlayacak. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 23 Aralık 2026, 13:35</span>
+        </div>
+        <h3>ASELSAN, GÖKBAĞI projesiyle 198 uyduluk haberleşme sistemi kuracak</h3>
+        <p>ASELSAN’ın haberleşme alanında yarım asra yaklaşan birikiminin uzay teknolojilerindeki yansıması olan GÖKBAĞI Haberleşme Uydu Takımı, yurt içinde ve dışında stratejik kazanımlar sağlayacak.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 23 Aralık 2026, 13:35</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/savunma/aselsan-gokbagi-projesiyle-198-uyduluk-haberlesme-sistemi-kuracak-967625.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
