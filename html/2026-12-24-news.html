@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">24 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">24 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 29</span><span class="stat-item"><strong>ekonomi</strong> 5</span><span class="stat-item"><strong>teknoloji</strong> 3</span><span class="stat-item"><strong>genel</strong> 21</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">EKONOMI</span>
+        </div>
+        <h3>Türkiye&#x27;de &#x27;Made in EU&#x27; tasarısına alternatif arayışı: 7 maddelik yol haritası, &#x27;Türk Devletleri&#x27; önerisi</h3>
+        <p>&quot;AB&#x27;de üretilmiştir&quot; yaklaşımıyla Avrupa menşeli ürünlere öncelik vererek üretim kapasitesini Avrupa Birliği (AB) sınırları içinde tutmayı amaçlayan &#x27;Made in EU&#x27; düzenlemesine karşı Türkiye içinde alternatif arayışları konuşuluyor. Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, &quot;Made in EU&quot; tasarına karşı Türkiye&#x27;nin otomotiv sanayisine ilişkin yol haritasını paylaştı.</p>
+        <div class="card-footer">
+            <span class="source">BBC Türkçe · 24 Aralık 2026, 12:48</span>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cq144lglv328o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">TEKNOLOJI</span>
+                <span class="source">BBC Türkçe · 24 Aralık 2026, 01:14</span>
+            </div>
+            <h3>Ukrayna ile Rusya arasında iki günlük Noel ateşkesi başladı</h3>
+            <p>Rusya Savunma Bakanlığı, Perşembe günü erken saatlerde yaptığı açıklamada, Ukrayna ile savaşta Noel ve yılbaşı dönemi için kararlaştırılan üç ateşkesin ilkinin yürürlüğe girdiğini ve Rus güçlerinin ateşkese uyduğunu duyurdu</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/crq88vvlj2eeo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">TRT Haber · 24 Aralık 2026, 13:45</span>
+            </div>
+            <h3>Türkiye ile Özbekistan arasında 83 maddelik yeni eylem planı</h3>
+            <p>Cumhurbaşkanı Yardımcısı Cevdet Yılmaz ile Özbekistan Başbakan Yardımcısı, Ekonomi ve Maliye Bakanı Cemşid Kuçkarov, iki ülke arasındaki ekonomik ve ticari iş birliğinin geliştirilmesine yönelik 83 maddelik eylem planını içeren KEK 9. Dönem Protokolü&#x27;nü imzaladı.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/gundem/turkiye-ile-ozbekistan-arasinda-83-maddelik-yeni-eylem-plani-967765.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">TRT Haber · 24 Aralık 2026, 12:55</span>
+            </div>
+            <h3>Bakan Kacır: Türkiye&#x27;nin otomotiv sektörü Made in EUya hazır</h3>
+            <p>Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Made in Europe (AB Sanayi Hızlandırıcı Yasası) düzenlemesinde, Türkiye&#x27;nin kapsam içinde olması için diplomatik girişimlerini sürdüreceklerini belirtti.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-kacir-turkiyenin-otomotiv-sektoru-made-in-euya-hazir-967761.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">TRT Haber · 24 Aralık 2026, 13:10</span>
+            </div>
+            <h3>Bakan Kurum: Van&#x27;da 41 bağımsız bölümün yıkıldığını tespit ettik</h3>
+            <p>Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Van&#x27;ın Muradiye ilçesinde meydana gelen depremlerin ardından yürütülen hasar tespit çalışmalarına ilişkin, &quot;283&#x27;ü konut olmak üzere 813 bağımsız bölümün ağır hasarlı, 4&#x27;ü kerpiç köy evi olmak üzere ahır, depo, samanlık gibi 41 bağımsız bölümün ise yıkıldığını tespit ettik&quot; dedi.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-kurum-vanda-41-bagimsiz-bolumun-yikildigini-tespit-ettik-967763.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">5 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="türkiye&#x27;de &#x27;made in eu&#x27; tasarısına alternatif arayışı: 7 maddelik yol haritası, &#x27;türk devletleri&#x27; önerisi &quot;ab&#x27;de üretilmiştir&quot; yaklaşımıyla avrupa menşeli ürünlere öncelik vererek üretim kapasitesini avrupa birliği (ab) sınırları içinde tutmayı amaçlayan &#x27;made in eu&#x27; düzenlemesine karşı türkiye içinde alternatif arayışları konuşuluyor. sanayi ve teknoloji bakanı mehmet fatih kacır, &quot;made in eu&quot; tasarına karşı türkiye&#x27;nin otomotiv sanayisine ilişkin yol haritasını paylaştı. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 24 Aralık 2026, 12:48</span>
+        </div>
+        <h3>Türkiye&#x27;de &#x27;Made in EU&#x27; tasarısına alternatif arayışı: 7 maddelik yol haritası, &#x27;Türk Devletleri&#x27; önerisi</h3>
+        <p>&quot;AB&#x27;de üretilmiştir&quot; yaklaşımıyla Avrupa menşeli ürünlere öncelik vererek üretim kapasitesini Avrupa Birliği (AB) sınırları içinde tutmayı amaçlayan &#x27;Made in EU&#x27; düzenlemesine karşı Türkiye içinde alternatif arayışları konuşuluyor. Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, &quot;Made in EU&quot; tasarına karşı Türkiye&#x27;nin otomotiv sanayisine ilişkin yol haritasını paylaştı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 24 Aralık 2026, 12:48</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cq144lglv328o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="türkiye ile özbekistan arasında 83 maddelik yeni eylem planı cumhurbaşkanı yardımcısı cevdet yılmaz ile özbekistan başbakan yardımcısı, ekonomi ve maliye bakanı cemşid kuçkarov, iki ülke arasındaki ekonomik ve ticari iş birliğinin geliştirilmesine yönelik 83 maddelik eylem planını içeren kek 9. dönem protokolü&#x27;nü imzaladı. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 24 Aralık 2026, 13:45</span>
+        </div>
+        <h3>Türkiye ile Özbekistan arasında 83 maddelik yeni eylem planı</h3>
+        <p>Cumhurbaşkanı Yardımcısı Cevdet Yılmaz ile Özbekistan Başbakan Yardımcısı, Ekonomi ve Maliye Bakanı Cemşid Kuçkarov, iki ülke arasındaki ekonomik ve ticari iş birliğinin geliştirilmesine yönelik 83 maddelik eylem planını içeren KEK 9. Dönem Protokolü&#x27;nü imzaladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 24 Aralık 2026, 13:45</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/turkiye-ile-ozbekistan-arasinda-83-maddelik-yeni-eylem-plani-967765.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan kacır: türkiye&#x27;nin otomotiv sektörü made in euya hazır sanayi ve teknoloji bakanı mehmet fatih kacır, made in europe (ab sanayi hızlandırıcı yasası) düzenlemesinde, türkiye&#x27;nin kapsam içinde olması için diplomatik girişimlerini sürdüreceklerini belirtti. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 24 Aralık 2026, 12:55</span>
+        </div>
+        <h3>Bakan Kacır: Türkiye&#x27;nin otomotiv sektörü Made in EUya hazır</h3>
+        <p>Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Made in Europe (AB Sanayi Hızlandırıcı Yasası) düzenlemesinde, Türkiye&#x27;nin kapsam içinde olması için diplomatik girişimlerini sürdüreceklerini belirtti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 24 Aralık 2026, 12:55</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-kacir-turkiyenin-otomotiv-sektoru-made-in-euya-hazir-967761.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="güney kore&#x27;de &#x27;yüzyılın boşanması&#x27;: mahkeme 706 milyon dolar ödemeyi onayladı güney kore&#x27;nin en büyük şirket gruplarından sk group&#x27;un yönetim kurulu başkanı chey tae-won, dokuz yıldır süren boşanma davasının ardından eski eşine 706 milyon dolar ödeyecek. yerel medya, ülke tarihinin en yüksek maliyetli boşanma davalarından birini &quot;yüzyılın boşanması&quot; olarak nitelendiriyor. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 24 Aralık 2026, 09:35</span>
+        </div>
+        <h3>Güney Kore&#x27;de &#x27;yüzyılın boşanması&#x27;: Mahkeme 706 milyon dolar ödemeyi onayladı</h3>
+        <p>Güney Kore&#x27;nin en büyük şirket gruplarından SK Group&#x27;un Yönetim Kurulu Başkanı Chey Tae-won, dokuz yıldır süren boşanma davasının ardından eski eşine 706 milyon dolar ödeyecek. Yerel medya, ülke tarihinin en yüksek maliyetli boşanma davalarından birini &quot;yüzyılın boşanması&quot; olarak nitelendiriyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 24 Aralık 2026, 09:35</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c30rrg125qnvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="artvin&#x27;de otel inşaatında iskele çöktü: 2 ölü artvin&#x27;in hopa ilçesindeki otel inşaatında iskelenin çökmesi sonucu 2 işçi yaşamını yitirdi. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 24 Aralık 2026, 14:31</span>
+        </div>
+        <h3>Artvin&#x27;de otel inşaatında iskele çöktü: 2 ölü</h3>
+        <p>Artvin&#x27;in Hopa ilçesindeki otel inşaatında iskelenin çökmesi sonucu 2 işçi yaşamını yitirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 24 Aralık 2026, 14:31</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/artvinde-otel-insaatinda-iskele-coktu-2-olu-967769.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">3 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="ukrayna ile rusya arasında iki günlük noel ateşkesi başladı rusya savunma bakanlığı, perşembe günü erken saatlerde yaptığı açıklamada, ukrayna ile savaşta noel ve yılbaşı dönemi için kararlaştırılan üç ateşkesin ilkinin yürürlüğe girdiğini ve rus güçlerinin ateşkese uyduğunu duyurdu teknoloji bbc türkçe" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">BBC Türkçe · 24 Aralık 2026, 01:14</span>
+        </div>
+        <h3>Ukrayna ile Rusya arasında iki günlük Noel ateşkesi başladı</h3>
+        <p>Rusya Savunma Bakanlığı, Perşembe günü erken saatlerde yaptığı açıklamada, Ukrayna ile savaşta Noel ve yılbaşı dönemi için kararlaştırılan üç ateşkesin ilkinin yürürlüğe girdiğini ve Rus güçlerinin ateşkese uyduğunu duyurdu</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 24 Aralık 2026, 01:14</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/crq88vvlj2eeo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı erdoğan, azerbaycan cumhurbaşkanı aliyev ile görüştü cumhurbaşkanı recep tayyip erdoğan, azerbaycan cumhurbaşkanı i̇lham aliyev ile telefonda görüştü. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 24 Aralık 2026, 13:34</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan, Azerbaycan Cumhurbaşkanı Aliyev ile görüştü</h3>
+        <p>Cumhurbaşkanı Recep Tayyip Erdoğan, Azerbaycan Cumhurbaşkanı İlham Aliyev ile telefonda görüştü.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 24 Aralık 2026, 13:34</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-gorustu-967764.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı erdoğan, azerbaycan cumhurbaşkanı aliyev ile telefonda görüştü cumhurbaşkanı recep tayyip erdoğan, azerbaycan cumhurbaşkanı i̇lham aliyev ile telefon görüşmesi gerçekleştirdi. teknoloji anadolu ajansı" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">Anadolu Ajansı · 24 Aralık 2026, 13:36</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan, Azerbaycan Cumhurbaşkanı Aliyev ile telefonda görüştü</h3>
+        <p>Cumhurbaşkanı Recep Tayyip Erdoğan, Azerbaycan Cumhurbaşkanı İlham Aliyev ile telefon görüşmesi gerçekleştirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 24 Aralık 2026, 13:36</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-telefonda-gorustu/4169814" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">21 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="bakan kurum: van&#x27;da 41 bağımsız bölümün yıkıldığını tespit ettik çevre, şehircilik ve i̇klim değişikliği bakanı murat kurum, van&#x27;ın muradiye ilçesinde meydana gelen depremlerin ardından yürütülen hasar tespit çalışmalarına ilişkin, &quot;283&#x27;ü konut olmak üzere 813 bağımsız bölümün ağır hasarlı, 4&#x27;ü kerpiç köy evi olmak üzere ahır, depo, samanlık gibi 41 bağımsız bölümün ise yıkıldığını tespit ettik&quot; dedi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 24 Aralık 2026, 13:10</span>
+        </div>
+        <h3>Bakan Kurum: Van&#x27;da 41 bağımsız bölümün yıkıldığını tespit ettik</h3>
+        <p>Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Van&#x27;ın Muradiye ilçesinde meydana gelen depremlerin ardından yürütülen hasar tespit çalışmalarına ilişkin, &quot;283&#x27;ü konut olmak üzere 813 bağımsız bölümün ağır hasarlı, 4&#x27;ü kerpiç köy evi olmak üzere ahır, depo, samanlık gibi 41 bağımsız bölümün ise yıkıldığını tespit ettik&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 24 Aralık 2026, 13:10</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-kurum-vanda-41-bagimsiz-bolumun-yikildigini-tespit-ettik-967763.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="msb: s-400&#x27;lerin sahipliğinden çıkma sürecini başlattık milli savunma bakanlığı&#x27;nda (msb) düzenlenen haftalık basın bilgilendirme toplantısında s-400&#x27;lerin sahipliğinden çıkma sürecinin başlatıldığı açıklandı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 24 Aralık 2026, 12:59</span>
+        </div>
+        <h3>MSB: S-400&#x27;lerin sahipliğinden çıkma sürecini başlattık</h3>
+        <p>Milli Savunma Bakanlığı&#x27;nda (MSB) düzenlenen haftalık basın bilgilendirme toplantısında S-400&#x27;lerin sahipliğinden çıkma sürecinin başlatıldığı açıklandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 24 Aralık 2026, 12:59</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cr1554l0j4y8o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇mamoğlu&#x27;na yeni dava: yök üyelerinin kişisel bilgilerini yaymakla suçlanıyor görevden uzaklaştırılan i̇stanbul büyükşehir belediye (i̇bb) başkanı ve cumhurbaşkanı adayı ekrem i̇mamoğlu hakkında, üç yükseköğretim denetleme kurulu üyesinin kişisel verilerini hukuka aykırı olarak yaydığı iddiasıyla yeni bir dava açıldı. davanın ilk duruşması 25 aralık&#x27;ta silivri&#x27;de görülecek. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 24 Aralık 2026, 11:56</span>
+        </div>
+        <h3>İmamoğlu&#x27;na yeni dava: YÖK üyelerinin kişisel bilgilerini yaymakla suçlanıyor</h3>
+        <p>Görevden uzaklaştırılan İstanbul Büyükşehir Belediye (İBB) Başkanı ve cumhurbaşkanı adayı Ekrem İmamoğlu hakkında, üç Yükseköğretim Denetleme Kurulu üyesinin kişisel verilerini hukuka aykırı olarak yaydığı iddiasıyla yeni bir dava açıldı. Davanın ilk duruşması 25 Aralık&#x27;ta Silivri&#x27;de görülecek.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 24 Aralık 2026, 11:56</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c83vvldve99po?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="yavuz ağıralioğlu&#x27;nun seçim stratejisi: hangi seçmene ulaşmak, kimlerle ittifak kurmak istiyor? anahtar parti genel başkanı yavuz ağıralioğlu, akp ve mhp&#x27;den memnun olmayan ancak mevcut muhalefete de yakınlık duymayan seçmenlere ulaşmayı hedeflediğini söyledi. partisinin oy oranını yüzde 8-10 bandına taşımak isteyen ağıralioğlu, cumhurbaşkanlığı seçiminde muhalefetle işbirliğine açık. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 24 Aralık 2026, 13:54</span>
+        </div>
+        <h3>Yavuz Ağıralioğlu&#x27;nun seçim stratejisi: Hangi seçmene ulaşmak, kimlerle ittifak kurmak istiyor?</h3>
+        <p>Anahtar Parti Genel Başkanı Yavuz Ağıralioğlu, AKP ve MHP&#x27;den memnun olmayan ancak mevcut muhalefete de yakınlık duymayan seçmenlere ulaşmayı hedeflediğini söyledi. Partisinin oy oranını yüzde 8-10 bandına taşımak isteyen Ağıralioğlu, cumhurbaşkanlığı seçiminde muhalefetle işbirliğine açık.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 24 Aralık 2026, 13:54</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6rrr92edvvdo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="gazeteci tuğba tekerek ve kaos gl yöneticileri ilk duruşmada savunma yapıyor gazeteci tuğba tekerek ve lgbti̇+ hakları alanında faaliyet gösteren kaos gl derneğinin yöneticilerinin de aralarında bulunduğu 17 kişinin yargılandığı davanın ilk duruşması bugün ankara&#x27;da görülecek. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 24 Aralık 2026, 14:26</span>
+        </div>
+        <h3>Gazeteci Tuğba Tekerek ve Kaos GL yöneticileri ilk duruşmada savunma yapıyor</h3>
+        <p>Gazeteci Tuğba Tekerek ve LGBTİ+ hakları alanında faaliyet gösteren Kaos GL derneğinin yöneticilerinin de aralarında bulunduğu 17 kişinin yargılandığı davanın ilk duruşması bugün Ankara&#x27;da görülecek.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 24 Aralık 2026, 14:26</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6n00dq5ppxyo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="harry potter dizi versiyonu ile geri dönüyor i̇lk harry potter filminden çeyrek asır ve ilk kitabın yayınlanmasından neredeyse 30 yıl sonra, dünyanın en ünlü büyücüsünün hikayesi yeniden anlatılıyor. jk rowling&#x27;in yedi öyküsünün her biri, felsefe taşı ile başlayarak televizyon dizisine dönüştürülüyor. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 24 Aralık 2026, 14:58</span>
+        </div>
+        <h3>Harry Potter dizi versiyonu ile geri dönüyor</h3>
+        <p>İlk Harry Potter filminden çeyrek asır ve ilk kitabın yayınlanmasından neredeyse 30 yıl sonra, dünyanın en ünlü büyücüsünün hikayesi yeniden anlatılıyor. JK Rowling&#x27;in yedi öyküsünün her biri, Felsefe Taşı ile başlayarak televizyon dizisine dönüştürülüyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 24 Aralık 2026, 14:58</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cm8x0711p9pxo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="&#x27;casusluk&#x27; davasında merdan yanardağ&#x27;a ev hapsi: özkan, gün ve i̇mamoğlu&#x27;nun tutukluğuna devam kararı ekrem i̇mamoğlu dahil dört kişinin &quot;siyasal casusluk&quot; suçlamasıyla yargılandığı davanın dördüncü duruşmasında merdan yanardağ&#x27;a ev hapsiyle tahliye kararı verildi. necati özkan, ekrem i̇mamoğlu ve iş insanı hüseyin gün&#x27;ün ise tutukluluğuna devam kararı verildi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 24 Aralık 2026, 01:24</span>
+        </div>
+        <h3>&#x27;Casusluk&#x27; davasında Merdan Yanardağ&#x27;a ev hapsi: Özkan, Gün ve İmamoğlu&#x27;nun tutukluğuna devam kararı</h3>
+        <p>Ekrem İmamoğlu dahil dört kişinin &quot;siyasal casusluk&quot; suçlamasıyla yargılandığı davanın dördüncü duruşmasında Merdan Yanardağ&#x27;a ev hapsiyle tahliye kararı verildi. Necati Özkan, Ekrem İmamoğlu ve iş insanı Hüseyin Gün&#x27;ün ise tutukluluğuna devam kararı verildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 24 Aralık 2026, 01:24</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c8r44xdk09eqo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="belçika&#x27;da yüzme havuzunda uygulanan haşema yasağı ayrımcılık olarak nitelendirildi belçika&#x27;da flaman i̇nsan hakları enstitüsü, ülkenin sint-truiden kentindeki bir yüzme havuzunda haşemayla yüzmenin yasaklanmasının müslüman kadınlara yönelik dolaylı ayrımcılık teşkil ettiğine karar verdi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 24 Aralık 2026, 14:47</span>
+        </div>
+        <h3>Belçika&#x27;da yüzme havuzunda uygulanan haşema yasağı ayrımcılık olarak nitelendirildi</h3>
+        <p>Belçika&#x27;da Flaman İnsan Hakları Enstitüsü, ülkenin Sint-Truiden kentindeki bir yüzme havuzunda haşemayla yüzmenin yasaklanmasının Müslüman kadınlara yönelik dolaylı ayrımcılık teşkil ettiğine karar verdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 24 Aralık 2026, 14:47</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/belcikada-yuzme-havuzunda-uygulanan-hasema-yasagi-ayrimcilik-olarak-nitelendirildi-967770.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ak parti genel başkan yardımcısı zorlu, azerbaycan cumhurbaşkanı aliyev&#x27;in doğum gününü kutladı ak parti genel başkan yardımcısı ve türk devletleri ile i̇lişkiler başkanı kürşad zorlu, azerbaycan cumhurbaşkanı i̇lham aliyev&#x27;in 65&#x27;inci doğum gününü kutladı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 24 Aralık 2026, 12:35</span>
+        </div>
+        <h3>AK Parti Genel Başkan Yardımcısı Zorlu, Azerbaycan Cumhurbaşkanı Aliyev&#x27;in doğum gününü kutladı</h3>
+        <p>AK Parti Genel Başkan Yardımcısı ve Türk Devletleri ile İlişkiler Başkanı Kürşad Zorlu, Azerbaycan Cumhurbaşkanı İlham Aliyev&#x27;in 65&#x27;inci doğum gününü kutladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 24 Aralık 2026, 12:35</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-azerbaycan-cumhurbaskani-aliyevin-dogum-gununu-kutladi/4169704" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇stanbullu çiftin haydarpaşa garı&#x27;ndan medine tren i̇stasyonu&#x27;na motosikletle uzanan umre yolculuğu haydarpaşa garı önünden motosikletle yola çıkan hilal ve fatih çam çifti, tarihi hicaz demir yolu güzergahını takip ederek medine tren i̇stasyonu&#x27;na ulaşmanın ve ardından mekke&#x27;de umre yapmanın mutluluğunu yaşadı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 24 Aralık 2026, 11:13</span>
+        </div>
+        <h3>İstanbullu çiftin Haydarpaşa Garı&#x27;ndan Medine Tren İstasyonu&#x27;na motosikletle uzanan umre yolculuğu</h3>
+        <p>Haydarpaşa Garı önünden motosikletle yola çıkan Hilal ve Fatih Çam çifti, tarihi Hicaz Demir Yolu güzergahını takip ederek Medine Tren İstasyonu&#x27;na ulaşmanın ve ardından Mekke&#x27;de umre yapmanın mutluluğunu yaşadı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 24 Aralık 2026, 11:13</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/istanbullu-ciftin-haydarpasa-garindan-medine-tren-istasyonuna-motosikletle-uzanan-umre-yolculugu/4169526" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="aile ve sosyal hizmetler bakanlığı ile kültür ve turizm bakanlığı arasında işbirliği protokolleri imzalandı aile ve sosyal hizmetler bakanlığı ile kültür ve turizm bakanlığı arasında 3 işbirliği protokolü imzalandı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 24 Aralık 2026, 12:18</span>
+        </div>
+        <h3>Aile ve Sosyal Hizmetler Bakanlığı ile Kültür ve Turizm Bakanlığı arasında işbirliği protokolleri imzalandı</h3>
+        <p>Aile ve Sosyal Hizmetler Bakanlığı ile Kültür ve Turizm Bakanlığı arasında 3 işbirliği protokolü imzalandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 24 Aralık 2026, 12:18</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/aile-ve-sosyal-hizmetler-bakanligi-ile-kultur-ve-turizm-bakanligi-arasinda-isbirligi-protokolleri-imzalandi/4169677" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan çiftçi: &#x27;terörsüz türkiye&#x27;yi konuşabildiğimiz noktaya gelmişsek bunda kahraman jandarmamızın fedakarlıkları var i̇çişleri bakanı mustafa çiftçi, &quot;bizler &#x27;terörsüz türkiye&#x27; hedefini konuşabildiğimiz bir noktaya gelmişsek bunda kahraman jandarmamızın cesareti, gayreti ve büyük fedakarlıkları vardır.&quot; dedi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 24 Aralık 2026, 12:59</span>
+        </div>
+        <h3>Bakan Çiftçi: &#x27;Terörsüz Türkiye&#x27;yi konuşabildiğimiz noktaya gelmişsek bunda kahraman jandarmamızın fedakarlıkları var</h3>
+        <p>İçişleri Bakanı Mustafa Çiftçi, &quot;Bizler &#x27;Terörsüz Türkiye&#x27; hedefini konuşabildiğimiz bir noktaya gelmişsek bunda kahraman jandarmamızın cesareti, gayreti ve büyük fedakarlıkları vardır.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 24 Aralık 2026, 12:59</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bakan-ciftci-terorsuz-turkiyeyi-konusabildigimiz-noktaya-gelmissek-bunda-kahraman-jandarmamizin-fedakarliklari-var/4169753" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bilim dünyasının 2026&#x27;ya kadar tanımadığı hayvanlar bolivya&#x27;da bir ailenin evcil hayvan olarak beslediği yaban kedisinden taylor swift&#x27;e benzetilen böceklere, bilim insanları 2026&#x27;da çok sayıda yeni hayvan türü tanımladı genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 24 Aralık 2026, 03:18</span>
+        </div>
+        <h3>Bilim dünyasının 2026&#x27;ya kadar tanımadığı hayvanlar</h3>
+        <p>Bolivya&#x27;da bir ailenin evcil hayvan olarak beslediği yaban kedisinden Taylor Swift&#x27;e benzetilen böceklere, bilim insanları 2026&#x27;da çok sayıda yeni hayvan türü tanımladı</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 24 Aralık 2026, 03:18</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c617700pwlldo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="katil i̇srail ordusu batı şeria&#x27;da filistinli ailenin evini yıkarak 15 kişiyi evsiz bıraktı katil i̇srail ordusu, işgal altındaki batı şeria&#x27;nın el halil kentinde filistinlilere ait bir evi yıkarak 15 kişiyi evsiz bıraktı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 24 Aralık 2026, 13:24</span>
+        </div>
+        <h3>Katil İsrail ordusu Batı Şeria&#x27;da Filistinli ailenin evini yıkarak 15 kişiyi evsiz bıraktı</h3>
+        <p>Katil İsrail ordusu, işgal altındaki Batı Şeria&#x27;nın El Halil kentinde Filistinlilere ait bir evi yıkarak 15 kişiyi evsiz bıraktı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 24 Aralık 2026, 13:24</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/katil-israil-ordusu-bati-seriada-filistinli-ailenin-evini-yikarak-15-kisiyi-evsiz-birakti-967768.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇malat sektöründeki işverenlerin faydalandığı prim indiriminin süresi uzatıldı i̇malat sektöründe faaliyet gösteren işverenlerin yararlandığı 5 puanlık sosyal güvenlik kurumu prim indiriminin uygulanma süresi, 31 aralık 2027&#x27;ye kadar uzatıldı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 24 Aralık 2026, 14:27</span>
+        </div>
+        <h3>İmalat sektöründeki işverenlerin faydalandığı prim indiriminin süresi uzatıldı</h3>
+        <p>İmalat sektöründe faaliyet gösteren işverenlerin yararlandığı 5 puanlık Sosyal Güvenlik Kurumu prim indiriminin uygulanma süresi, 31 Aralık 2027&#x27;ye kadar uzatıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 24 Aralık 2026, 14:27</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/imalat-sektorundeki-isverenlerin-faydalandigi-prim-indiriminin-suresi-uzatildi-967767.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="anadolu otoyolu&#x27;nda şerit daraltılacak anadolu otoyolu&#x27;nun kandıra kavşağı ile doğu i̇zmit kavşağı arasında bulunan alikahya mevkisinde alt geçit imalatı çalışması nedeniyle ankara istikametinde şerit daraltmasına gidilecek. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 24 Aralık 2026, 14:07</span>
+        </div>
+        <h3>Anadolu Otoyolu&#x27;nda şerit daraltılacak</h3>
+        <p>Anadolu Otoyolu&#x27;nun Kandıra Kavşağı ile Doğu İzmit Kavşağı arasında bulunan Alikahya mevkisinde alt geçit imalatı çalışması nedeniyle Ankara istikametinde şerit daraltmasına gidilecek.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 24 Aralık 2026, 14:07</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/anadolu-otoyolunda-serit-daraltilacak-967766.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="sinop&#x27;ta tedbir amaçlı tahliye edilen ev sayısı 20&#x27;ye yükseldi sinop&#x27;un türkeli ilçesinde heyelan nedeniyle tedbir amaçlı tahliye edilen ev sayısı 20&#x27;ye yükseldi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 24 Aralık 2026, 13:08</span>
+        </div>
+        <h3>Sinop&#x27;ta tedbir amaçlı tahliye edilen ev sayısı 20&#x27;ye yükseldi</h3>
+        <p>Sinop&#x27;un Türkeli ilçesinde heyelan nedeniyle tedbir amaçlı tahliye edilen ev sayısı 20&#x27;ye yükseldi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 24 Aralık 2026, 13:08</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/sinopta-tedbir-amacli-tahliye-edilen-ev-sayisi-20ye-yukseldi-967762.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇stanbul&#x27;da &quot;yeni nesil suç örgütleri&quot;ne yönelik operasyonlarda yakalanan 161 zanlı tutuklandı i̇stanbul&#x27;da &quot;yeni nesil suç örgütleri&quot;ne yönelik son 1 ayda düzenlenen operasyonlarda yakalanan 214 şüpheliden 161&#x27;i tutuklandı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 24 Aralık 2026, 11:59</span>
+        </div>
+        <h3>İstanbul&#x27;da &quot;yeni nesil suç örgütleri&quot;ne yönelik operasyonlarda yakalanan 161 zanlı tutuklandı</h3>
+        <p>İstanbul&#x27;da &quot;yeni nesil suç örgütleri&quot;ne yönelik son 1 ayda düzenlenen operasyonlarda yakalanan 214 şüpheliden 161&#x27;i tutuklandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 24 Aralık 2026, 11:59</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/istanbulda-yeni-nesil-suc-orgutlerine-yonelik-operasyonlarda-yakalanan-161-zanli-tutuklandi/4169620" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ardahan, ağrı ve kars&#x27;ta soğuk hava etkili oluyor ardahan, ağrı ve kars&#x27;ta soğuk hava etkisini sürdürüyor. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 24 Aralık 2026, 13:27</span>
+        </div>
+        <h3>Ardahan, Ağrı ve Kars&#x27;ta soğuk hava etkili oluyor</h3>
+        <p>Ardahan, Ağrı ve Kars&#x27;ta soğuk hava etkisini sürdürüyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 24 Aralık 2026, 13:27</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ardahan-agri-ve-karsta-soguk-hava-etkili-oluyor/4169791" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="sinop&#x27;ta heyelan nedeniyle tedbir amaçlı tahliye edilen ev sayısı 20&#x27;ye yükseldi sinop&#x27;un türkeli ilçesinde heyelan nedeniyle tedbir amaçlı tahliye edilen ev sayısı 20&#x27;ye yükseldi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 24 Aralık 2026, 13:23</span>
+        </div>
+        <h3>Sinop&#x27;ta heyelan nedeniyle tedbir amaçlı tahliye edilen ev sayısı 20&#x27;ye yükseldi</h3>
+        <p>Sinop&#x27;un Türkeli ilçesinde heyelan nedeniyle tedbir amaçlı tahliye edilen ev sayısı 20&#x27;ye yükseldi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 24 Aralık 2026, 13:23</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/sinopta-heyelan-nedeniyle-tedbir-amacli-tahliye-edilen-ev-sayisi-20ye-yukseldi/4169785" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="konya&#x27;da kısmen çöken 6 katlı binanın yıkımına başlandı konya&#x27;nın karatay ilçesinde kısmen çöken 6 katlı binanın yıkım ve enkaz kaldırma çalışmalarına başlandı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 24 Aralık 2026, 12:02</span>
+        </div>
+        <h3>Konya&#x27;da kısmen çöken 6 katlı binanın yıkımına başlandı</h3>
+        <p>Konya&#x27;nın Karatay ilçesinde kısmen çöken 6 katlı binanın yıkım ve enkaz kaldırma çalışmalarına başlandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 24 Aralık 2026, 12:02</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-6-katli-binanin-yikimina-baslandi/4169632" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
