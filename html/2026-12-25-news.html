@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">25 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">25 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 30</span><span class="stat-item"><strong>teknoloji</strong> 4</span><span class="stat-item"><strong>dünya</strong> 6</span><span class="stat-item"><strong>genel</strong> 18</span><span class="stat-item"><strong>spor</strong> 1</span><span class="stat-item"><strong>ekonomi</strong> 1</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">TEKNOLOJI</span>
+        </div>
+        <h3>Yapay zeka çağında öğrenciler için adil sınav mümkün mü, neler yapılabilir?</h3>
+        <p>Yapay zeka giderek daha yetenekli hale gelirken eğitim kurumları da buna uyum sağlamak zorunda kalıyor. Bazıları yapay zeka kullanımını tespit etmek için daha fazla çaba harcarken, diğerleri bu teknolojiyi benimsemeye yöneliyor.</p>
+        <div class="card-footer">
+            <span class="source">BBC Türkçe · 25 Aralık 2026, 09:56</span>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cmg44yvg6gv7o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">TEKNOLOJI</span>
+                <span class="source">TRT Haber · 25 Aralık 2026, 13:34</span>
+            </div>
+            <h3>Yapay zeka şirketlerinin kitapları dijitalleştirip imha etmesi bilginin tekelleşmesi endişesini artırıyor</h3>
+            <p>Yapay zeka şirketlerinin modellerini eğitmek için milyonlarca kitabı satın alarak dijitalleştirmesi ve ardından fiziksel kopyalarını imha etmesi, kültürel mirasın korunması, telif hakları ve bilginin tekelleşmesine ilişkin endişeleri artırıyor.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/dunya/yapay-zeka-sirketlerinin-kitaplari-dijitallestirip-imha-etmesi-bilginin-tekellesmesi-endisesini-artiriyor-967875.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">Anadolu Ajansı · 25 Aralık 2026, 11:25</span>
+            </div>
+            <h3>Van&#x27;da depremden etkilenen aileler konteynerlere yerleşiyor</h3>
+            <p>Van&#x27;ın Muradiye ilçesinde 20 ve 21 Aralık&#x27;ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerin ardından evleri ağır hasar gören vatandaşların geçici barınma ihtiyacının karşılanması için başlatılan çalışmalar sürüyor.</p>
+            <a class="read-link" href="https://www.aa.com.tr/tr/gundem/vanda-depremden-etkilenen-aileler-konteynerlere-yerlesiyor/4170729" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">BBC Türkçe · 25 Aralık 2026, 14:47</span>
+            </div>
+            <h3>Kişisel verileri yaymakla suçlanan İmamoğlu: &#x27;Kamuya açık olmayan bir şeyi ifşa etmiş değilim&#x27;</h3>
+            <p>Görevden uzaklaştırılan İstanbul Büyükşehir Belediye (İBB) Başkanı ve cumhurbaşkanı adayı Ekrem İmamoğlu, bugün Silivri&#x27;de iki ayrı davada hakim karşısına çıkıyor. İmamoğlu&#x27;nun &quot;resmi belgede sahtecilik&quot; suçlamasıyla yargılandığı diploma davasının altıncı duruşması gerçekleşti. Dava, 29 Ocak&#x27;a ertelendi.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c83vvldve99po?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">BBC Türkçe · 25 Aralık 2026, 10:54</span>
+            </div>
+            <h3>2026&#x27;da iklim ve doğa alanında umut veren 10 gelişme</h3>
+            <p>Bu yıl iklim değişikliğinin etkileri diğer yıllara kıyasla çok daha fazla hissedildi ancak bazı somut olumlu değişiklikler de yaşandı. Gezegenimizin karşı karşıya olduğu bu krize sessizce çözüm getiren, iklim ve doğa alanındaki 10 çığır açıcı gelişme.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cmd77n2p7973o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">4 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="yapay zeka çağında öğrenciler için adil sınav mümkün mü, neler yapılabilir? yapay zeka giderek daha yetenekli hale gelirken eğitim kurumları da buna uyum sağlamak zorunda kalıyor. bazıları yapay zeka kullanımını tespit etmek için daha fazla çaba harcarken, diğerleri bu teknolojiyi benimsemeye yöneliyor. teknoloji bbc türkçe" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">BBC Türkçe · 25 Aralık 2026, 09:56</span>
+        </div>
+        <h3>Yapay zeka çağında öğrenciler için adil sınav mümkün mü, neler yapılabilir?</h3>
+        <p>Yapay zeka giderek daha yetenekli hale gelirken eğitim kurumları da buna uyum sağlamak zorunda kalıyor. Bazıları yapay zeka kullanımını tespit etmek için daha fazla çaba harcarken, diğerleri bu teknolojiyi benimsemeye yöneliyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 25 Aralık 2026, 09:56</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmg44yvg6gv7o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="yapay zeka şirketlerinin kitapları dijitalleştirip imha etmesi bilginin tekelleşmesi endişesini artırıyor yapay zeka şirketlerinin modellerini eğitmek için milyonlarca kitabı satın alarak dijitalleştirmesi ve ardından fiziksel kopyalarını imha etmesi, kültürel mirasın korunması, telif hakları ve bilginin tekelleşmesine ilişkin endişeleri artırıyor. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 25 Aralık 2026, 13:34</span>
+        </div>
+        <h3>Yapay zeka şirketlerinin kitapları dijitalleştirip imha etmesi bilginin tekelleşmesi endişesini artırıyor</h3>
+        <p>Yapay zeka şirketlerinin modellerini eğitmek için milyonlarca kitabı satın alarak dijitalleştirmesi ve ardından fiziksel kopyalarını imha etmesi, kültürel mirasın korunması, telif hakları ve bilginin tekelleşmesine ilişkin endişeleri artırıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 25 Aralık 2026, 13:34</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/yapay-zeka-sirketlerinin-kitaplari-dijitallestirip-imha-etmesi-bilginin-tekellesmesi-endisesini-artiriyor-967875.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="milli gemiler milli teknolojilerle donatılıyor milli savaş gemisi projesi (mi̇lgem) kapsamında inşa edilen i̇ sınıfı fırkateynlerin inşa ve test süreçleri, havelsan sistemleriyle 3 farklı tersanede eş zamanlı olarak başarıyla sürdürülüyor. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 25 Aralık 2026, 12:51</span>
+        </div>
+        <h3>Milli gemiler milli teknolojilerle donatılıyor</h3>
+        <p>Milli Savaş Gemisi Projesi (MİLGEM) kapsamında inşa edilen İ Sınıfı fırkateynlerin inşa ve test süreçleri, HAVELSAN sistemleriyle 3 farklı tersanede eş zamanlı olarak başarıyla sürdürülüyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 25 Aralık 2026, 12:51</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/savunma/milli-gemiler-milli-teknolojilerle-donatiliyor-967871.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="güney kore&#x27;nin gümrük sistemine siber saldırıda yaklaşık 860 bin kişinin verisi sızdırılmış olabilir güney kore&#x27;nin gümrük beyannamesi sistemine yönelik siber saldırı sonucu yaklaşık 860 bin kişinin kişisel verilerinin çalınmış olabileceği belirtildi. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 25 Aralık 2026, 13:03</span>
+        </div>
+        <h3>Güney Kore&#x27;nin gümrük sistemine siber saldırıda yaklaşık 860 bin kişinin verisi sızdırılmış olabilir</h3>
+        <p>Güney Kore&#x27;nin gümrük beyannamesi sistemine yönelik siber saldırı sonucu yaklaşık 860 bin kişinin kişisel verilerinin çalınmış olabileceği belirtildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 25 Aralık 2026, 13:03</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/guney-korenin-gumruk-sistemine-siber-saldirida-yaklasik-860-bin-kisinin-verisi-sizdirilmis-olabilir-967873.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">6 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="van&#x27;da depremden etkilenen aileler konteynerlere yerleşiyor van&#x27;ın muradiye ilçesinde 20 ve 21 aralık&#x27;ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerin ardından evleri ağır hasar gören vatandaşların geçici barınma ihtiyacının karşılanması için başlatılan çalışmalar sürüyor. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 25 Aralık 2026, 11:25</span>
+        </div>
+        <h3>Van&#x27;da depremden etkilenen aileler konteynerlere yerleşiyor</h3>
+        <p>Van&#x27;ın Muradiye ilçesinde 20 ve 21 Aralık&#x27;ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerin ardından evleri ağır hasar gören vatandaşların geçici barınma ihtiyacının karşılanması için başlatılan çalışmalar sürüyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 25 Aralık 2026, 11:25</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/vanda-depremden-etkilenen-aileler-konteynerlere-yerlesiyor/4170729" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="gazeteci tuğba tekerek ve kaos gl yöneticilerine ilk duruşmada tahliye gazeteci tuğba tekerek ve lgbti̇+ hakları alanında faaliyet gösteren kaos gl derneğinin yöneticilerinin de aralarında bulunduğu 17 kişinin yargılandığı davanın ilk duruşmasında tüm tutuklu sanıklar için tahliye kararı çıktı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 24 Aralık 2026, 22:09</span>
+        </div>
+        <h3>Gazeteci Tuğba Tekerek ve Kaos GL yöneticilerine ilk duruşmada tahliye</h3>
+        <p>Gazeteci Tuğba Tekerek ve LGBTİ+ hakları alanında faaliyet gösteren Kaos GL derneğinin yöneticilerinin de aralarında bulunduğu 17 kişinin yargılandığı davanın ilk duruşmasında tüm tutuklu sanıklar için tahliye kararı çıktı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 24 Aralık 2026, 22:09</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6n00dq5ppxyo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇mamoğlu&#x27;nun sahte diploma iddiasıyla yargılandığı davada dosya mütalaa için savcıya gönderildi tutuklanmasının ardından i̇stanbul büyükşehir belediye (i̇bb) başkanlığı görevinden uzaklaştırılan ekrem i̇mamoğlu&#x27;nun, üniversite diplomasının sahte olduğu iddiasıyla 8 yıl 9 aya kadar hapis istemiyle yargılandığı davada dosyanın esas hakkındaki mütalaanın hazırlanması için cumhuriyet savcısına gönderilmesine karar verildi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 25 Aralık 2026, 13:28</span>
+        </div>
+        <h3>İmamoğlu&#x27;nun sahte diploma iddiasıyla yargılandığı davada dosya mütalaa için savcıya gönderildi</h3>
+        <p>Tutuklanmasının ardından İstanbul Büyükşehir Belediye (İBB) Başkanlığı görevinden uzaklaştırılan Ekrem İmamoğlu&#x27;nun, üniversite diplomasının sahte olduğu iddiasıyla 8 yıl 9 aya kadar hapis istemiyle yargılandığı davada dosyanın esas hakkındaki mütalaanın hazırlanması için cumhuriyet savcısına gönderilmesine karar verildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 25 Aralık 2026, 13:28</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/imamoglunun-sahte-diploma-iddiasiyla-yargilandigi-davada-dosya-mutalaa-icin-savciya-gonderildi-967874.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="reuters: türkiye s-400&#x27;leri endonezya&#x27;ya transfer ediyor biri abd&#x27;li yetkili olmak üzere konuya yakın iki kaynak, perşembe günü reuters haber ajansına yaptığı açıklamada, türkiye&#x27;nin rus yapımı s-400 hava savunma sistemlerini önümüzdeki saatlerde endonezya&#x27;ya sevk etmeye başlamasının beklendiğini söyledi dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 25 Aralık 2026, 09:38</span>
+        </div>
+        <h3>Reuters: Türkiye S-400&#x27;leri Endonezya&#x27;ya transfer ediyor</h3>
+        <p>Biri ABD&#x27;li yetkili olmak üzere konuya yakın iki kaynak, Perşembe günü Reuters haber ajansına yaptığı açıklamada, Türkiye&#x27;nin Rus yapımı S-400 hava savunma sistemlerini önümüzdeki saatlerde Endonezya&#x27;ya sevk etmeye başlamasının beklendiğini söyledi</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 25 Aralık 2026, 09:38</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cr1554l0j4y8o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="dünya etnospor birliği başkanı necmeddin bilal erdoğan, putin ile görüştü dünya etnospor birliği başkanı necmeddin bilal erdoğan, rusya devlet başkanı vladimir putin ile bir araya geldi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 25 Aralık 2026, 12:53</span>
+        </div>
+        <h3>Dünya Etnospor Birliği Başkanı Necmeddin Bilal Erdoğan, Putin ile görüştü</h3>
+        <p>Dünya Etnospor Birliği Başkanı Necmeddin Bilal Erdoğan, Rusya Devlet Başkanı Vladimir Putin ile bir araya geldi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 25 Aralık 2026, 12:53</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/dunya-etnospor-birligi-baskani-necmeddin-bilal-erdogan-putin-ile-gorustu-967872.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kışın bağışıklığı güçlendirmek için yeşillik ve meyve tüketilmesi önerisi prof. dr. i̇smail özkaya, kış aylarında bağışıklık sisteminin güçlü tutulması için taze sebze ve meyve tüketiminin artırılması, haftada en az 2-3 gün balık yenilmesi tavsiyesinde bulundu. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 25 Aralık 2026, 12:21</span>
+        </div>
+        <h3>Kışın bağışıklığı güçlendirmek için yeşillik ve meyve tüketilmesi önerisi</h3>
+        <p>Prof. Dr. İsmail Özkaya, kış aylarında bağışıklık sisteminin güçlü tutulması için taze sebze ve meyve tüketiminin artırılması, haftada en az 2-3 gün balık yenilmesi tavsiyesinde bulundu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 25 Aralık 2026, 12:21</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/kisin-bagisikligi-guclendirmek-icin-yesillik-ve-meyve-tuketilmesi-onerisi/4170792" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">18 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="kişisel verileri yaymakla suçlanan i̇mamoğlu: &#x27;kamuya açık olmayan bir şeyi ifşa etmiş değilim&#x27; görevden uzaklaştırılan i̇stanbul büyükşehir belediye (i̇bb) başkanı ve cumhurbaşkanı adayı ekrem i̇mamoğlu, bugün silivri&#x27;de iki ayrı davada hakim karşısına çıkıyor. i̇mamoğlu&#x27;nun &quot;resmi belgede sahtecilik&quot; suçlamasıyla yargılandığı diploma davasının altıncı duruşması gerçekleşti. dava, 29 ocak&#x27;a ertelendi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 25 Aralık 2026, 14:47</span>
+        </div>
+        <h3>Kişisel verileri yaymakla suçlanan İmamoğlu: &#x27;Kamuya açık olmayan bir şeyi ifşa etmiş değilim&#x27;</h3>
+        <p>Görevden uzaklaştırılan İstanbul Büyükşehir Belediye (İBB) Başkanı ve cumhurbaşkanı adayı Ekrem İmamoğlu, bugün Silivri&#x27;de iki ayrı davada hakim karşısına çıkıyor. İmamoğlu&#x27;nun &quot;resmi belgede sahtecilik&quot; suçlamasıyla yargılandığı diploma davasının altıncı duruşması gerçekleşti. Dava, 29 Ocak&#x27;a ertelendi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 25 Aralık 2026, 14:47</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c83vvldve99po?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="2026&#x27;da iklim ve doğa alanında umut veren 10 gelişme bu yıl iklim değişikliğinin etkileri diğer yıllara kıyasla çok daha fazla hissedildi ancak bazı somut olumlu değişiklikler de yaşandı. gezegenimizin karşı karşıya olduğu bu krize sessizce çözüm getiren, iklim ve doğa alanındaki 10 çığır açıcı gelişme. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 25 Aralık 2026, 10:54</span>
+        </div>
+        <h3>2026&#x27;da iklim ve doğa alanında umut veren 10 gelişme</h3>
+        <p>Bu yıl iklim değişikliğinin etkileri diğer yıllara kıyasla çok daha fazla hissedildi ancak bazı somut olumlu değişiklikler de yaşandı. Gezegenimizin karşı karşıya olduğu bu krize sessizce çözüm getiren, iklim ve doğa alanındaki 10 çığır açıcı gelişme.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 25 Aralık 2026, 10:54</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmd77n2p7973o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="yrp&#x27;de istifaların ardından konuşan erbakan: &#x27;şahıslar gelip geçici olabilir ancak davamız bakidir&#x27; yeniden refah partisi (yrp) yönetiminde üst düzey istifaların ardından partinin genel başkanı fatih erdoğan, &quot;şahıslar gelip geçici olabilir ancak davamız bakidir&quot; dedi. kulislere yansıyan bilgilere göre yaşananların odağında ise suat kılıç ile i̇stanbul milletvekili doğan bekin arasında devam eden anlaşmazlık bulunuyor. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 25 Aralık 2026, 13:33</span>
+        </div>
+        <h3>YRP&#x27;de istifaların ardından konuşan Erbakan: &#x27;Şahıslar gelip geçici olabilir ancak davamız bakidir&#x27;</h3>
+        <p>Yeniden Refah Partisi (YRP) yönetiminde üst düzey istifaların ardından partinin Genel Başkanı Fatih Erdoğan, &quot;Şahıslar gelip geçici olabilir ancak davamız bakidir&quot; dedi. Kulislere yansıyan bilgilere göre yaşananların odağında ise Suat Kılıç ile İstanbul Milletvekili Doğan Bekin arasında devam eden anlaşmazlık bulunuyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 25 Aralık 2026, 13:33</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqz00m8ded18o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="46 ilde sahte ve kaçak içki operasyonlarında 148 şüpheliye adli işlem i̇çişleri bakanlığı, 46 ilde düzenlenen alkollü içki kaçakçılığı ve sahteciliği operasyonlarında 279 bin 195 litre sahte ve kaçak ürünün ele geçirildiğini, 148 şüpheli hakkında adli işlem yapıldığını açıkladı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 25 Aralık 2026, 14:15</span>
+        </div>
+        <h3>46 ilde sahte ve kaçak içki operasyonlarında 148 şüpheliye adli işlem</h3>
+        <p>İçişleri Bakanlığı, 46 ilde düzenlenen alkollü içki kaçakçılığı ve sahteciliği operasyonlarında 279 bin 195 litre sahte ve kaçak ürünün ele geçirildiğini, 148 şüpheli hakkında adli işlem yapıldığını açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 25 Aralık 2026, 14:15</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/46-ilde-sahte-ve-kacak-icki-operasyonlarinda-148-supheliye-adli-islem-967879.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇mamoğlu&#x27;nun kişisel verileri hukuka aykırı olarak yaymak suçundan yargılanmasına başlandı tutuklanmasının ardından i̇stanbul büyükşehir belediye başkanlığı (i̇bb) görevinden uzaklaştırılan ekrem i̇mamoğlu&#x27;nun, &quot;kişisel verileri hukuka aykırı olarak yaymak&quot; suçundan 7 yıla kadar hapis istemiyle yargılanmasına başlandı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 25 Aralık 2026, 14:32</span>
+        </div>
+        <h3>İmamoğlu&#x27;nun kişisel verileri hukuka aykırı olarak yaymak suçundan yargılanmasına başlandı</h3>
+        <p>Tutuklanmasının ardından İstanbul Büyükşehir Belediye Başkanlığı (İBB) görevinden uzaklaştırılan Ekrem İmamoğlu&#x27;nun, &quot;kişisel verileri hukuka aykırı olarak yaymak&quot; suçundan 7 yıla kadar hapis istemiyle yargılanmasına başlandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 25 Aralık 2026, 14:32</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/imamoglunun-kisisel-verileri-hukuka-aykiri-olarak-yaymak-sucundan-yargilanmasina-baslandi-967880.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="dışişleri bakanlığı, suriye&#x27;deki bombalı saldırıyı en güçlü şekilde kınadı dışişleri bakanlığı, suriye&#x27;nin başkenti şam&#x27;da dün düzenlenen bombalı saldırıyı en güçlü şekilde kınadı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 25 Aralık 2026, 14:46</span>
+        </div>
+        <h3>Dışişleri Bakanlığı, Suriye&#x27;deki bombalı saldırıyı en güçlü şekilde kınadı</h3>
+        <p>Dışişleri Bakanlığı, Suriye&#x27;nin başkenti Şam&#x27;da dün düzenlenen bombalı saldırıyı en güçlü şekilde kınadı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 25 Aralık 2026, 14:46</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-suriyedeki-bombali-saldiriyi-en-guclu-sekilde-kinadi/4170938" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="46 ildeki operasyonlarda 225 bin 331 litre sahte ve kaçak alkollü içki ele geçirildi i̇çişleri bakanlığı, 46 ilde &quot;alkollü içki kaçakçılığı ve sahteciliğine&quot; yönelik operasyonlar sonucu 225 bin 331 litre sahte ve kaçak alkollü içki ele geçirildiğini bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 25 Aralık 2026, 14:32</span>
+        </div>
+        <h3>46 ildeki operasyonlarda 225 bin 331 litre sahte ve kaçak alkollü içki ele geçirildi</h3>
+        <p>İçişleri Bakanlığı, 46 ilde &quot;alkollü içki kaçakçılığı ve sahteciliğine&quot; yönelik operasyonlar sonucu 225 bin 331 litre sahte ve kaçak alkollü içki ele geçirildiğini bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 25 Aralık 2026, 14:32</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/46-ildeki-operasyonlarda-225-bin-331-litre-sahte-ve-kacak-alkollu-icki-ele-gecirildi/4170925" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ekrem i̇mamoğlu&#x27;nun &quot;kişisel verileri hukuka aykırı olarak yaymak&quot; suçundan yargılanmasına başlandı tutuklanmasının ardından i̇stanbul büyükşehir belediye başkanlığı (i̇bb) görevinden uzaklaştırılan ekrem i̇mamoğlu&#x27;nun, &quot;kişisel verileri hukuka aykırı olarak yaymak&quot; suçundan 7 yıla kadar hapis istemiyle yargılanmasına başlandı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 25 Aralık 2026, 14:24</span>
+        </div>
+        <h3>Ekrem İmamoğlu&#x27;nun &quot;kişisel verileri hukuka aykırı olarak yaymak&quot; suçundan yargılanmasına başlandı</h3>
+        <p>Tutuklanmasının ardından İstanbul Büyükşehir Belediye Başkanlığı (İBB) görevinden uzaklaştırılan Ekrem İmamoğlu&#x27;nun, &quot;kişisel verileri hukuka aykırı olarak yaymak&quot; suçundan 7 yıla kadar hapis istemiyle yargılanmasına başlandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 25 Aralık 2026, 14:24</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ekrem-imamoglunun-kisisel-verileri-hukuka-aykiri-olarak-yaymak-sucundan-yargilanmasina-baslandi/4170917" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="&quot;i̇mamoğlu çıkar amaçlı suç örgütü&quot; davasının mütalaasında örgütün boğaziçi i̇mar müdürlüğündeki yapılanması anlatıldı &quot;i̇mamoğlu çıkar amaçlı suç örgütü&quot;ne ilişkin 37&#x27;si tutuklu 436 sanığın yargılandığı davada, cumhuriyet savcısının esas hakkındaki mütalaasında, örgütün boğaziçi i̇mar müdürlüğündeki yapılanması ve menfaat temin etme yöntemleri anlatıldı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 25 Aralık 2026, 12:43</span>
+        </div>
+        <h3>&quot;İmamoğlu çıkar amaçlı suç örgütü&quot; davasının mütalaasında örgütün Boğaziçi İmar Müdürlüğündeki yapılanması anlatıldı</h3>
+        <p>&quot;İmamoğlu çıkar amaçlı suç örgütü&quot;ne ilişkin 37&#x27;si tutuklu 436 sanığın yargılandığı davada, cumhuriyet savcısının esas hakkındaki mütalaasında, örgütün Boğaziçi İmar Müdürlüğündeki yapılanması ve menfaat temin etme yöntemleri anlatıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 25 Aralık 2026, 12:43</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-orgutun-bogazici-imar-mudurlugundeki-yapilanmasi-anlatildi/4170821" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="yağışlar ve altyapı çalışmalarıyla sivas 4 eylül barajı&#x27;nın doluluk oranı bir yılda 13 kat arttı sivas&#x27;ın içme suyu ihtiyacını karşılayan 4 eylül barajı&#x27;nda aralık 2025&#x27;te ayında yüzde 5 olarak ölçülen doluluk oranı, yağışlar ve belediyenin altyapı çalışmalarıyla su kaçaklarını azaltması sayesinde yaklaşık 13 kat artarak yüzde 70,14&#x27;e yükseldi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 25 Aralık 2026, 11:25</span>
+        </div>
+        <h3>Yağışlar ve altyapı çalışmalarıyla Sivas 4 Eylül Barajı&#x27;nın doluluk oranı bir yılda 13 kat arttı</h3>
+        <p>Sivas&#x27;ın içme suyu ihtiyacını karşılayan 4 Eylül Barajı&#x27;nda Aralık 2025&#x27;te ayında yüzde 5 olarak ölçülen doluluk oranı, yağışlar ve belediyenin altyapı çalışmalarıyla su kaçaklarını azaltması sayesinde yaklaşık 13 kat artarak yüzde 70,14&#x27;e yükseldi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 25 Aralık 2026, 11:25</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/yagislar-ve-altyapi-calismalariyla-sivas-4-eylul-barajinin-doluluk-orani-bir-yilda-13-kat-artti/4170727" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="meb&#x27;in akran zorbalığıyla mücadele çalışmalarında bu yıl 6,2 milyondan fazla öğrenciye ulaşıldı milli eğitim bakanlığınca (meb) bu yıl 81 ilde akran zorbalığının önlenmesine yönelik yürütülen rehberlik ve psikolojik danışma çalışmalarıyla 6 milyon 212 bin 962 öğrenciye ulaşıldı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 25 Aralık 2026, 11:23</span>
+        </div>
+        <h3>MEB&#x27;in akran zorbalığıyla mücadele çalışmalarında bu yıl 6,2 milyondan fazla öğrenciye ulaşıldı</h3>
+        <p>Milli Eğitim Bakanlığınca (MEB) bu yıl 81 ilde akran zorbalığının önlenmesine yönelik yürütülen rehberlik ve psikolojik danışma çalışmalarıyla 6 milyon 212 bin 962 öğrenciye ulaşıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 25 Aralık 2026, 11:23</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/mebin-akran-zorbaligiyla-mucadele-calismalarinda-bu-yil-6-2-milyondan-fazla-ogrenciye-ulasildi/4170721" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="dünyanın sarsılmaz görünen güçleri neden sanıldığından daha kırılgan olabilir? bbc dünya haberleri editörü john simpson, 60 yıllık meslek hayatındaki tanıklıklarından yola çıkarak dünyanın en güçlü siyasi sistemlerinin neden sanıldığından daha kırılgan olabileceğini anlatıyor genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 25 Aralık 2026, 03:46</span>
+        </div>
+        <h3>Dünyanın sarsılmaz görünen güçleri neden sanıldığından daha kırılgan olabilir?</h3>
+        <p>BBC Dünya Haberleri Editörü John Simpson, 60 yıllık meslek hayatındaki tanıklıklarından yola çıkarak dünyanın en güçlü siyasi sistemlerinin neden sanıldığından daha kırılgan olabileceğini anlatıyor</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 25 Aralık 2026, 03:46</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqkggr4w08jxo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="hollanda&#x27;da meta&#x27;nın akıllı gözlüklerine satış yasağı hollanda&#x27;da mahkeme, meta&#x27;nın kameralı akıllı gözlüklerinin mahremiyeti korumaya yönelik yeterli önlemler alınmadan satışa sunulduğuna hükmetti ve ülke genelinde gözlüklerin satışı yasaklandı genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 25 Aralık 2026, 00:06</span>
+        </div>
+        <h3>Hollanda&#x27;da Meta&#x27;nın akıllı gözlüklerine satış yasağı</h3>
+        <p>Hollanda&#x27;da mahkeme, Meta&#x27;nın kameralı akıllı gözlüklerinin mahremiyeti korumaya yönelik yeterli önlemler alınmadan satışa sunulduğuna hükmetti ve ülke genelinde gözlüklerin satışı yasaklandı</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 25 Aralık 2026, 00:06</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c3j44v0p2gyjo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="okul kahramanından yılan avcısına: dev pitonları elleriyle yakalayan adam doğaya tutkuyla bağlı yalnız bir çocuktan sosyal medya fenomeni haline gelen gongo, istemeden de olsa porto riko&#x27;nun gayri resmi yılan avcısı oldu. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 25 Aralık 2026, 10:03</span>
+        </div>
+        <h3>Okul kahramanından yılan avcısına: Dev pitonları elleriyle yakalayan adam</h3>
+        <p>Doğaya tutkuyla bağlı yalnız bir çocuktan sosyal medya fenomeni haline gelen Gongo, istemeden de olsa Porto Riko&#x27;nun gayri resmi yılan avcısı oldu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 25 Aralık 2026, 10:03</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cv1jjrn0d03go?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="yunanistan&#x27;da grip ve covid19 vakalarındaki artış nedeniyle hastaneler alarma geçti yunanistan&#x27;da grip ve covid-19 vakalarındaki artış nedeniyle hastanelerde yoğunluk yaşanırken uzmanlar, salgının noel ve yılbaşı tatilinin ardından zirveye ulaşabileceği uyarısında bulundu. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 25 Aralık 2026, 14:17</span>
+        </div>
+        <h3>Yunanistan&#x27;da grip ve COVID19 vakalarındaki artış nedeniyle hastaneler alarma geçti</h3>
+        <p>Yunanistan&#x27;da grip ve COVID-19 vakalarındaki artış nedeniyle hastanelerde yoğunluk yaşanırken uzmanlar, salgının Noel ve yılbaşı tatilinin ardından zirveye ulaşabileceği uyarısında bulundu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 25 Aralık 2026, 14:17</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/yunanistanda-grip-ve-covid-19-vakalarindaki-artis-nedeniyle-hastaneler-alarma-gecti-967878.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tüketicinin korunmasına yönelik idari para cezaları artırıldı tüketicinin korunması hakkında kanun kapsamındaki idari para cezalarında yeniden değerleme oranında artışa gidildi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 25 Aralık 2026, 13:45</span>
+        </div>
+        <h3>Tüketicinin korunmasına yönelik idari para cezaları artırıldı</h3>
+        <p>Tüketicinin Korunması Hakkında Kanun kapsamındaki idari para cezalarında yeniden değerleme oranında artışa gidildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 25 Aralık 2026, 13:45</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-967876.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="milli i̇stihbarat akademisi ilk mezunlarını verdi milli i̇stihbarat akademisi (mi̇a), bugün düzenlenen törenle ilk mezunlarını verdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 25 Aralık 2026, 14:11</span>
+        </div>
+        <h3>Milli İstihbarat Akademisi ilk mezunlarını verdi</h3>
+        <p>Milli İstihbarat Akademisi (MİA), bugün düzenlenen törenle ilk mezunlarını verdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 25 Aralık 2026, 14:11</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/milli-istihbarat-akademisi-ilk-mezunlarini-verdi/4170910" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="konya&#x27;da kısmen çöken 6 katlı binanın enkazı kaldırıldı konya&#x27;nın karatay ilçesinde kısmen çöken 6 katlı binanın yıkım ve enkaz kaldırma çalışmaları tamamlandı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 25 Aralık 2026, 13:38</span>
+        </div>
+        <h3>Konya&#x27;da kısmen çöken 6 katlı binanın enkazı kaldırıldı</h3>
+        <p>Konya&#x27;nın Karatay ilçesinde kısmen çöken 6 katlı binanın yıkım ve enkaz kaldırma çalışmaları tamamlandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 25 Aralık 2026, 13:38</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-6-katli-binanin-enkazi-kaldirildi/4170885" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">SPOR</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="brezilya futbol takımının 71 ölümle sonuçlanan uçak kazasından 6 kişi nasıl sağ çıktı? arjantinli bir gazeteci, chapecoense takımını taşıyan uçağın düşüşünü ve altı kişinin hayatta kalmasını mümkün kılan koşulları 10 yıl boyunca araştırdı. spor bbc türkçe" data-category="spor">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">SPOR</span>
+            <span class="source source-inline">BBC Türkçe · 25 Aralık 2026, 09:39</span>
+        </div>
+        <h3>Brezilya futbol takımının 71 ölümle sonuçlanan uçak kazasından 6 kişi nasıl sağ çıktı?</h3>
+        <p>Arjantinli bir gazeteci, Chapecoense takımını taşıyan uçağın düşüşünü ve altı kişinin hayatta kalmasını mümkün kılan koşulları 10 yıl boyunca araştırdı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 25 Aralık 2026, 09:39</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c9n77mem24m1o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="i̇stanbul&#x27;da fahiş fiyat denetimleri devam ediyor i̇stanbul ticaret müdürlüğü ekipleri, tüketici haklarının korunması ve piyasada adil fiyat oluşumunun sağlanması amacıyla kent genelinde fiyat denetimlerini yoğun şekilde sürdürüyor. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 25 Aralık 2026, 13:46</span>
+        </div>
+        <h3>İstanbul&#x27;da fahiş fiyat denetimleri devam ediyor</h3>
+        <p>İstanbul Ticaret Müdürlüğü ekipleri, tüketici haklarının korunması ve piyasada adil fiyat oluşumunun sağlanması amacıyla kent genelinde fiyat denetimlerini yoğun şekilde sürdürüyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 25 Aralık 2026, 13:46</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/istanbulda-fahis-fiyat-denetimleri-devam-ediyor-967877.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
