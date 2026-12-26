@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">26 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">26 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 30</span><span class="stat-item"><strong>teknoloji</strong> 2</span><span class="stat-item"><strong>ekonomi</strong> 1</span><span class="stat-item"><strong>dünya</strong> 8</span><span class="stat-item"><strong>genel</strong> 18</span><span class="stat-item"><strong>gümrük</strong> 1</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">TEKNOLOJI</span>
+        </div>
+        <h3>Sadece Wi-Fi modemiyle duvarların arkasındakini görmeyi sağlayan teknoloji</h3>
+        <p>Bilim insanları, duvarların arkasını görebilen teknolojiler geliştirme konusunda ilerleme kaydediyor. Bunun için ısı yerine Işıkla Algılama ve Mesafe Ölçümü (Lidar), radar ve hatta Wi-Fi sinyallerinden yararlanıyorlar. Bu teknolojiler erken geliştirme aşamalarında olsa da yapay zeka sayesinde doğrulukları artıyor.</p>
+        <div class="card-footer">
+            <span class="source">BBC Türkçe · 26 Aralık 2026, 11:09</span>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c5rmm2mmp9n7o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">BBC Türkçe · 25 Aralık 2026, 18:52</span>
+            </div>
+            <h3>Çin: ABD&#x27;nin yeni çip yasası küresel ekonomide kaosa yol açabilir</h3>
+            <p>Çin, ABD&#x27;nin çip ihracatına yönelik yeni kısıtlamalarının yasalaşması halinde &quot;uluslararası tedarik zincirlerinde büyük çaplı aksamalara ve kaosa&quot; yol açacağı uyarısında bulundu. Trump yeni yasaların büyük çaplı bir ticaret savaşına sebep olabileceğini söyledi.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cmn44xxqz5p9o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">Anadolu Ajansı · 26 Aralık 2026, 12:47</span>
+            </div>
+            <h3>Uludağ&#x27;da arızalanan telesiyejde mahsur kalanlar için kurtarma çalışması başlatıldı</h3>
+            <p>İçişleri Bakanı Mustafa Çiftçi, Uludağ&#x27;da arızalanan telesiyejde mahsur kalan 64 kişiden 48&#x27;inin kurtarıldığını, diğer 16 kişinin tahliyesi için 8 istasyon kurularak, arama kurtarma çalışmalarının sürdürüldüğünü bildirdi.</p>
+            <a class="read-link" href="https://www.aa.com.tr/tr/gundem/uludagda-arizalanan-telesiyejde-mahsur-kalanlar-icin-kurtarma-calismasi-baslatildi/4171625" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">BBC Türkçe · 25 Aralık 2026, 18:56</span>
+            </div>
+            <h3>İki duruşmada hakim karşısına çıkan İmamoğlu savunmasında neler söyledi?</h3>
+            <p>Görevden uzaklaştırılan İstanbul Büyükşehir Belediye (İBB) Başkanı ve cumhurbaşkanı adayı Ekrem İmamoğlu, bugün Silivri&#x27;de iki ayrı davada hakim karşısına çıkıyor. İmamoğlu&#x27;nun &quot;resmi belgede sahtecilik&quot; suçlamasıyla yargılandığı diploma davasının altıncı duruşması gerçekleşti. Dava, 29 Ocak&#x27;a ertelendi.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c83vvldve99po?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">TRT Haber · 26 Aralık 2026, 12:36</span>
+            </div>
+            <h3>İstanbul Havalimanı&#x27;nda yılda 110120 bin eşya unutuluyor</h3>
+            <p>İstanbul Havalimanı&#x27;nda günde ortalama 350 eşya Kayıp ve Buluntu Eşya Birimine teslim ediliyor. Gözlükten laptoba, araç lastiğinden derin dondurucuya kadar yılda 110-120 bin eşyanın unutulduğu terminalde, her 100 eşyadan 77&#x27;si için hiç başvuru yapılmıyor.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/istanbul-havalimaninda-yilda-110-120-bin-esya-unutuluyor-967972.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">2 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="sadece wi-fi modemiyle duvarların arkasındakini görmeyi sağlayan teknoloji bilim insanları, duvarların arkasını görebilen teknolojiler geliştirme konusunda ilerleme kaydediyor. bunun için ısı yerine işıkla algılama ve mesafe ölçümü (lidar), radar ve hatta wi-fi sinyallerinden yararlanıyorlar. bu teknolojiler erken geliştirme aşamalarında olsa da yapay zeka sayesinde doğrulukları artıyor. teknoloji bbc türkçe" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">BBC Türkçe · 26 Aralık 2026, 11:09</span>
+        </div>
+        <h3>Sadece Wi-Fi modemiyle duvarların arkasındakini görmeyi sağlayan teknoloji</h3>
+        <p>Bilim insanları, duvarların arkasını görebilen teknolojiler geliştirme konusunda ilerleme kaydediyor. Bunun için ısı yerine Işıkla Algılama ve Mesafe Ölçümü (Lidar), radar ve hatta Wi-Fi sinyallerinden yararlanıyorlar. Bu teknolojiler erken geliştirme aşamalarında olsa da yapay zeka sayesinde doğrulukları artıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 26 Aralık 2026, 11:09</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c5rmm2mmp9n7o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="belçika&#x27;da siber saldırıların hedefi olan kurum ve kuruluşlara iktidar ortağı mr de eklendi son haftalarda kamu kurumları ve çok sayıda şirketin siber saldırıya uğradığı belçika&#x27;da, koalisyon hükümetinin ortaklarından reformist hareket (mr) partisinin üyeleri ve yöneticilerine ait kişisel veriler de bilgisayar korsanlarınca ele geçirildi. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 26 Aralık 2026, 14:11</span>
+        </div>
+        <h3>Belçika&#x27;da siber saldırıların hedefi olan kurum ve kuruluşlara iktidar ortağı MR de eklendi</h3>
+        <p>Son haftalarda kamu kurumları ve çok sayıda şirketin siber saldırıya uğradığı Belçika&#x27;da, koalisyon hükümetinin ortaklarından Reformist Hareket (MR) partisinin üyeleri ve yöneticilerine ait kişisel veriler de bilgisayar korsanlarınca ele geçirildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 26 Aralık 2026, 14:11</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/belcikada-siber-saldirilarin-hedefi-olan-kurum-ve-kuruluslara-iktidar-ortagi-mr-de-eklendi-967978.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="çin: abd&#x27;nin yeni çip yasası küresel ekonomide kaosa yol açabilir çin, abd&#x27;nin çip ihracatına yönelik yeni kısıtlamalarının yasalaşması halinde &quot;uluslararası tedarik zincirlerinde büyük çaplı aksamalara ve kaosa&quot; yol açacağı uyarısında bulundu. trump yeni yasaların büyük çaplı bir ticaret savaşına sebep olabileceğini söyledi. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 25 Aralık 2026, 18:52</span>
+        </div>
+        <h3>Çin: ABD&#x27;nin yeni çip yasası küresel ekonomide kaosa yol açabilir</h3>
+        <p>Çin, ABD&#x27;nin çip ihracatına yönelik yeni kısıtlamalarının yasalaşması halinde &quot;uluslararası tedarik zincirlerinde büyük çaplı aksamalara ve kaosa&quot; yol açacağı uyarısında bulundu. Trump yeni yasaların büyük çaplı bir ticaret savaşına sebep olabileceğini söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 25 Aralık 2026, 18:52</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmn44xxqz5p9o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">8 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="uludağ&#x27;da arızalanan telesiyejde mahsur kalanlar için kurtarma çalışması başlatıldı i̇çişleri bakanı mustafa çiftçi, uludağ&#x27;da arızalanan telesiyejde mahsur kalan 64 kişiden 48&#x27;inin kurtarıldığını, diğer 16 kişinin tahliyesi için 8 istasyon kurularak, arama kurtarma çalışmalarının sürdürüldüğünü bildirdi. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 26 Aralık 2026, 12:47</span>
+        </div>
+        <h3>Uludağ&#x27;da arızalanan telesiyejde mahsur kalanlar için kurtarma çalışması başlatıldı</h3>
+        <p>İçişleri Bakanı Mustafa Çiftçi, Uludağ&#x27;da arızalanan telesiyejde mahsur kalan 64 kişiden 48&#x27;inin kurtarıldığını, diğer 16 kişinin tahliyesi için 8 istasyon kurularak, arama kurtarma çalışmalarının sürdürüldüğünü bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 26 Aralık 2026, 12:47</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/uludagda-arizalanan-telesiyejde-mahsur-kalanlar-icin-kurtarma-calismasi-baslatildi/4171625" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇stanbul havalimanı&#x27;nda yılda 110120 bin eşya unutuluyor i̇stanbul havalimanı&#x27;nda günde ortalama 350 eşya kayıp ve buluntu eşya birimine teslim ediliyor. gözlükten laptoba, araç lastiğinden derin dondurucuya kadar yılda 110-120 bin eşyanın unutulduğu terminalde, her 100 eşyadan 77&#x27;si için hiç başvuru yapılmıyor. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 26 Aralık 2026, 12:36</span>
+        </div>
+        <h3>İstanbul Havalimanı&#x27;nda yılda 110120 bin eşya unutuluyor</h3>
+        <p>İstanbul Havalimanı&#x27;nda günde ortalama 350 eşya Kayıp ve Buluntu Eşya Birimine teslim ediliyor. Gözlükten laptoba, araç lastiğinden derin dondurucuya kadar yılda 110-120 bin eşyanın unutulduğu terminalde, her 100 eşyadan 77&#x27;si için hiç başvuru yapılmıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 26 Aralık 2026, 12:36</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/istanbul-havalimaninda-yilda-110-120-bin-esya-unutuluyor-967972.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="rusya adli makamlarınca uluslararası seviyede aranan sergey magin, antalya&#x27;da yakalandı i̇çişleri bakanlığı, rusya adli makamlarınca &quot;suç örgütü üyeliği ve kara para aklama&quot; suçlarından difüzyon mesajıyla uluslararası seviyede aranan sergey magin&#x27;in, antalya&#x27;da yakalandığını bildirdi. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 26 Aralık 2026, 13:35</span>
+        </div>
+        <h3>Rusya adli makamlarınca uluslararası seviyede aranan Sergey Magin, Antalya&#x27;da yakalandı</h3>
+        <p>İçişleri Bakanlığı, Rusya adli makamlarınca &quot;suç örgütü üyeliği ve kara para aklama&quot; suçlarından difüzyon mesajıyla uluslararası seviyede aranan Sergey Magin&#x27;in, Antalya&#x27;da yakalandığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 26 Aralık 2026, 13:35</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/rusya-adli-makamlarinca-uluslararasi-seviyede-aranan-sergey-magin-antalyada-yakalandi/4171656" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="abd ile küba arasında gerilim neden yüksek? abd başkanı donald trump&#x27;ın küba&#x27;ya yönelik askeri müdahale tehditleri ve amerikan ordusunun ada yakınlarında düzenlediği tatbikatlar, iki ülke arasındaki gerilimi tırmandırıyor dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 26 Aralık 2026, 05:00</span>
+        </div>
+        <h3>ABD ile Küba arasında gerilim neden yüksek?</h3>
+        <p>ABD Başkanı Donald Trump&#x27;ın Küba&#x27;ya yönelik askeri müdahale tehditleri ve Amerikan ordusunun ada yakınlarında düzenlediği tatbikatlar, iki ülke arasındaki gerilimi tırmandırıyor</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 26 Aralık 2026, 05:00</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cklyy480g38qo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="rusya, noel ateşkesinin sona ermesiyle ukrayna genelinde yeniden saldırılara başladı rusya, iki günlük noel ateşkesinin 25 aralık cuma gecesi sona ermesinin ardından ukrayna genelinde saldırılarına yeniden başladı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 26 Aralık 2026, 13:30</span>
+        </div>
+        <h3>Rusya, Noel ateşkesinin sona ermesiyle Ukrayna genelinde yeniden saldırılara başladı</h3>
+        <p>Rusya, iki günlük Noel ateşkesinin 25 Aralık Cuma gecesi sona ermesinin ardından Ukrayna genelinde saldırılarına yeniden başladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 26 Aralık 2026, 13:30</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/crq88vvlj2eeo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="milli hızlı tren tüm testlerden geçti ulaştırma ve altyapı bakanı abdulkadir uraloğlu, 225 kilometre hız kapasiteli milli hızlı trenin tüm testleri başarıyla tamamladığını ve test sürecinde 36 bin 200 kilometre katettiğini açıkladı. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 26 Aralık 2026, 13:27</span>
+        </div>
+        <h3>Milli hızlı tren tüm testlerden geçti</h3>
+        <p>Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 225 kilometre hız kapasiteli milli hızlı trenin tüm testleri başarıyla tamamladığını ve test sürecinde 36 bin 200 kilometre katettiğini açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 26 Aralık 2026, 13:27</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/milli-hizli-tren-tum-testlerden-gecti-967976.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="uludağda telesiyej arızası: 48 kişi kurtarıldı uludağ&#x27;da arızalanan telesiyejde mahsur kalan vatandaşların kurtarılması için çalışma başlatıldı. mahsur kalan vatandaşların 48&#x27;i kurtarılırken kalan 16 kişi için çalışmalar devam ediyor. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 26 Aralık 2026, 12:53</span>
+        </div>
+        <h3>Uludağda telesiyej arızası: 48 kişi kurtarıldı</h3>
+        <p>Uludağ&#x27;da arızalanan telesiyejde mahsur kalan vatandaşların kurtarılması için çalışma başlatıldı. Mahsur kalan vatandaşların 48&#x27;i kurtarılırken kalan 16 kişi için çalışmalar devam ediyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 26 Aralık 2026, 12:53</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/uludagda-telesiyej-arizasi-48-kisi-kurtarildi-967974.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="&quot;dalgıçlı uyuşturucu sevkiyatı&quot; sanıkları için 45 yıl hapis istemi kırklareli&#x27;nde, bulgaristan&#x27;dan dalgıçlar ve deniz araçları kullanılarak uyuşturucu getirildiği iddiasına ilişkin 3&#x27;ü tutuklu 8 sanık hakkında dava açıldı. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 26 Aralık 2026, 12:26</span>
+        </div>
+        <h3>&quot;Dalgıçlı uyuşturucu sevkiyatı&quot; sanıkları için 45 yıl hapis istemi</h3>
+        <p>Kırklareli&#x27;nde, Bulgaristan&#x27;dan dalgıçlar ve deniz araçları kullanılarak uyuşturucu getirildiği iddiasına ilişkin 3&#x27;ü tutuklu 8 sanık hakkında dava açıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 26 Aralık 2026, 12:26</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/dalgicli-uyusturucu-sevkiyati-saniklari-icin-45-yil-hapis-istemi/4171610" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">18 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="i̇ki duruşmada hakim karşısına çıkan i̇mamoğlu savunmasında neler söyledi? görevden uzaklaştırılan i̇stanbul büyükşehir belediye (i̇bb) başkanı ve cumhurbaşkanı adayı ekrem i̇mamoğlu, bugün silivri&#x27;de iki ayrı davada hakim karşısına çıkıyor. i̇mamoğlu&#x27;nun &quot;resmi belgede sahtecilik&quot; suçlamasıyla yargılandığı diploma davasının altıncı duruşması gerçekleşti. dava, 29 ocak&#x27;a ertelendi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 25 Aralık 2026, 18:56</span>
+        </div>
+        <h3>İki duruşmada hakim karşısına çıkan İmamoğlu savunmasında neler söyledi?</h3>
+        <p>Görevden uzaklaştırılan İstanbul Büyükşehir Belediye (İBB) Başkanı ve cumhurbaşkanı adayı Ekrem İmamoğlu, bugün Silivri&#x27;de iki ayrı davada hakim karşısına çıkıyor. İmamoğlu&#x27;nun &quot;resmi belgede sahtecilik&quot; suçlamasıyla yargılandığı diploma davasının altıncı duruşması gerçekleşti. Dava, 29 Ocak&#x27;a ertelendi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 25 Aralık 2026, 18:56</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c83vvldve99po?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="endonezya, türkiye&#x27;den s-400 hava savunma sistemi satın alma haberlerini yalanladı endonezya, 26 aralık cumartesi günü yaptığı açıklamada, türkiye&#x27;den rus yapımı s-400 hava savunma sistemlerini satın almayı planlamadığını belirtti, sistemlerin devrine ilişkin reuters haberini yalanladı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 26 Aralık 2026, 13:14</span>
+        </div>
+        <h3>Endonezya, Türkiye&#x27;den S-400 hava savunma sistemi satın alma haberlerini yalanladı</h3>
+        <p>Endonezya, 26 Aralık Cumartesi günü yaptığı açıklamada, Türkiye&#x27;den Rus yapımı S-400 hava savunma sistemlerini satın almayı planlamadığını belirtti, sistemlerin devrine ilişkin Reuters haberini yalanladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 26 Aralık 2026, 13:14</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/crjee91111wqo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="dünyanın en tehlikeli yerlerinden birinde muhtaçlara kapısını açan kadın unhcr ödülüne layık görülen toplum lideri santos, bbc&#x27;ye yaptığı açıklamada, &quot;korkunun bizi engellemesine izin veremeyiz&quot; diyor. santos, şiddet olaylarının yoğun yaşandığı mahallesinde, savunmasız kadınlara ve çocuklara evinin kapılarını açıyor. sokaklardan ve çeteler tarafından zorlanma tehdidinden uzak bir alternatif sunuyor. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 26 Aralık 2026, 13:23</span>
+        </div>
+        <h3>Dünyanın en tehlikeli yerlerinden birinde muhtaçlara kapısını açan kadın</h3>
+        <p>UNHCR ödülüne layık görülen toplum lideri Santos, BBC&#x27;ye yaptığı açıklamada, &quot;Korkunun bizi engellemesine izin veremeyiz&quot; diyor. Santos, şiddet olaylarının yoğun yaşandığı mahallesinde, savunmasız kadınlara ve çocuklara evinin kapılarını açıyor. Sokaklardan ve çeteler tarafından zorlanma tehdidinden uzak bir alternatif sunuyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 26 Aralık 2026, 13:23</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cq78233nz1dmo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="özgür özel ziyareti sonrasında mansur yavaş: &#x27;parti değişikliği söz konusu değil&#x27; ankara büyükşehir belediye başkanı mansur yavaş, kendisi gibi chp&#x27;den istifa ederek yoluna bağımsız devam eden beş ilçe belediye başkanıyla birlikte yeni parti genel merkezi&#x27;nde genel başkan özgür özel&#x27;i ziyaret etti. yavaş, görüşme sonrasında yaptığı açıklamada yeni parti&#x27;ye ya da akp&#x27;ye geçmesinin söz konusu olmadığını söyledi. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 25 Aralık 2026, 16:37</span>
+        </div>
+        <h3>Özgür Özel ziyareti sonrasında Mansur Yavaş: &#x27;Parti değişikliği söz konusu değil&#x27;</h3>
+        <p>Ankara Büyükşehir Belediye Başkanı Mansur Yavaş, kendisi gibi CHP&#x27;den istifa ederek yoluna bağımsız devam eden beş ilçe belediye başkanıyla birlikte Yeni Parti Genel Merkezi&#x27;nde Genel Başkan Özgür Özel&#x27;i ziyaret etti. Yavaş, görüşme sonrasında yaptığı açıklamada Yeni Parti&#x27;ye ya da AKP&#x27;ye geçmesinin söz konusu olmadığını söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 25 Aralık 2026, 16:37</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqm22e840pdxo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı recep tayyip erdoğan konuşuyor cumhurbaşkanı recep tayyip erdoğan, i̇zmir eğitim yatırımları toplu açılış töreni&#x27;nde konuşuyor. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 26 Aralık 2026, 13:31</span>
+        </div>
+        <h3>Cumhurbaşkanı Recep Tayyip Erdoğan konuşuyor</h3>
+        <p>Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir Eğitim Yatırımları Toplu Açılış Töreni&#x27;nde konuşuyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 26 Aralık 2026, 13:31</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/cumhurbaskani-recep-tayyip-erdogan-konusuyor-967977.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="canli- cumhurbaşkanı erdoğan konuşuyor cumhurbaşkanı recep tayyip erdoğan, konak meydanı’nda &quot;i̇zmir eğitim yatırımları toplu açılış töreni&quot;nde konuşuyor. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 26 Aralık 2026, 13:15</span>
+        </div>
+        <h3>CANLI- Cumhurbaşkanı Erdoğan konuşuyor</h3>
+        <p>Cumhurbaşkanı Recep Tayyip Erdoğan, Konak Meydanı’nda &quot;İzmir Eğitim Yatırımları Toplu Açılış Töreni&quot;nde konuşuyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 26 Aralık 2026, 13:15</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4171644" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bilirkişilere 2027&#x27;de ödenecek ücretler belli oldu adalet bakanlığınca hazırlanan &quot;2027 yılı bilirkişilik asgari ücret tarifesi&quot; resmi gazete&#x27;de yayımlandı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 26 Aralık 2026, 12:53</span>
+        </div>
+        <h3>Bilirkişilere 2027&#x27;de ödenecek ücretler belli oldu</h3>
+        <p>Adalet Bakanlığınca hazırlanan &quot;2027 Yılı Bilirkişilik Asgari Ücret Tarifesi&quot; Resmi Gazete&#x27;de yayımlandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 26 Aralık 2026, 12:53</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/bilirkisilere-2027de-odenecek-ucretler-belli-oldu/4171632" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="hava kuvvetleri komutanlığına ait uçaklar romanya hava sahasında eğitim uçuşuna katıldı hava kuvvetleri komutanlığına ait 2 f-16 savaş uçağı, 1 kc-135r tanker uçağı ve havadan i̇hbar ve kontrol (hi̇k) uçağı, romanya hava sahasında gerçekleştirilen eğitim faaliyetine katıldı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 26 Aralık 2026, 12:32</span>
+        </div>
+        <h3>Hava Kuvvetleri Komutanlığına ait uçaklar Romanya hava sahasında eğitim uçuşuna katıldı</h3>
+        <p>Hava Kuvvetleri Komutanlığına ait 2 F-16 savaş uçağı, 1 KC-135R tanker uçağı ve Havadan İhbar ve Kontrol (HİK) uçağı, Romanya hava sahasında gerçekleştirilen eğitim faaliyetine katıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 26 Aralık 2026, 12:32</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/hava-kuvvetleri-komutanligina-ait-ucaklar-romanya-hava-sahasinda-egitim-ucusuna-katildi/4171617" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="anadolu&#x27;daki saga çekirgelerinin geçmişi 20 milyon yıl öncesine uzanıyor prof. dr. deniz şirin ve ekibinin yürüttüğü araştırmada, iri yapılı ve avcı özellikleriyle bilinen saga cinsi çekirgelerin anadolu&#x27;daki evrimsel geçmişinin yaklaşık 20 milyon yıl öncesine uzandığı belirlendi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 26 Aralık 2026, 11:45</span>
+        </div>
+        <h3>Anadolu&#x27;daki Saga çekirgelerinin geçmişi 20 milyon yıl öncesine uzanıyor</h3>
+        <p>Prof. Dr. Deniz Şirin ve ekibinin yürüttüğü araştırmada, iri yapılı ve avcı özellikleriyle bilinen Saga cinsi çekirgelerin Anadolu&#x27;daki evrimsel geçmişinin yaklaşık 20 milyon yıl öncesine uzandığı belirlendi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 26 Aralık 2026, 11:45</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/anadoludaki-saga-cekirgelerinin-gecmisi-20-milyon-yil-oncesine-uzaniyor/4171581" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="amazon ormanları&#x27;nda izole bir kabile dışarıyla temas kurdu: şimdi ne yapmalı? brezilya&#x27;da dış dünyayla teması olmayan yerli topluluklardan birinin dışarıyla temas kurması, ülkenin bu topluluklara yönelik politikası hakkında soru işaretleri yarattı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 26 Aralık 2026, 11:11</span>
+        </div>
+        <h3>Amazon Ormanları&#x27;nda izole bir kabile dışarıyla temas kurdu: Şimdi ne yapmalı?</h3>
+        <p>Brezilya&#x27;da dış dünyayla teması olmayan yerli topluluklardan birinin dışarıyla temas kurması, ülkenin bu topluluklara yönelik politikası hakkında soru işaretleri yarattı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 26 Aralık 2026, 11:11</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqe99jlz02mpo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇bb&#x27;de &#x27;kripto para soruşturması&#x27; kapsamında 14 kişi tutuklandı i̇stanbul büyükşehir belediyesi&#x27;nde suç gelirlerinin kripto para aracılığıyla yurt dışına aktarıldığı iddialarıyla ilgili soruşturma kapsamında gözaltına alınan şüphelilerden 14&#x27;ü tutuklandı genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 26 Aralık 2026, 03:50</span>
+        </div>
+        <h3>İBB&#x27;de &#x27;kripto para soruşturması&#x27; kapsamında 14 kişi tutuklandı</h3>
+        <p>İstanbul Büyükşehir Belediyesi&#x27;nde suç gelirlerinin kripto para aracılığıyla yurt dışına aktarıldığı iddialarıyla ilgili soruşturma kapsamında gözaltına alınan şüphelilerden 14&#x27;ü tutuklandı</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 26 Aralık 2026, 03:50</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ckedqp1136jwo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="yiyecek içecek sektöründen 27 teşebbüse rekabet soruşturması rekabet kurulu, yiyecek ve içecek sektöründe faaliyet gösteren 27 teşebbüs hakkında kapsamlı soruşturma başlatılmasına karar verdi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 26 Aralık 2026, 13:26</span>
+        </div>
+        <h3>Yiyecek içecek sektöründen 27 teşebbüse rekabet soruşturması</h3>
+        <p>Rekabet Kurulu, yiyecek ve içecek sektöründe faaliyet gösteren 27 teşebbüs hakkında kapsamlı soruşturma başlatılmasına karar verdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 26 Aralık 2026, 13:26</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/yiyecek-icecek-sektorunden-27-tesebbuse-rekabet-sorusturmasi-967975.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="gazze&#x27;de katil i̇srail saldırılarında hayatını kaybedenlerin sayısı 74 bin 982&#x27;ye yükseldi katil i̇srail&#x27;in ateşkese rağman gazze şeridi&#x27;ne yönelik saldırılarında hayatını kaybedenlerin sayısı 74 bin 982&#x27;ye yükseldi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 26 Aralık 2026, 12:53</span>
+        </div>
+        <h3>Gazze&#x27;de katil İsrail saldırılarında hayatını kaybedenlerin sayısı 74 bin 982&#x27;ye yükseldi</h3>
+        <p>Katil İsrail&#x27;in ateşkese rağman Gazze Şeridi&#x27;ne yönelik saldırılarında hayatını kaybedenlerin sayısı 74 bin 982&#x27;ye yükseldi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 26 Aralık 2026, 12:53</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/gazzede-katil-israil-saldirilarinda-hayatini-kaybedenlerin-sayisi-74-bin-982ye-yukseldi-967973.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="türksat&#x27;ın yerli dijital altyapısı, kamunun verilerini güvence altına aldı türksat&#x27;ın yerli imkanlarla geliştirdiği ve yakın zamanda kullanıma sunduğu dijital arşiv sistemi ile kamu kurumlarının maddi ortamdaki arşiv niteliğindeki belgeleri güvenli şekilde saklanıyor. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 26 Aralık 2026, 12:31</span>
+        </div>
+        <h3>TÜRKSAT&#x27;ın yerli dijital altyapısı, kamunun verilerini güvence altına aldı</h3>
+        <p>TÜRKSAT&#x27;ın yerli imkanlarla geliştirdiği ve yakın zamanda kullanıma sunduğu Dijital Arşiv Sistemi ile kamu kurumlarının maddi ortamdaki arşiv niteliğindeki belgeleri güvenli şekilde saklanıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 26 Aralık 2026, 12:31</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/bilim-teknoloji/turksatin-yerli-dijital-altyapisi-kamunun-verilerini-guvence-altina-aldi-967971.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kvkk&#x27;ya yapılan başvuruların yüzde 95&#x27;i sonuçlandırıldı kvkk&#x27;nın göreve başladığı 2017&#x27;den günümüze kadar aldığı 76 bin 951 başvurunun 73 bin 114&#x27;ü sonuçlandırıldı; böylece kuruma yapılan başvuruların yüzde 95&#x27;inden fazlası neticelendirilmiş oldu. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 26 Aralık 2026, 12:26</span>
+        </div>
+        <h3>KVKK&#x27;ya yapılan başvuruların yüzde 95&#x27;i sonuçlandırıldı</h3>
+        <p>KVKK&#x27;nın göreve başladığı 2017&#x27;den günümüze kadar aldığı 76 bin 951 başvurunun 73 bin 114&#x27;ü sonuçlandırıldı; böylece kuruma yapılan başvuruların yüzde 95&#x27;inden fazlası neticelendirilmiş oldu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 26 Aralık 2026, 12:26</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/kvkkya-yapilan-basvurularin-yuzde-95i-sonuclandirildi-967970.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇ran ordusu: hürmüz boğazının doğusunda mayına çarpan 1 petrol tankerinde patlama meydana geldi i̇ran ordusu deniz kuvvetleri komutanlığı, hürmüz boğazı&#x27;nın doğusunda mayına çarpan bir petrol tankerinde patlama meydana geldiğini duyurdu. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 26 Aralık 2026, 12:22</span>
+        </div>
+        <h3>İran ordusu: Hürmüz Boğazının doğusunda mayına çarpan 1 petrol tankerinde patlama meydana geldi</h3>
+        <p>İran Ordusu Deniz Kuvvetleri Komutanlığı, Hürmüz Boğazı&#x27;nın doğusunda mayına çarpan bir petrol tankerinde patlama meydana geldiğini duyurdu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 26 Aralık 2026, 12:22</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-1-petrol-tankerinde-patlama-meydana-geldi-967969.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="hukuk muhakemelerindeki gider avansı ve tanıklık ücret tarifeleri resmi gazete&#x27;de hukuk muhakemeleri kanunu kapsamındaki yargılamalara ilişkin gider avansı tarifesi ve tanık ücret tarifesi tebliğleri resmi gazete&#x27;de yayımlandı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 26 Aralık 2026, 12:35</span>
+        </div>
+        <h3>Hukuk muhakemelerindeki gider avansı ve tanıklık ücret tarifeleri Resmi Gazete&#x27;de</h3>
+        <p>Hukuk Muhakemeleri Kanunu kapsamındaki yargılamalara ilişkin Gider Avansı Tarifesi ve Tanık Ücret Tarifesi tebliğleri Resmi Gazete&#x27;de yayımlandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 26 Aralık 2026, 12:35</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/hukuk-muhakemelerindeki-gider-avansi-ve-taniklik-ucret-tarifeleri-resmi-gazetede/4171620" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="aydın&#x27;da balıkçıların ağlarına yavru akdeniz foku takıldı aydın&#x27;ın didim ilçesinde denize açılan balıkçı ağlarına yavru bir fok takıldı. akdeniz foku daha sonra suya geri döndü. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 26 Aralık 2026, 13:26</span>
+        </div>
+        <h3>Aydın&#x27;da balıkçıların ağlarına yavru Akdeniz foku takıldı</h3>
+        <p>Aydın&#x27;ın Didim ilçesinde denize açılan balıkçı ağlarına yavru bir fok takıldı. Akdeniz foku daha sonra suya geri döndü.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 26 Aralık 2026, 13:26</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/aydinda-balikcilarin-aglarina-yavru-akdeniz-foku-takildi/4171652" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GÜMRÜK</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="i̇stanbul havalimanı&#x27;nda unutulan eşyaları sahiplerine ulaştırıyorlar i̇stanbul havalimanı&#x27;nda yolcuların seyahat telaşı sırasında unuttuğu binlerce eşya, kayıp ve buluntu eşya birimi çalışanlarının titiz çalışmalarıyla kayıt altına alınarak sahiplerine ulaştırılmaya çalışılıyor. gümrük anadolu ajansı" data-category="gümrük">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GÜMRÜK</span>
+            <span class="source source-inline">Anadolu Ajansı · 26 Aralık 2026, 11:06</span>
+        </div>
+        <h3>İstanbul Havalimanı&#x27;nda unutulan eşyaları sahiplerine ulaştırıyorlar</h3>
+        <p>İstanbul Havalimanı&#x27;nda yolcuların seyahat telaşı sırasında unuttuğu binlerce eşya, Kayıp ve Buluntu Eşya Birimi çalışanlarının titiz çalışmalarıyla kayıt altına alınarak sahiplerine ulaştırılmaya çalışılıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 26 Aralık 2026, 11:06</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/istanbul-havalimaninda-unutulan-esyalari-sahiplerine-ulastiriyorlar/4171535" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
