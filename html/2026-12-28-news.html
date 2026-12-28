@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">28 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">28 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 29</span><span class="stat-item"><strong>ekonomi</strong> 4</span><span class="stat-item"><strong>genel</strong> 18</span><span class="stat-item"><strong>dünya</strong> 6</span><span class="stat-item"><strong>gümrük</strong> 1</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">EKONOMI</span>
+        </div>
+        <h3>Yeni Parti&#x27;den fon raporu: &#x27;Ekonomiye maliyeti en az 270 milyar dolar&#x27;</h3>
+        <p>Yeni Parti, fon krizinin Türkiye ekonomisine toplam maliyetinin en az 270 milyar dolar olduğunu açıkladı.</p>
+        <div class="card-footer">
+            <span class="source">BBC Türkçe · 28 Aralık 2026, 14:09</span>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cqvggej6vmlro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">BBC Türkçe · 28 Aralık 2026, 00:53</span>
+            </div>
+            <h3>Sovyetler Birliği&#x27;nin beklenmedik çöküşünü açıklayan 6 neden ve günümüze uzanan etkileri</h3>
+            <p>Sovyet Sosyalist Cumhuriyetler Birliği (SSCB), 15 cumhuriyetten oluşan, siyasi, ekonomik ve teknolojik açıdan büyük nüfuza sahip devasa ve güçlü bir devletti. Peki 1991 Noel&#x27;inde resmileşen bu hızlı ve beklenmedik dağılma nasıl açıklanabilir?</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c3rrr0j9xxn0o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">TRT Haber · 28 Aralık 2026, 15:24</span>
+            </div>
+            <h3>Bakan Memişoğlu: Türkiye Sağlık Vadisi ile küresel merkez olmayı hedefliyoruz</h3>
+            <p>Sağlık Bakanı Kemal Memişoğlu, Kızılcahamam&#x27;da 65 milyon metrekarelik alanda 3 etapta kurulacak Türkiye Sağlık Vadisi ile ülkeyi sağlık teknolojilerinde uluslararası üretim ve inovasyon merkezlerinden biri haline getirmeyi hedeflediklerini söyledi.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/saglik/bakan-memisoglu-turkiye-saglik-vadisi-ile-kuresel-merkez-olmayi-hedefliyoruz-968146.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">GENEL</span>
+                <span class="source">BBC Türkçe · 28 Aralık 2026, 14:36</span>
+            </div>
+            <h3>Muhalefette cumhurbaşkanı adayı arayışı: Mansur Yavaş ortak payda olabilir mi?</h3>
+            <p>CHP&#x27;den istifa ederek bağımsız kalan Ankara Büyükşehir Belediye Başkanı Mansur Yavaş, 25 Aralık&#x27;ta Yeni Parti Genel Merkezi&#x27;ni ilk kez ziyaret ederek Genel Başkan Özgür Özel ile yaklaşık 1,5 saat görüştü. Nezaket ziyareti olarak nitelendirilse de görüşme, Yavaş&#x27;ın cumhurbaşkanı adaylığı tartışmalarını yeniden gündeme taşıdı.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cjx22yk40vy0o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 28 Aralık 2026, 10:08</span>
+            </div>
+            <h3>Osman Kavala&#x27;dan Tayfun Kahraman için açıklama: &#x27;İnsan hayatıyla oynamak bu kadar kolay olmamalı&#x27;</h3>
+            <p>2017&#x27;den bu yana cezaevinde bulunan iş insanı Osman Kavala, Gezi Parkı davasında hüküm giyen Tayfun Kahraman&#x27;ın yeniden yargılanmasının reddedilmesini eleştiren bir açıklama yaptı. Kavala, &quot;Bir mahkeme heyetinin aynı davada bu sayıda ve nitelikte ihlale yol açması olağanüstü bir olaydır&quot; ifadelerini kullandı.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c6rrr01jpwvqo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">4 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="yeni parti&#x27;den fon raporu: &#x27;ekonomiye maliyeti en az 270 milyar dolar&#x27; yeni parti, fon krizinin türkiye ekonomisine toplam maliyetinin en az 270 milyar dolar olduğunu açıkladı. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 28 Aralık 2026, 14:09</span>
+        </div>
+        <h3>Yeni Parti&#x27;den fon raporu: &#x27;Ekonomiye maliyeti en az 270 milyar dolar&#x27;</h3>
+        <p>Yeni Parti, fon krizinin Türkiye ekonomisine toplam maliyetinin en az 270 milyar dolar olduğunu açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 28 Aralık 2026, 14:09</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqvggej6vmlro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="sovyetler birliği&#x27;nin beklenmedik çöküşünü açıklayan 6 neden ve günümüze uzanan etkileri sovyet sosyalist cumhuriyetler birliği (sscb), 15 cumhuriyetten oluşan, siyasi, ekonomik ve teknolojik açıdan büyük nüfuza sahip devasa ve güçlü bir devletti. peki 1991 noel&#x27;inde resmileşen bu hızlı ve beklenmedik dağılma nasıl açıklanabilir? ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 28 Aralık 2026, 00:53</span>
+        </div>
+        <h3>Sovyetler Birliği&#x27;nin beklenmedik çöküşünü açıklayan 6 neden ve günümüze uzanan etkileri</h3>
+        <p>Sovyet Sosyalist Cumhuriyetler Birliği (SSCB), 15 cumhuriyetten oluşan, siyasi, ekonomik ve teknolojik açıdan büyük nüfuza sahip devasa ve güçlü bir devletti. Peki 1991 Noel&#x27;inde resmileşen bu hızlı ve beklenmedik dağılma nasıl açıklanabilir?</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 28 Aralık 2026, 00:53</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c3rrr0j9xxn0o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan memişoğlu: türkiye sağlık vadisi ile küresel merkez olmayı hedefliyoruz sağlık bakanı kemal memişoğlu, kızılcahamam&#x27;da 65 milyon metrekarelik alanda 3 etapta kurulacak türkiye sağlık vadisi ile ülkeyi sağlık teknolojilerinde uluslararası üretim ve inovasyon merkezlerinden biri haline getirmeyi hedeflediklerini söyledi. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 28 Aralık 2026, 15:24</span>
+        </div>
+        <h3>Bakan Memişoğlu: Türkiye Sağlık Vadisi ile küresel merkez olmayı hedefliyoruz</h3>
+        <p>Sağlık Bakanı Kemal Memişoğlu, Kızılcahamam&#x27;da 65 milyon metrekarelik alanda 3 etapta kurulacak Türkiye Sağlık Vadisi ile ülkeyi sağlık teknolojilerinde uluslararası üretim ve inovasyon merkezlerinden biri haline getirmeyi hedeflediklerini söyledi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 28 Aralık 2026, 15:24</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/saglik/bakan-memisoglu-turkiye-saglik-vadisi-ile-kuresel-merkez-olmayi-hedefliyoruz-968146.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tayfun&#x27;un yeni kabiliyetleri türkiye&#x27;nin caydırıcılık gücünü artırıyor türkiye&#x27;nin uzun menzilli balistik füze sistemi tayfun&#x27;un gelişen kabiliyetleri, hava ve füze savunma sistemlerine karşı caydırıcılık kapasitesi, operasyonel esneklik ve savunma sanayisi açısından yeni imkanlar sunuyor. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 28 Aralık 2026, 16:33</span>
+        </div>
+        <h3>TAYFUN&#x27;un yeni kabiliyetleri Türkiye&#x27;nin caydırıcılık gücünü artırıyor</h3>
+        <p>Türkiye&#x27;nin uzun menzilli balistik füze sistemi TAYFUN&#x27;un gelişen kabiliyetleri, hava ve füze savunma sistemlerine karşı caydırıcılık kapasitesi, operasyonel esneklik ve savunma sanayisi açısından yeni imkanlar sunuyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 28 Aralık 2026, 16:33</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/savunma/tayfunun-yeni-kabiliyetleri-turkiyenin-caydiricilik-gucunu-artiriyor-968153.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">18 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="muhalefette cumhurbaşkanı adayı arayışı: mansur yavaş ortak payda olabilir mi? chp&#x27;den istifa ederek bağımsız kalan ankara büyükşehir belediye başkanı mansur yavaş, 25 aralık&#x27;ta yeni parti genel merkezi&#x27;ni ilk kez ziyaret ederek genel başkan özgür özel ile yaklaşık 1,5 saat görüştü. nezaket ziyareti olarak nitelendirilse de görüşme, yavaş&#x27;ın cumhurbaşkanı adaylığı tartışmalarını yeniden gündeme taşıdı. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 28 Aralık 2026, 14:36</span>
+        </div>
+        <h3>Muhalefette cumhurbaşkanı adayı arayışı: Mansur Yavaş ortak payda olabilir mi?</h3>
+        <p>CHP&#x27;den istifa ederek bağımsız kalan Ankara Büyükşehir Belediye Başkanı Mansur Yavaş, 25 Aralık&#x27;ta Yeni Parti Genel Merkezi&#x27;ni ilk kez ziyaret ederek Genel Başkan Özgür Özel ile yaklaşık 1,5 saat görüştü. Nezaket ziyareti olarak nitelendirilse de görüşme, Yavaş&#x27;ın cumhurbaşkanı adaylığı tartışmalarını yeniden gündeme taşıdı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 28 Aralık 2026, 14:36</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cjx22yk40vy0o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan işıkhan duyurdu: i̇şkur programlarındaki günlük ödeme yüzde 30 arttı çalışma ve sosyal güvenlik bakanı vedat işıkhan, &quot;i̇şgücü uyum programımız ve i̇şkur gençlik programımız kapsamında katılımcılarımıza günlük; 1375 lira ödeme yapıyorduk. 2027 yılı itibarıyla bu tutarı da; yüzde 30 artırarak 1790 liraya yükseltiyoruz.&quot; dedi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 28 Aralık 2026, 14:34</span>
+        </div>
+        <h3>Bakan Işıkhan duyurdu: İŞKUR programlarındaki günlük ödeme yüzde 30 arttı</h3>
+        <p>Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, &quot;İşgücü Uyum Programımız ve İŞKUR Gençlik Programımız kapsamında katılımcılarımıza günlük; 1375 lira ödeme yapıyorduk. 2027 yılı itibarıyla bu tutarı da; yüzde 30 artırarak 1790 liraya yükseltiyoruz.&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 28 Aralık 2026, 14:34</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/bakan-isikhan-duyurdu-iskur-programlarindaki-gunluk-odeme-yuzde-30-artti-968144.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="sırbistan&#x27;da cumhurbaşkanı seçimi: öğrenci hareketi zafer ilan etti sırbistan&#x27;da öğrenci hareketi cumhurbaşkanı seçimininde zafer ilan etti. i̇lk sonuçlara göre, hareketin adayı radomir saicic&#x27;in oy oranı %80&#x27;in üzerinde. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 28 Aralık 2026, 00:06</span>
+        </div>
+        <h3>Sırbistan&#x27;da cumhurbaşkanı seçimi: Öğrenci hareketi zafer ilan etti</h3>
+        <p>Sırbistan&#x27;da öğrenci hareketi cumhurbaşkanı seçimininde zafer ilan etti. İlk sonuçlara göre, hareketin adayı Radomir Saicic&#x27;in oy oranı %80&#x27;in üzerinde.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 28 Aralık 2026, 00:06</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c65yyvdr8rp8o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="roboski katliamı: neler yaşandı, 15 yıl sonra hukuki süreç ne aşamada? cenevre merkezli mezopotamya adalet gözlemevi&#x27;nin (mojust) 24 aralık 2026&#x27;da yayımladığı analize göre, ailelerin 2024&#x27;te birleşmiş milletler i̇nsan hakları komitesi&#x27;ne yaptığı başvuru, hukuki mücadelede gelinen son aşama. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 27 Aralık 2026, 23:57</span>
+        </div>
+        <h3>Roboski Katliamı: Neler yaşandı, 15 yıl sonra hukuki süreç ne aşamada?</h3>
+        <p>Cenevre merkezli Mezopotamya Adalet Gözlemevi&#x27;nin (Mojust) 24 Aralık 2026&#x27;da yayımladığı analize göre, ailelerin 2024&#x27;te Birleşmiş Milletler İnsan Hakları Komitesi&#x27;ne yaptığı başvuru, hukuki mücadelede gelinen son aşama.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 27 Aralık 2026, 23:57</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cx4gg9e8l5yeo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="belçika&#x27;da grip, covid19 ve rsv&#x27;nin aynı dönemde yayılması sağlık sistemini zorluyor belçika&#x27;da grip ve diğer solunum yolu enfeksiyonları nedeniyle hastaneye yatışların artması, özellikle küçük çocuklar ve yaşlılarda ağır grip vakalarının yayılması sağlık sistemi üzerindeki baskıyı artırıyor. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 28 Aralık 2026, 16:11</span>
+        </div>
+        <h3>Belçika&#x27;da grip, COVID19 ve RSV&#x27;nin aynı dönemde yayılması sağlık sistemini zorluyor</h3>
+        <p>Belçika&#x27;da grip ve diğer solunum yolu enfeksiyonları nedeniyle hastaneye yatışların artması, özellikle küçük çocuklar ve yaşlılarda ağır grip vakalarının yayılması sağlık sistemi üzerindeki baskıyı artırıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 28 Aralık 2026, 16:11</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/belcikada-grip-covid-19-ve-rsvnin-ayni-donemde-yayilmasi-saglik-sistemini-zorluyor-968151.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kamu kurumlarına yerleştirilen adaylar belli oldu ölçme, seçme ve yerleştirme merkezi (ösym) başkanlığınca, 2026 kamu personel seçme sınavı (kpss-2026/2) ile bazı kamu kurum ve kuruluşlarının kadro ve pozisyonlarına yerleştirme sonuçları açıklandı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 28 Aralık 2026, 15:57</span>
+        </div>
+        <h3>Kamu kurumlarına yerleştirilen adaylar belli oldu</h3>
+        <p>Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) Başkanlığınca, 2026 Kamu Personel Seçme Sınavı (KPSS-2026/2) ile bazı kamu kurum ve kuruluşlarının kadro ve pozisyonlarına yerleştirme sonuçları açıklandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 28 Aralık 2026, 15:57</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/egitim/kamu-kurumlarina-yerlestirilen-adaylar-belli-oldu-968150.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ege denizi&#x27;nde 4,8 büyüklüğünde deprem ege denizi&#x27;nde saat 14.26&#x27;da 4,8 büyüklüğünde deprem meydana geldi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 28 Aralık 2026, 15:27</span>
+        </div>
+        <h3>Ege Denizi&#x27;nde 4,8 büyüklüğünde deprem</h3>
+        <p>Ege Denizi&#x27;nde saat 14.26&#x27;da 4,8 büyüklüğünde deprem meydana geldi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 28 Aralık 2026, 15:27</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/ege-denizinde-48-buyuklugunde-deprem-968147.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="van&#x27;da depremden etkilenen 1625 kişi, otel, yurt ve misafirhanelerde ağırlanıyor van&#x27;ın muradiye ilçesinde meydana gelen depremlerin ardından evlerine giremeyen 1625 kişi, kent genelinde 13 noktadaki otel, yurt ve misafirhanelerde konaklıyor. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 28 Aralık 2026, 16:21</span>
+        </div>
+        <h3>Van&#x27;da depremden etkilenen 1625 kişi, otel, yurt ve misafirhanelerde ağırlanıyor</h3>
+        <p>Van&#x27;ın Muradiye ilçesinde meydana gelen depremlerin ardından evlerine giremeyen 1625 kişi, kent genelinde 13 noktadaki otel, yurt ve misafirhanelerde konaklıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 28 Aralık 2026, 16:21</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/vanda-depremden-etkilenen-1625-kisi-otel-yurt-ve-misafirhanelerde-agirlaniyor/4173604" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ak parti myk toplandı ak parti merkez yürütme kurulu (myk), cumhurbaşkanı ve ak parti genel başkanı recep tayyip erdoğan&#x27;ın başkanlığında toplandı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 28 Aralık 2026, 15:53</span>
+        </div>
+        <h3>AK Parti MYK toplandı</h3>
+        <p>AK Parti Merkez Yürütme Kurulu (MYK), Cumhurbaşkanı ve AK Parti Genel Başkanı Recep Tayyip Erdoğan&#x27;ın başkanlığında toplandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 28 Aralık 2026, 15:53</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ak-parti-myk-toplandi/4173570" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kpss ile bazı kamu kurum ve kuruluşlarının kadrolarına yerleştirme sonuçları açıklandı ölçme, seçme ve yerleştirme merkezi (ösym) başkanlığınca, 2026 kamu personel seçme sınavı (kpss-2026/2) ile bazı kamu kurum ve kuruluşlarının kadro ve pozisyonlarına yerleştirme sonuçları açıklandı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 28 Aralık 2026, 15:45</span>
+        </div>
+        <h3>KPSS ile bazı kamu kurum ve kuruluşlarının kadrolarına yerleştirme sonuçları açıklandı</h3>
+        <p>Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) Başkanlığınca, 2026 Kamu Personel Seçme Sınavı (KPSS-2026/2) ile bazı kamu kurum ve kuruluşlarının kadro ve pozisyonlarına yerleştirme sonuçları açıklandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 28 Aralık 2026, 15:45</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/kpss-ile-bazi-kamu-kurum-ve-kuruluslarinin-kadrolarina-yerlestirme-sonuclari-aciklandi/4173559" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇stanbul anadolu cumhuriyet başsavcılığından pendik anadolu lisesi müdürünün ölümüne ilişkin açıklama: i̇stanbul anadolu cumhuriyet başsavcılığı, pendik anadolu lisesi müdürü i̇smail bayram&#x27;ın hayatını kaybetmesinin ardından şantaj suçuna ilişkin başlatılan soruşturmada gözaltına alınan 3 şüpheliden 2&#x27;sinin tutuklandığını bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 28 Aralık 2026, 14:50</span>
+        </div>
+        <h3>İstanbul Anadolu Cumhuriyet Başsavcılığından Pendik Anadolu Lisesi müdürünün ölümüne ilişkin açıklama:</h3>
+        <p>İstanbul Anadolu Cumhuriyet Başsavcılığı, Pendik Anadolu Lisesi Müdürü İsmail Bayram&#x27;ın hayatını kaybetmesinin ardından şantaj suçuna ilişkin başlatılan soruşturmada gözaltına alınan 3 şüpheliden 2&#x27;sinin tutuklandığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 28 Aralık 2026, 14:50</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/istanbul-anadolu-cumhuriyet-bassavciligindan-pendik-anadolu-lisesi-mudurunun-olumune-iliskin-aciklama/4173467" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tuzla&#x27;daki aslan park&#x27;ta tepki çeken görüntülerin ardından hayvanlar nakledilecek tuzla&#x27;daki aslan park&#x27;ta tepki çeken görüntülerin ardından hayvanlar nakledilecek genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 28 Aralık 2026, 16:10</span>
+        </div>
+        <h3>Tuzla&#x27;daki Aslan Park&#x27;ta tepki çeken görüntülerin ardından hayvanlar nakledilecek</h3>
+        <p>Tuzla&#x27;daki Aslan Park&#x27;ta tepki çeken görüntülerin ardından hayvanlar nakledilecek</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 28 Aralık 2026, 16:10</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmlyy4ndlq15o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="soykırımcı i̇srail&#x27;in saldırılarında hayatını kaybeden filistinlilerin sayısı 75 bine ulaştı i̇srail&#x27;in ekim 2023&#x27;ten bu yana gazze&#x27;ye düzenlediği saldırılarda hayatını kaybeden filistinlilerin sayısı 75 bine ulaştı genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 28 Aralık 2026, 16:13</span>
+        </div>
+        <h3>Soykırımcı İsrail&#x27;in saldırılarında hayatını kaybeden Filistinlilerin sayısı 75 bine ulaştı</h3>
+        <p>İsrail&#x27;in Ekim 2023&#x27;ten bu yana Gazze&#x27;ye düzenlediği saldırılarda hayatını kaybeden Filistinlilerin sayısı 75 bine ulaştı</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 28 Aralık 2026, 16:13</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/soykirimci-israilin-saldirilarinda-hayatini-kaybeden-filistinlilerin-sayisi-75-bine-ulasti-968152.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="esenyurt&#x27;ta yıkımı yapılan bina çöktü: o anlar kamerada i̇stanbul esenyurt&#x27;ta yıkımı yapılan bina çöktü. araçlar d-100 kara yoluna doğru devrilen binanın enkazı altında kalmaktan son anda kurtuldu. o anlar kameraya yansıdı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 28 Aralık 2026, 15:47</span>
+        </div>
+        <h3>Esenyurt&#x27;ta yıkımı yapılan bina çöktü: O anlar kamerada</h3>
+        <p>İstanbul Esenyurt&#x27;ta yıkımı yapılan bina çöktü. Araçlar D-100 kara yoluna doğru devrilen binanın enkazı altında kalmaktan son anda kurtuldu. O anlar kameraya yansıdı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 28 Aralık 2026, 15:47</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/esenyurtta-yikimi-yapilan-bina-coktu-o-anlar-kamerada-968149.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ankara&#x27;da vaşaklar sitenin güvenlik kamerasınca görüntülendi ankara&#x27;nın gölbaşı ilçesinde vaşaklar, sitenin güvenlik kamerasınca görüntülendi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 28 Aralık 2026, 15:58</span>
+        </div>
+        <h3>Ankara&#x27;da vaşaklar sitenin güvenlik kamerasınca görüntülendi</h3>
+        <p>Ankara&#x27;nın Gölbaşı ilçesinde vaşaklar, sitenin güvenlik kamerasınca görüntülendi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 28 Aralık 2026, 15:58</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ankarada-vasaklar-sitenin-guvenlik-kamerasinca-goruntulendi/4173576" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="esenyurt&#x27;ta kentsel dönüşüme giren bina d-100 kara yoluna doğru yıkıldı esenyurt&#x27;ta, kentsel dönüşüm kapsamında kontrollü yıkım çalışması yapılan bina, d-100 kara yoluna doğru yıkıldı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 28 Aralık 2026, 15:50</span>
+        </div>
+        <h3>Esenyurt&#x27;ta kentsel dönüşüme giren bina D-100 kara yoluna doğru yıkıldı</h3>
+        <p>Esenyurt&#x27;ta, kentsel dönüşüm kapsamında kontrollü yıkım çalışması yapılan bina, D-100 kara yoluna doğru yıkıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 28 Aralık 2026, 15:50</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/esenyurtta-kentsel-donusume-giren-bina-d-100-kara-yoluna-dogru-yikildi/4173567" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="psikolojiye adanmış bir ömür: prof. dr. medaim yanık türkiye&#x27;de psikiyatri ve psikoterapi alanının önde gelen isimlerinden, akademisyen ve yazar prof. dr. medaim yanık, yaşamı boyunca alanında binlerce öğrenci yetiştirip yeni nesillere yol gösterdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 28 Aralık 2026, 14:59</span>
+        </div>
+        <h3>Psikolojiye adanmış bir ömür: Prof. Dr. Medaim Yanık</h3>
+        <p>Türkiye&#x27;de psikiyatri ve psikoterapi alanının önde gelen isimlerinden, akademisyen ve yazar Prof. Dr. Medaim Yanık, yaşamı boyunca alanında binlerce öğrenci yetiştirip yeni nesillere yol gösterdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 28 Aralık 2026, 14:59</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/psikolojiye-adanmis-bir-omur-prof-dr-medaim-yanik/4173477" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="antalya&#x27;da sağanağın ardından hasar tespiti yapılıyor antalya&#x27;nın serik ve aksu ilçelerinde sağanaktan zarar gören seralarda ve tarım arazilerinde hasar tespit çalışması başlatıldı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 28 Aralık 2026, 14:22</span>
+        </div>
+        <h3>Antalya&#x27;da sağanağın ardından hasar tespiti yapılıyor</h3>
+        <p>Antalya&#x27;nın Serik ve Aksu ilçelerinde sağanaktan zarar gören seralarda ve tarım arazilerinde hasar tespit çalışması başlatıldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 28 Aralık 2026, 14:22</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/antalyada-saganagin-ardindan-hasar-tespiti-yapiliyor/4173421" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">6 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="osman kavala&#x27;dan tayfun kahraman için açıklama: &#x27;i̇nsan hayatıyla oynamak bu kadar kolay olmamalı&#x27; 2017&#x27;den bu yana cezaevinde bulunan iş insanı osman kavala, gezi parkı davasında hüküm giyen tayfun kahraman&#x27;ın yeniden yargılanmasının reddedilmesini eleştiren bir açıklama yaptı. kavala, &quot;bir mahkeme heyetinin aynı davada bu sayıda ve nitelikte ihlale yol açması olağanüstü bir olaydır&quot; ifadelerini kullandı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 28 Aralık 2026, 10:08</span>
+        </div>
+        <h3>Osman Kavala&#x27;dan Tayfun Kahraman için açıklama: &#x27;İnsan hayatıyla oynamak bu kadar kolay olmamalı&#x27;</h3>
+        <p>2017&#x27;den bu yana cezaevinde bulunan iş insanı Osman Kavala, Gezi Parkı davasında hüküm giyen Tayfun Kahraman&#x27;ın yeniden yargılanmasının reddedilmesini eleştiren bir açıklama yaptı. Kavala, &quot;Bir mahkeme heyetinin aynı davada bu sayıda ve nitelikte ihlale yol açması olağanüstü bir olaydır&quot; ifadelerini kullandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 28 Aralık 2026, 10:08</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6rrr01jpwvqo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bu sesin şekli ne? dilbilimcileri büyüleyen test &quot;bouba/kiki etkisi&quot;, yüz yılı aşkın süredir psikologların, dilbilimcilerin ve sinirbilimcilerin ilgisini çekiyor. çünkü bu olgu, insan türünün en büyük gizemlerinden biri olan dilin evrimine ilişkin bir ipucu sunabilir. türkçe için de yapılan test neler anlatıyor? dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 28 Aralık 2026, 01:53</span>
+        </div>
+        <h3>Bu sesin şekli ne? Dilbilimcileri büyüleyen test</h3>
+        <p>&quot;Bouba/kiki etkisi&quot;, yüz yılı aşkın süredir psikologların, dilbilimcilerin ve sinirbilimcilerin ilgisini çekiyor. Çünkü bu olgu, insan türünün en büyük gizemlerinden biri olan dilin evrimine ilişkin bir ipucu sunabilir. Türkçe için de yapılan test neler anlatıyor?</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 28 Aralık 2026, 01:53</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqp88mg56my1o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="trump, küba&#x27;ya &#x27;nokta atış&#x27; saldırı düzenlendiğini duyurdu abd başkanı donald trump, 28 aralık&#x27;ta yaptığı açıklamada, abd&#x27;nin küba&#x27;ya yönelik bir &quot;nokta atış&quot; saldırı düzenlediğini duyurdu. başkent havana&#x27;daki bir askeri tesis ile donanmaya ait bir tersanenin imha edildiğini açıkladı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 28 Aralık 2026, 12:45</span>
+        </div>
+        <h3>Trump, Küba&#x27;ya &#x27;nokta atış&#x27; saldırı düzenlendiğini duyurdu</h3>
+        <p>ABD Başkanı Donald Trump, 28 Aralık&#x27;ta yaptığı açıklamada, ABD&#x27;nin Küba&#x27;ya yönelik bir &quot;nokta atış&quot; saldırı düzenlediğini duyurdu. Başkent Havana&#x27;daki bir askeri tesis ile donanmaya ait bir tersanenin imha edildiğini açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 28 Aralık 2026, 12:45</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cr4gg75nxpyeo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="doğu akdeniz için kuvvetli yağış uyarısı doğu akdeniz için kuvvetli yağış uyarısında bulunuldu. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 28 Aralık 2026, 14:06</span>
+        </div>
+        <h3>Doğu Akdeniz için kuvvetli yağış uyarısı</h3>
+        <p>Doğu Akdeniz için kuvvetli yağış uyarısında bulunuldu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 28 Aralık 2026, 14:06</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/dogu-akdeniz-icin-kuvvetli-yagis-uyarisi/4173391" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bbc analizi: &#x27;abd&#x27;nin küba saldırısı 1961&#x27;den bu yana benzeri görülmemiş nitelikte&#x27; abd başkanı donald trump, küba&#x27;nın başkenti havana&#x27;ya yönelik bir &quot;nokta saldırı&quot; düzenlediğini açıkladı. bbc’nin küba muhabiri will grant, havana’da son durumu aktardı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 28 Aralık 2026, 14:14</span>
+        </div>
+        <h3>BBC analizi: &#x27;ABD&#x27;nin Küba saldırısı 1961&#x27;den bu yana benzeri görülmemiş nitelikte&#x27;</h3>
+        <p>ABD Başkanı Donald Trump, Küba&#x27;nın başkenti Havana&#x27;ya yönelik bir &quot;nokta saldırı&quot; düzenlediğini açıkladı. BBC’nin Küba muhabiri Will Grant, Havana’da son durumu aktardı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 28 Aralık 2026, 14:14</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c35yyvzeqq92o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="meksika, abd&#x27;nin küba&#x27;ya saldırısının ardından askeri faaliyetlerin derhal durdurulmasını istedi meksika hükümeti, abd&#x27;nin küba&#x27;ya saldırısına tepki göstererek, askeri faaliyetlerin derhal durdurulması ve bölgede gerilimin tırmanmasının önlenmesi çağrısında bulundu. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 28 Aralık 2026, 15:07</span>
+        </div>
+        <h3>Meksika, ABD&#x27;nin Küba&#x27;ya saldırısının ardından askeri faaliyetlerin derhal durdurulmasını istedi</h3>
+        <p>Meksika hükümeti, ABD&#x27;nin Küba&#x27;ya saldırısına tepki göstererek, askeri faaliyetlerin derhal durdurulması ve bölgede gerilimin tırmanmasının önlenmesi çağrısında bulundu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 28 Aralık 2026, 15:07</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/meksika-abdnin-kubaya-saldirisinin-ardindan-askeri-faaliyetlerin-derhal-durdurulmasini-istedi-968145.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GÜMRÜK</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="thy&#x27;den avantajlı bilet kampanyası türk hava yolları (thy), i̇stanbul çıkışlı veya varışlı kktc seferlerinde vergi ve harçlar hariç 1199 liradan başlayan avantajlı biletleri satışa sundu. gümrük trt haber" data-category="gümrük">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GÜMRÜK</span>
+            <span class="source source-inline">TRT Haber · 28 Aralık 2026, 15:35</span>
+        </div>
+        <h3>THY&#x27;den avantajlı bilet kampanyası</h3>
+        <p>Türk Hava Yolları (THY), İstanbul çıkışlı veya varışlı KKTC seferlerinde vergi ve harçlar hariç 1199 liradan başlayan avantajlı biletleri satışa sundu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 28 Aralık 2026, 15:35</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/ekonomi/thyden-avantajli-bilet-kampanyasi-968148.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
