@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">29 Aralık 2026</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">29 Aralık 2026</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 30</span><span class="stat-item"><strong>teknoloji</strong> 4</span><span class="stat-item"><strong>ekonomi</strong> 4</span><span class="stat-item"><strong>dünya</strong> 5</span><span class="stat-item"><strong>genel</strong> 16</span><span class="stat-item"><strong>spor</strong> 1</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">TEKNOLOJI</span>
+        </div>
+        <h3>2027&#x27;de kendinden söz ettirecek beş teknoloji ürünü</h3>
+        <p>Akıllı gözlüklerden oyun konsollarına; 2027, teknoloji meraklıları için yine yeni ürünlerle dolu bir yıl olmaya hazırlanıyor. Ocak ayında, şirketlerin yeni teknolojilerini ilk kez tanıttığı Las Vegas&#x27;taki sektör etkinliği Tüketici Elektroniği Fuarı (CES), heyecan verici tanıtımlarla yeni yılı bir kez daha başlatacak.</p>
+        <div class="card-footer">
+            <span class="source">BBC Türkçe · 29 Aralık 2026, 10:46</span>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c90kkgx810kno?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">BBC Türkçe · 28 Aralık 2026, 14:09</span>
+            </div>
+            <h3>Yeni Parti&#x27;den fon raporu: &#x27;Ekonomiye maliyeti en az 270 milyar dolar&#x27;</h3>
+            <p>Yeni Parti, fon krizinin Türkiye ekonomisine toplam maliyetinin en az 270 milyar dolar olduğunu açıkladı.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cqvggej6vmlro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">EKONOMI</span>
+                <span class="source">TRT Haber · 29 Aralık 2026, 14:47</span>
+            </div>
+            <h3>Gadi Eisenkot, hükümet karşıtı protestolar nedeniyle Davos Zirvesi&#x27;ne katılmayacak</h3>
+            <p>Soykırımcı İsrail&#x27;in yeni Başbakanı Gadi Eisenkot&#x27;un, ülkede şiddete dönüşen hükümet karşıtı protestolar nedeniyle İsviçre&#x27;nin Davos kasabasında düzenlenecek Dünya Ekonomik Forumu&#x27;na (WEF) katılmayacağı bildirildi.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/dunya/gadi-eisenkot-hukumet-karsiti-protestolar-nedeniyle-davos-zirvesine-katilmayacak-968290.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">Anadolu Ajansı · 29 Aralık 2026, 13:53</span>
+            </div>
+            <h3>Sağlık tesisleri için 100 üzerinden risk puanı hesaplanacak</h3>
+            <p>Sağlık Bakanlığınca hazırlanan yeni yönetmelikle sağlık tesislerinin risk puanları kalite standartları, hasta memnuniyeti ve klinik kalite gibi 6 gösterge esas alınarak her yıl 100 puan üzerinden hesaplanacak.</p>
+            <a class="read-link" href="https://www.aa.com.tr/tr/gundem/saglik-tesisleri-icin-100-uzerinden-risk-puani-hesaplanacak/4174502" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 29 Aralık 2026, 15:40</span>
+            </div>
+            <h3>Öcalan koordinatörlüğünde İmralı&#x27;da Barış ve Demokratik Toplum Koordinasyonu oluşturuldu</h3>
+            <p>İktidarın &quot;Terörsüz Türkiye&quot;, DEM Parti&#x27;nin ise &quot;Barış ve Demokratik Toplum&quot; olarak nitelendirdiği çözüm süreci kapsamında Abdullah Öcalan&#x27;ın koordinatörlüğünde Barış ve Demokratik Toplum Koordinasyonu oluşturulduğu açıklandı.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cmd77eyn5v87o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">4 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="2027&#x27;de kendinden söz ettirecek beş teknoloji ürünü akıllı gözlüklerden oyun konsollarına; 2027, teknoloji meraklıları için yine yeni ürünlerle dolu bir yıl olmaya hazırlanıyor. ocak ayında, şirketlerin yeni teknolojilerini ilk kez tanıttığı las vegas&#x27;taki sektör etkinliği tüketici elektroniği fuarı (ces), heyecan verici tanıtımlarla yeni yılı bir kez daha başlatacak. teknoloji bbc türkçe" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">BBC Türkçe · 29 Aralık 2026, 10:46</span>
+        </div>
+        <h3>2027&#x27;de kendinden söz ettirecek beş teknoloji ürünü</h3>
+        <p>Akıllı gözlüklerden oyun konsollarına; 2027, teknoloji meraklıları için yine yeni ürünlerle dolu bir yıl olmaya hazırlanıyor. Ocak ayında, şirketlerin yeni teknolojilerini ilk kez tanıttığı Las Vegas&#x27;taki sektör etkinliği Tüketici Elektroniği Fuarı (CES), heyecan verici tanıtımlarla yeni yılı bir kez daha başlatacak.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 29 Aralık 2026, 10:46</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c90kkgx810kno?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="türkiye dahil 6 ülkenin ortak açıklama yaptığı sudan&#x27;da ne oluyor? türkiye, mısır, kuveyt, pakistan, katar ve suudi arabistan, iç savaşın devam ettiği sudan ile ilgili ortak yazılı açıklama yaptı. açıklamada altı ülkenin sudan&#x27;ın doğu sınırında yaşananlardan ve hızlı destek güçleri (rsf) ile iltisaklı silahlı güçlerin etiyopya&#x27;dan sudan&#x27;a geçmesinden &quot;derin endişe duyduğu&quot; belirtildi. teknoloji bbc türkçe" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">BBC Türkçe · 29 Aralık 2026, 11:49</span>
+        </div>
+        <h3>Türkiye dahil 6 ülkenin ortak açıklama yaptığı Sudan&#x27;da ne oluyor?</h3>
+        <p>Türkiye, Mısır, Kuveyt, Pakistan, Katar ve Suudi Arabistan, iç savaşın devam ettiği Sudan ile ilgili ortak yazılı açıklama yaptı. Açıklamada altı ülkenin Sudan&#x27;ın doğu sınırında yaşananlardan ve Hızlı Destek Güçleri (RSF) ile iltisaklı silahlı güçlerin Etiyopya&#x27;dan Sudan&#x27;a geçmesinden &quot;derin endişe duyduğu&quot; belirtildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 29 Aralık 2026, 11:49</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqn44mn3xmypo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="putin, rus füzesinin finlandiya hava sahasına girdiğini kabul etti rusya devlet başkanı, finlandiya devlet başkanı alexander stubb ile yaptığı telefon görüşmesinin ardından, sınır ihlalinin teknik bir hatadan kaynaklandığını iddia etti. teknoloji bbc türkçe" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">BBC Türkçe · 28 Aralık 2026, 23:56</span>
+        </div>
+        <h3>Putin, Rus füzesinin Finlandiya hava sahasına girdiğini kabul etti</h3>
+        <p>Rusya Devlet Başkanı, Finlandiya Devlet Başkanı Alexander Stubb ile yaptığı telefon görüşmesinin ardından, sınır ihlalinin teknik bir hatadan kaynaklandığını iddia etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 28 Aralık 2026, 23:56</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ck3rrnd8z820o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="iğdır&#x27;da uyduyla izlenen bozkır delicesinin 53 bin 916 kilometrelik yolculuğu iğdır’da uydu verici takılarak takibe alınan bozkır delicesi, 996 günde 53 bin 916 kilometre uçtu. teknoloji anadolu ajansı" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">Anadolu Ajansı · 29 Aralık 2026, 12:04</span>
+        </div>
+        <h3>Iğdır&#x27;da uyduyla izlenen bozkır delicesinin 53 bin 916 kilometrelik yolculuğu</h3>
+        <p>Iğdır’da uydu verici takılarak takibe alınan bozkır delicesi, 996 günde 53 bin 916 kilometre uçtu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 29 Aralık 2026, 12:04</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/igdirda-uyduyla-izlenen-bozkir-delicesinin-53-bin-916-kilometrelik-yolculugu/4174380" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">EKONOMI</h2>
+        <p class="category-count">4 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="yeni parti&#x27;den fon raporu: &#x27;ekonomiye maliyeti en az 270 milyar dolar&#x27; yeni parti, fon krizinin türkiye ekonomisine toplam maliyetinin en az 270 milyar dolar olduğunu açıkladı. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 28 Aralık 2026, 14:09</span>
+        </div>
+        <h3>Yeni Parti&#x27;den fon raporu: &#x27;Ekonomiye maliyeti en az 270 milyar dolar&#x27;</h3>
+        <p>Yeni Parti, fon krizinin Türkiye ekonomisine toplam maliyetinin en az 270 milyar dolar olduğunu açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 28 Aralık 2026, 14:09</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqvggej6vmlro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="gadi eisenkot, hükümet karşıtı protestolar nedeniyle davos zirvesi&#x27;ne katılmayacak soykırımcı i̇srail&#x27;in yeni başbakanı gadi eisenkot&#x27;un, ülkede şiddete dönüşen hükümet karşıtı protestolar nedeniyle i̇sviçre&#x27;nin davos kasabasında düzenlenecek dünya ekonomik forumu&#x27;na (wef) katılmayacağı bildirildi. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 29 Aralık 2026, 14:47</span>
+        </div>
+        <h3>Gadi Eisenkot, hükümet karşıtı protestolar nedeniyle Davos Zirvesi&#x27;ne katılmayacak</h3>
+        <p>Soykırımcı İsrail&#x27;in yeni Başbakanı Gadi Eisenkot&#x27;un, ülkede şiddete dönüşen hükümet karşıtı protestolar nedeniyle İsviçre&#x27;nin Davos kasabasında düzenlenecek Dünya Ekonomik Forumu&#x27;na (WEF) katılmayacağı bildirildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 29 Aralık 2026, 14:47</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/gadi-eisenkot-hukumet-karsiti-protestolar-nedeniyle-davos-zirvesine-katilmayacak-968290.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="gıda üretiminde yeni standartlar paketlere nasıl yansıyacak? tarım ve orman bakanı i̇brahim yumaklı süt ve süt ürünleri, et ürünleri ve peynir başta olmak üzere çeşitli gıda gruplarında 2027 yılında uygulanacak yeni standartları açıkladı. yumaklı etiketlerde tüketiciyi yanıltan ifade ve uygulamalara izin verilmeyeceğini duyurdu. ekonomi bbc türkçe" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">BBC Türkçe · 29 Aralık 2026, 12:53</span>
+        </div>
+        <h3>Gıda üretiminde yeni standartlar paketlere nasıl yansıyacak?</h3>
+        <p>Tarım ve Orman Bakanı İbrahim Yumaklı süt ve süt ürünleri, et ürünleri ve peynir başta olmak üzere çeşitli gıda gruplarında 2027 yılında uygulanacak yeni standartları açıkladı. Yumaklı etiketlerde tüketiciyi yanıltan ifade ve uygulamalara izin verilmeyeceğini duyurdu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 29 Aralık 2026, 12:53</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cq144jkzdz4no?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="bakan kacır: 2027&#x27;de bilim ve teknoloji yolculuğumuzda yeni adımlar atacağız tüba ve tübi̇tak bilim ödülleri töreni&#x27;nde konuşan sanayi ve teknoloji bakanı mehmet fatih kacır, 2027&#x27;de bilim ve teknoloji alanında yeni bir eşik aşılacağını duyurdu. ekonomi trt haber" data-category="ekonomi">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">EKONOMI</span>
+            <span class="source source-inline">TRT Haber · 29 Aralık 2026, 15:39</span>
+        </div>
+        <h3>Bakan Kacır: 2027&#x27;de bilim ve teknoloji yolculuğumuzda yeni adımlar atacağız</h3>
+        <p>TÜBA ve TÜBİTAK Bilim Ödülleri Töreni&#x27;nde konuşan Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2027&#x27;de bilim ve teknoloji alanında yeni bir eşik aşılacağını duyurdu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 29 Aralık 2026, 15:39</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/bakan-kacir-2027de-bilim-ve-teknoloji-yolculugumuzda-yeni-adimlar-atacagiz-968297.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">5 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="sağlık tesisleri için 100 üzerinden risk puanı hesaplanacak sağlık bakanlığınca hazırlanan yeni yönetmelikle sağlık tesislerinin risk puanları kalite standartları, hasta memnuniyeti ve klinik kalite gibi 6 gösterge esas alınarak her yıl 100 puan üzerinden hesaplanacak. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 29 Aralık 2026, 13:53</span>
+        </div>
+        <h3>Sağlık tesisleri için 100 üzerinden risk puanı hesaplanacak</h3>
+        <p>Sağlık Bakanlığınca hazırlanan yeni yönetmelikle sağlık tesislerinin risk puanları kalite standartları, hasta memnuniyeti ve klinik kalite gibi 6 gösterge esas alınarak her yıl 100 puan üzerinden hesaplanacak.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 29 Aralık 2026, 13:53</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/saglik-tesisleri-icin-100-uzerinden-risk-puani-hesaplanacak/4174502" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="öcalan koordinatörlüğünde i̇mralı&#x27;da barış ve demokratik toplum koordinasyonu oluşturuldu i̇ktidarın &quot;terörsüz türkiye&quot;, dem parti&#x27;nin ise &quot;barış ve demokratik toplum&quot; olarak nitelendirdiği çözüm süreci kapsamında abdullah öcalan&#x27;ın koordinatörlüğünde barış ve demokratik toplum koordinasyonu oluşturulduğu açıklandı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 29 Aralık 2026, 15:40</span>
+        </div>
+        <h3>Öcalan koordinatörlüğünde İmralı&#x27;da Barış ve Demokratik Toplum Koordinasyonu oluşturuldu</h3>
+        <p>İktidarın &quot;Terörsüz Türkiye&quot;, DEM Parti&#x27;nin ise &quot;Barış ve Demokratik Toplum&quot; olarak nitelendirdiği çözüm süreci kapsamında Abdullah Öcalan&#x27;ın koordinatörlüğünde Barış ve Demokratik Toplum Koordinasyonu oluşturulduğu açıklandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 29 Aralık 2026, 15:40</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmd77eyn5v87o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="polonya başbakanı tusk: polonya&#x27;ya düşen i̇ha&#x27;nın rusya&#x27;ya ait olduğunu doğruladık polonya başbakanı donald tusk, ülke hava sahasını ihlal eden insansız hava aracının (i̇ha) rusya&#x27;ya ait olduğunu doğruladıklarını bildirdi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 29 Aralık 2026, 15:03</span>
+        </div>
+        <h3>Polonya Başbakanı Tusk: Polonya&#x27;ya düşen İHA&#x27;nın Rusya&#x27;ya ait olduğunu doğruladık</h3>
+        <p>Polonya Başbakanı Donald Tusk, ülke hava sahasını ihlal eden insansız hava aracının (İHA) Rusya&#x27;ya ait olduğunu doğruladıklarını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 29 Aralık 2026, 15:03</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/polonya-basbakani-tusk-polonyaya-dusen-ihanin-rusyaya-ait-oldugunu-dogruladik-968292.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ösym sözleşmeli sağlık personeli alımı için tercih sürecini yarın başlatacak ölçme, seçme ve yerleştirme merkezi (ösym) başkanlığı, sağlık bakanlığının sözleşmeli sağlık personeli pozisyonuna yerleştirme yapmak için adayların tercih sürecini yarın başlatacak. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 29 Aralık 2026, 14:32</span>
+        </div>
+        <h3>ÖSYM sözleşmeli sağlık personeli alımı için tercih sürecini yarın başlatacak</h3>
+        <p>Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) Başkanlığı, Sağlık Bakanlığının sözleşmeli sağlık personeli pozisyonuna yerleştirme yapmak için adayların tercih sürecini yarın başlatacak.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 29 Aralık 2026, 14:32</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/osym-sozlesmeli-saglik-personeli-alimi-icin-tercih-surecini-yarin-baslatacak/4174555" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="meteorolojiden kuvvetli kar ve sağanak nedeniyle 14 il için sarı kodlu uyarı meteoroloji genel müdürlüğü, yarın beklenen kuvvetli yağış ve kuvvetli kar nedeniyle 14 il için sarı kodlu uyarıda bulundu. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 29 Aralık 2026, 14:23</span>
+        </div>
+        <h3>Meteorolojiden kuvvetli kar ve sağanak nedeniyle 14 il için sarı kodlu uyarı</h3>
+        <p>Meteoroloji Genel Müdürlüğü, yarın beklenen kuvvetli yağış ve kuvvetli kar nedeniyle 14 il için sarı kodlu uyarıda bulundu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 29 Aralık 2026, 14:23</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/meteorolojiden-kuvvetli-kar-ve-saganak-nedeniyle-14-il-icin-sari-kodlu-uyari/4174545" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">16 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="cumhurbaşkanı erdoğan: türkiye&#x27;nin potansiyelini küçümseyen kibir abidelerine en güzel cevabı kaan&#x27;ımızla verdik cumhurbaşkanı erdoğan, &quot;bu vatanın evlatlarını hor gören, bu ülkenin potansiyelini küçümseyen kibir abidelerine en güzel cevabı kaan&#x27;ımızla verdik. i̇nşallah bu motivasyonla çalışmaya devam edeceğiz&quot; dedi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 29 Aralık 2026, 12:55</span>
+        </div>
+        <h3>Cumhurbaşkanı Erdoğan: Türkiye&#x27;nin potansiyelini küçümseyen kibir abidelerine en güzel cevabı KAAN&#x27;ımızla verdik</h3>
+        <p>Cumhurbaşkanı Erdoğan, &quot;Bu vatanın evlatlarını hor gören, bu ülkenin potansiyelini küçümseyen kibir abidelerine en güzel cevabı KAAN&#x27;ımızla verdik. İnşallah bu motivasyonla çalışmaya devam edeceğiz&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 29 Aralık 2026, 12:55</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-turkiyenin-potansiyelini-kucumseyen-kibir-abidelerine-en-guzel-cevabi-kaanimizla-verdik/4174440" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="doğalgazda kademeli tarife: faturalar neden yüksek? havaların soğuması ile birlikte doğalgaz faturalarındaki artış tartışılmaya başlandı. tüketiciler geçtiğimiz yıla kıyasla çok daha fazla ödeme yapmak zorunda kaldıklarını söylüyor. peki artışın sebebi ne? 2026&#x27;da yürürlüğe giren kademeli tarife uygulaması nasıl işliyor? genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 29 Aralık 2026, 09:50</span>
+        </div>
+        <h3>Doğalgazda kademeli tarife: Faturalar neden yüksek?</h3>
+        <p>Havaların soğuması ile birlikte doğalgaz faturalarındaki artış tartışılmaya başlandı. tüketiciler geçtiğimiz yıla kıyasla çok daha fazla ödeme yapmak zorunda kaldıklarını söylüyor. Peki artışın sebebi ne? 2026&#x27;da yürürlüğe giren kademeli tarife uygulaması nasıl işliyor?</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 29 Aralık 2026, 09:50</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c3wyydek0kwqo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tutuklu gazeteci selahattin günday&#x27;ın avukatları ikinci kez aym&#x27;ye başvurdu günday, eski milli i̇stihbarat teşkilatı (mi̇t) görevlisi kaşif kozinoğlu&#x27;nun cezaevinde yaşamını yitirmesine ilişkin 15 yıl sonra yeniden açılan soruşturma kapsamında dört aydan uzun süredir tutuklu olan gazeteci selahattin günday’ın avukatları, hak ihlalleri gerekçesiyle ikinci kez anayasa mahkemesi’ne (aym) başvurdu. genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 29 Aralık 2026, 15:11</span>
+        </div>
+        <h3>Tutuklu gazeteci Selahattin Günday&#x27;ın avukatları ikinci kez AYM&#x27;ye başvurdu</h3>
+        <p>Günday, eski Milli İstihbarat Teşkilatı (MİT) görevlisi Kaşif Kozinoğlu&#x27;nun cezaevinde yaşamını yitirmesine ilişkin 15 yıl sonra yeniden açılan soruşturma kapsamında dört aydan uzun süredir tutuklu olan gazeteci Selahattin Günday’ın avukatları, hak ihlalleri gerekçesiyle ikinci kez Anayasa Mahkemesi’ne (AYM) başvurdu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 29 Aralık 2026, 15:11</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/ck9884j2vrgro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="soykırımcı i̇srail unicef i̇cra kurulunda yer alacak soykırımcı i̇srail ordusunun ekim 2023&#x27;ten bu yana gazze şeridi&#x27;ne düzenlediği saldırılarda yaklaşık 22 bin filistinli çocuğun hayatını kaybetmesine ve çocuklara yönelik ağır ihlallerinin birleşmiş milletler (bm) tarafından belgelenmesine rağmen tel aviv yönetimi, yeni yılda bm çocuklara yardım fonu (unicef) i̇cra kurulunda görev almaya hazırlanıyor. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 29 Aralık 2026, 15:38</span>
+        </div>
+        <h3>Soykırımcı İsrail UNICEF İcra Kurulunda yer alacak</h3>
+        <p>Soykırımcı İsrail ordusunun Ekim 2023&#x27;ten bu yana Gazze Şeridi&#x27;ne düzenlediği saldırılarda yaklaşık 22 bin Filistinli çocuğun hayatını kaybetmesine ve çocuklara yönelik ağır ihlallerinin Birleşmiş Milletler (BM) tarafından belgelenmesine rağmen Tel Aviv yönetimi, yeni yılda BM Çocuklara Yardım Fonu (UNICEF) İcra Kurulunda görev almaya hazırlanıyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 29 Aralık 2026, 15:38</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/soykirimci-israil-unicef-icra-kurulunda-yer-alacak-968298.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇letişim başkanı duran: terörsüz bölge hedefi yine &#x27;terörsüz türkiye&#x27; vizyonumuzun ayrılmaz bir parçasıdır i̇letişim başkanı burhanettin duran, &quot;tabii biz her fırsatta suriye&#x27;nin geleceğinde terör örgütlerinin, vekil odaklar ve benzer oluşumların kesinlikle yer almaması gerektiğini ifade ediyoruz. bu çerçevede türkiye&#x27;nin yürütmüş olduğu terörsüz bölge hedefi yine &#x27;terörsüz türkiye&#x27; vizyonumuzun ayrılmaz bir parçasıdır&quot; dedi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 29 Aralık 2026, 15:41</span>
+        </div>
+        <h3>İletişim Başkanı Duran: Terörsüz Bölge hedefi yine &#x27;Terörsüz Türkiye&#x27; vizyonumuzun ayrılmaz bir parçasıdır</h3>
+        <p>İletişim Başkanı Burhanettin Duran, &quot;Tabii biz her fırsatta Suriye&#x27;nin geleceğinde terör örgütlerinin, vekil odaklar ve benzer oluşumların kesinlikle yer almaması gerektiğini ifade ediyoruz. Bu çerçevede Türkiye&#x27;nin yürütmüş olduğu Terörsüz Bölge hedefi yine &#x27;Terörsüz Türkiye&#x27; vizyonumuzun ayrılmaz bir parçasıdır&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 29 Aralık 2026, 15:41</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-terorsuz-bolge-hedefi-yine-terorsuz-turkiye-vizyonumuzun-ayrilmaz-bir-parcasidir-968295.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="prof. dr. medaim yanık son yolculuğuna uğurlandı türkiye&#x27;de psikiyatri ve psikoterapi alanının önde gelen isimlerinden i̇bn haldun üniversitesi psikoloji bölümü öğretim üyesi ve psikoterapi uygulama ve araştırma merkezi (i̇pam) yönetim kurulu üyesi prof. dr. medaim yanık&#x27;ın cenazesi yalova&#x27;da toprağa verildi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 29 Aralık 2026, 14:51</span>
+        </div>
+        <h3>Prof. Dr. Medaim Yanık son yolculuğuna uğurlandı</h3>
+        <p>Türkiye&#x27;de psikiyatri ve psikoterapi alanının önde gelen isimlerinden İbn Haldun Üniversitesi Psikoloji Bölümü Öğretim Üyesi ve Psikoterapi Uygulama ve Araştırma Merkezi (İPAM) Yönetim Kurulu Üyesi Prof. Dr. Medaim Yanık&#x27;ın cenazesi Yalova&#x27;da toprağa verildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 29 Aralık 2026, 14:51</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/prof-dr-medaim-yanik-son-yolculuguna-ugurlandi-968291.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tayfun füzesinin türk silahlı kuvvetlerine teslimine ilişkin tören düzenlendi milli savunma bakanlığı (msb), tayfun füzesinin türk silahlı kuvvetlerine teslimine ilişkin tören düzenlendiğini bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 29 Aralık 2026, 13:55</span>
+        </div>
+        <h3>TAYFUN füzesinin Türk Silahlı Kuvvetlerine teslimine ilişkin tören düzenlendi</h3>
+        <p>Milli Savunma Bakanlığı (MSB), TAYFUN füzesinin Türk Silahlı Kuvvetlerine teslimine ilişkin tören düzenlendiğini bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 29 Aralık 2026, 13:55</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/tayfun-fuzesinin-turk-silahli-kuvvetlerine-teslimine-iliskin-toren-duzenlendi/4174507" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇çişleri bakanlığından yaklaşık 107 bin motokuryeye &quot;güvenli sürüş&quot; uyarısı i̇çişleri bakanı mustafa çiftçi&#x27;nin talimatıyla yaklaşık 107 bin motokuryeye, kış şartlarında güvenli motosiklet kullanımına yönelik uyarı ve bilgilendirme mesajı gönderildi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 29 Aralık 2026, 13:34</span>
+        </div>
+        <h3>İçişleri Bakanlığından yaklaşık 107 bin motokuryeye &quot;güvenli sürüş&quot; uyarısı</h3>
+        <p>İçişleri Bakanı Mustafa Çiftçi&#x27;nin talimatıyla yaklaşık 107 bin motokuryeye, kış şartlarında güvenli motosiklet kullanımına yönelik uyarı ve bilgilendirme mesajı gönderildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 29 Aralık 2026, 13:34</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-yaklasik-107-bin-motokuryeye-guvenli-surus-uyarisi/4174471" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="cumhurbaşkanı yardımcısı yılmaz, bahreyn&#x27;in ankara büyükelçisi marzuk&#x27;u kabul etti cumhurbaşkanı yardımcısı cevdet yılmaz, bahreyn&#x27;in ankara büyükelçisi bessam ahmed ali marzuk&#x27;u kabul etti. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 29 Aralık 2026, 13:05</span>
+        </div>
+        <h3>Cumhurbaşkanı Yardımcısı Yılmaz, Bahreyn&#x27;in Ankara Büyükelçisi Marzuk&#x27;u kabul etti</h3>
+        <p>Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, Bahreyn&#x27;in Ankara Büyükelçisi Bessam Ahmed Ali Marzuk&#x27;u kabul etti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 29 Aralık 2026, 13:05</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmaz-bahreynin-ankara-buyukelcisi-marzuku-kabul-etti/4174457" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="tuzla&#x27;daki aslan park&#x27;ta tepki çeken görüntülerin ardından hayvanlar nakledilecek tuzla&#x27;daki aslan park&#x27;ta tepki çeken görüntülerin ardından hayvanlar nakledilecek genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 28 Aralık 2026, 16:10</span>
+        </div>
+        <h3>Tuzla&#x27;daki Aslan Park&#x27;ta tepki çeken görüntülerin ardından hayvanlar nakledilecek</h3>
+        <p>Tuzla&#x27;daki Aslan Park&#x27;ta tepki çeken görüntülerin ardından hayvanlar nakledilecek</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 28 Aralık 2026, 16:10</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmlyy4ndlq15o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="98 binden fazla kişi kimlik kartını, 567 binden fazla kişi ehliyetini yenilemedi bu yıl kimlik kartını yenilemesi gereken 98 bin 89 kişi ile sürücü belgesini yenilemesi gereken 567 bin 613 kişi henüz işlemlerini tamamlamadı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 29 Aralık 2026, 15:45</span>
+        </div>
+        <h3>98 binden fazla kişi kimlik kartını, 567 binden fazla kişi ehliyetini yenilemedi</h3>
+        <p>Bu yıl kimlik kartını yenilemesi gereken 98 bin 89 kişi ile sürücü belgesini yenilemesi gereken 567 bin 613 kişi henüz işlemlerini tamamlamadı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 29 Aralık 2026, 15:45</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/98-binden-fazla-kisi-kimlik-kartini-567-binden-fazla-kisi-ehliyetini-yenilemedi-968299.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="türkiye&#x27;nin meyve veren en yaşlı zeytin ağacı 1665 yaşında manisa&#x27;nın kırkağaç ilçesinde bulunan ve geçen yıl 150 kilogram zeytin veren &quot;dünyanın en yaşlı üçüncü zeytin ağacı&quot;ndan bu sene 200 kilogram ürün alındı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 29 Aralık 2026, 15:38</span>
+        </div>
+        <h3>Türkiye&#x27;nin meyve veren en yaşlı zeytin ağacı 1665 yaşında</h3>
+        <p>Manisa&#x27;nın Kırkağaç ilçesinde bulunan ve geçen yıl 150 kilogram zeytin veren &quot;dünyanın en yaşlı üçüncü zeytin ağacı&quot;ndan bu sene 200 kilogram ürün alındı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 29 Aralık 2026, 15:38</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/turkiye/turkiyenin-meyve-veren-en-yasli-zeytin-agaci-1665-yasinda-968296.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="nijerya&#x27;da trafik kazasında 41 kişi öldü, 71 kişi yaralandı nijerya&#x27;nın niger eyaletinde meydana gelen trafik kazasında 41 kişi hayatını kaybetti, 71 kişi yaralandı. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 29 Aralık 2026, 15:33</span>
+        </div>
+        <h3>Nijerya&#x27;da trafik kazasında 41 kişi öldü, 71 kişi yaralandı</h3>
+        <p>Nijerya&#x27;nın Niger eyaletinde meydana gelen trafik kazasında 41 kişi hayatını kaybetti, 71 kişi yaralandı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 29 Aralık 2026, 15:33</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/nijeryada-trafik-kazasinda-41-kisi-oldu-71-kisi-yaralandi-968294.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="malezya&#x27;daki seller nedeniyle 6 binden fazla kişi tahliye edildi malezya genelinde aşırı yağışların yol açtığı seller nedeniyle 6 bin 575 kişinin tahliye edildiği bildirildi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 29 Aralık 2026, 15:15</span>
+        </div>
+        <h3>Malezya&#x27;daki seller nedeniyle 6 binden fazla kişi tahliye edildi</h3>
+        <p>Malezya genelinde aşırı yağışların yol açtığı seller nedeniyle 6 bin 575 kişinin tahliye edildiği bildirildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 29 Aralık 2026, 15:15</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/malezyadaki-seller-nedeniyle-6-binden-fazla-kisi-tahliye-edildi-968293.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="prof. dr. medaim yanık yalova&#x27;da son yolculuğuna uğurlandı i̇bn haldun üniversitesi psikoloji bölümü öğretim üyesi ve psikoterapi uygulama ve araştırma merkezi (i̇pam) yönetim kurulu üyesi prof. dr. medaim yanık&#x27;ın cenazesi yalova&#x27;da toprağa verildi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 29 Aralık 2026, 14:18</span>
+        </div>
+        <h3>Prof. Dr. Medaim Yanık Yalova&#x27;da son yolculuğuna uğurlandı</h3>
+        <p>İbn Haldun Üniversitesi Psikoloji Bölümü Öğretim Üyesi ve Psikoterapi Uygulama ve Araştırma Merkezi (İPAM) Yönetim Kurulu Üyesi Prof. Dr. Medaim Yanık&#x27;ın cenazesi Yalova&#x27;da toprağa verildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 29 Aralık 2026, 14:18</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/prof-dr-medaim-yanik-yalovada-son-yolculuguna-ugurlandi/4174533" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="üsküdar&#x27;da gazze yararına &quot;üsküdar&#x27;dan gazze&#x27;ye kardeşlik eli&quot; kermesi düzenlendi üsküdar belediyesi ile sivil toplum kuruluşlarının işbirliğinde, gazze&#x27;deki ihtiyaç sahiplerine destek olmak amacıyla &quot;üsküdar&#x27;dan gazze&#x27;ye kardeşlik eli&quot; kermesi düzenlendi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 25 Aralık 2026, 17:23</span>
+        </div>
+        <h3>Üsküdar&#x27;da Gazze yararına &quot;Üsküdar&#x27;dan Gazze&#x27;ye Kardeşlik Eli&quot; kermesi düzenlendi</h3>
+        <p>Üsküdar Belediyesi ile sivil toplum kuruluşlarının işbirliğinde, Gazze&#x27;deki ihtiyaç sahiplerine destek olmak amacıyla &quot;Üsküdar&#x27;dan Gazze&#x27;ye Kardeşlik Eli&quot; kermesi düzenlendi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 25 Aralık 2026, 17:23</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/uskudarda-gazze-yararina-uskudardan-gazzeye-kardeslik-eli-kermesi-duzenlendi/4171122" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">SPOR</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="arda güler&#x27;e globe soccer&#x27;da iki ödül real madrid forması giyen türk milli sporcu arda güler, birleşik arap emirlikleri&#x27;nde düzenlenen globe soccer ödüllerinde iki ödüle layık görüldü spor bbc türkçe" data-category="spor">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">SPOR</span>
+            <span class="source source-inline">BBC Türkçe · 28 Aralık 2026, 23:12</span>
+        </div>
+        <h3>Arda Güler&#x27;e Globe Soccer&#x27;da iki ödül</h3>
+        <p>Real Madrid forması giyen Türk milli sporcu Arda Güler, Birleşik Arap Emirlikleri&#x27;nde düzenlenen Globe Soccer ödüllerinde iki ödüle layık görüldü</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 28 Aralık 2026, 23:12</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6y44m4z4j3do?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
