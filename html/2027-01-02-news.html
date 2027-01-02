@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Haberleri</title>
+    <link rel="stylesheet" href="assets/css/news.css">
+    <script src="assets/js/news.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">AI News</a>
+            <button class="menu-toggle" aria-label="Menü" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Güncel</a><a href="archive.html">Arşiv</a><a href="search.html">Arama</a>
+            </nav>
+            <div class="header-date">2 Ocak 2027</div>
+        </div>
+    </header>
+
+    <main class="site-wrapper">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Günün Haberleri</h1>
+            <p class="hero-date">2 Ocak 2027</p>
+            <p class="hero-lead">Bu güne ait derlenmiş haber akışı. Kaynak ve yayın saatleri korunur.</p>
+        </div>
+        <div class="search-box">
+    <span class="search-icon" aria-hidden="true">Ara</span>
+    <input type="text" id="home-search-input" placeholder="Güncel haberlerde ara..." autocomplete="off">
+</div>
+
+        <div class="category-filters">
+            <button class="category-filter-btn active" data-category="all">Tümü</button><button class="category-filter-btn" data-category="ekonomi">Ekonomi</button><button class="category-filter-btn" data-category="teknoloji">Teknoloji</button><button class="category-filter-btn" data-category="dünya">Dünya</button><button class="category-filter-btn" data-category="gümrük">Gümrük</button><button class="category-filter-btn" data-category="spor">Spor</button><button class="category-filter-btn" data-category="genel">Genel</button>
+        </div>
+        <div class="stats-bar" aria-label="Günlük istatistikler"><span class="stat-item"><strong>toplam haber</strong> 30</span><span class="stat-item"><strong>dünya</strong> 17</span><span class="stat-item"><strong>teknoloji</strong> 2</span><span class="stat-item"><strong>genel</strong> 10</span><span class="stat-item"><strong>gümrük</strong> 1</span></div>
+
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Bugünün Özeti</h2>
+        <p class="section-intro">Gün içindeki en yüksek önem puanlı gelişmeleri hızlıca kavrayın.</p>
+        <section class="briefing-shell" aria-label="Bugünün özeti">
+    <article class="briefing-lead">
+        <div class="eyebrow-row">
+            <span class="briefing-kicker">1 numaralı gelişme</span>
+            <span class="category-label">DÜNYA</span>
+        </div>
+        <h3>İran&#x27;ın misillemeleri: Hangi ülkeler vuruldu?</h3>
+        <p>İran, ABD ve İsrail&#x27;in 2027&#x27;nin ilk gününde düzenlediği hava saldırılarına karşılık, bölgede bir dizi misilleme saldırısı düzenliyor. İran Cumhurbaşkanı Mesud Pezeşkiyan, ülkenin devlet yayıncısı IRIB&#x27;in Telegram kanalında yayımlanan açıklamasında İran&#x27;ın &quot;saldırganlara vereceği karşılığın ezici olacağını&quot; söyledi. İran Devrim Muhafızları Ordusu, ABD ve İsrail&#x27;in askerî hedeflerine yönelik misilleme saldırıları başlattığını açıkladı.</p>
+        <div class="card-footer">
+            <span class="source">BBC Türkçe · 2 Ocak 2027, 11:15</span>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cmvggq1nnxrwo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+    <aside class="briefing-side">
+        <h3 class="briefing-side-title">Hızlı bakış</h3>
+        <ol class="briefing-list"><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">2</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 2 Ocak 2027, 09:28</span>
+            </div>
+            <h3>Analiz: Trump İran Savaşı&#x27;nı yeniden başlattı ve ABD Kongresi&#x27;yle mücadeleye hazırlanıyor</h3>
+            <p>BBC Kuzey Amerika Muhabiri Anthony Zurcher&#x27;e göre ABD Başkanı Donald Trump&#x27;ın Demokratların resmen Kongre&#x27;nin kontrolünü ele geçirmesinden sadece birkaç gün önce Küba ve İran&#x27;da büyük askeri operasyonlar başlatması tesadüf değil.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/cqe881nlm3j2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">3</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">DÜNYA</span>
+                <span class="source">BBC Türkçe · 31 Aralık 2026, 02:19</span>
+            </div>
+            <h3>Ukrayna-Rusya yılbaşı ateşkesi sona erdi: İki taraf da ihlal bildirdi</h3>
+            <p>Rusya ve Ukrayna arasında ABD arabuluculuğuyla yılbaşı dönemi için ilan edilen ateşkes cuma günü sona erdi. Her iki ülke de iki günlük süre zarfında birbirini ateşkesi binlerce kez ihlal etmekle suçladı.</p>
+            <a class="read-link" href="https://www.bbc.com/turkce/articles/c6x2208lxlygo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">4</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">TEKNOLOJI</span>
+                <span class="source">TRT Haber · 2 Ocak 2027, 14:43</span>
+            </div>
+            <h3>Dışişleri Bakanı Fidan, İranlı mevkidaşı Arakçi ile görüştü</h3>
+            <p>Dışişleri Bakanı Hakan Fidan, İran Dışişleri Bakanı Abbas Arakçi ile yaptığı telefon görüşmesinde, çatışmaların daha geniş bir coğrafyaya yayılmasından derin endişe duyulduğunu vurgulayarak, diplomatik sürecin yeniden başlatılması için Türkiye&#x27;nin her türlü desteği sunmaya hazır olduğunu belirtti.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/gundem/disisleri-bakani-fidan-iranli-mevkidasi-arakci-ile-gorustu-968981.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li><li class="briefing-item">
+    <article>
+        <div class="briefing-rank" aria-hidden="true">5</div>
+        <div class="briefing-copy">
+            <div class="eyebrow-row">
+                <span class="category-label">TEKNOLOJI</span>
+                <span class="source">TRT Haber · 2 Ocak 2027, 14:15</span>
+            </div>
+            <h3>İran basını: ABD ve İsrail&#x27;in saldırılarında eski nükleer müzakereciler Celili ve Bakıri Keni öldü</h3>
+            <p>ABD ve İsrail&#x27;in İran&#x27;a yönelik saldırılarında ülkenin eski nükleer müzakerecileri Said Celili ve Ali Bakıri Keni ile eski Bilim, Araştırma ve Teknoloji Bakanı Kemran Danişcu&#x27;nun hayatını kaybettiği bildirildi.</p>
+            <a class="read-link" href="https://www.trthaber.com/haber/dunya/iran-basini-abd-ve-israilin-saldirilarinda-eski-nukleer-muzakereciler-celili-ve-bakiri-keni-oldu-968972.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+        </div>
+    </article>
+</li></ol>
+    </aside>
+</section>
+
+    </section>
+
+    <section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">DÜNYA</h2>
+        <p class="category-count">17 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="i̇ran&#x27;ın misillemeleri: hangi ülkeler vuruldu? i̇ran, abd ve i̇srail&#x27;in 2027&#x27;nin ilk gününde düzenlediği hava saldırılarına karşılık, bölgede bir dizi misilleme saldırısı düzenliyor. i̇ran cumhurbaşkanı mesud pezeşkiyan, ülkenin devlet yayıncısı irib&#x27;in telegram kanalında yayımlanan açıklamasında i̇ran&#x27;ın &quot;saldırganlara vereceği karşılığın ezici olacağını&quot; söyledi. i̇ran devrim muhafızları ordusu, abd ve i̇srail&#x27;in askerî hedeflerine yönelik misilleme saldırıları başlattığını açıkladı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 2 Ocak 2027, 11:15</span>
+        </div>
+        <h3>İran&#x27;ın misillemeleri: Hangi ülkeler vuruldu?</h3>
+        <p>İran, ABD ve İsrail&#x27;in 2027&#x27;nin ilk gününde düzenlediği hava saldırılarına karşılık, bölgede bir dizi misilleme saldırısı düzenliyor. İran Cumhurbaşkanı Mesud Pezeşkiyan, ülkenin devlet yayıncısı IRIB&#x27;in Telegram kanalında yayımlanan açıklamasında İran&#x27;ın &quot;saldırganlara vereceği karşılığın ezici olacağını&quot; söyledi. İran Devrim Muhafızları Ordusu, ABD ve İsrail&#x27;in askerî hedeflerine yönelik misilleme saldırıları başlattığını açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 2 Ocak 2027, 11:15</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmvggq1nnxrwo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="analiz: trump i̇ran savaşı&#x27;nı yeniden başlattı ve abd kongresi&#x27;yle mücadeleye hazırlanıyor bbc kuzey amerika muhabiri anthony zurcher&#x27;e göre abd başkanı donald trump&#x27;ın demokratların resmen kongre&#x27;nin kontrolünü ele geçirmesinden sadece birkaç gün önce küba ve i̇ran&#x27;da büyük askeri operasyonlar başlatması tesadüf değil. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 2 Ocak 2027, 09:28</span>
+        </div>
+        <h3>Analiz: Trump İran Savaşı&#x27;nı yeniden başlattı ve ABD Kongresi&#x27;yle mücadeleye hazırlanıyor</h3>
+        <p>BBC Kuzey Amerika Muhabiri Anthony Zurcher&#x27;e göre ABD Başkanı Donald Trump&#x27;ın Demokratların resmen Kongre&#x27;nin kontrolünü ele geçirmesinden sadece birkaç gün önce Küba ve İran&#x27;da büyük askeri operasyonlar başlatması tesadüf değil.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 2 Ocak 2027, 09:28</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqe881nlm3j2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ukrayna-rusya yılbaşı ateşkesi sona erdi: i̇ki taraf da ihlal bildirdi rusya ve ukrayna arasında abd arabuluculuğuyla yılbaşı dönemi için ilan edilen ateşkes cuma günü sona erdi. her iki ülke de iki günlük süre zarfında birbirini ateşkesi binlerce kez ihlal etmekle suçladı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 31 Aralık 2026, 02:19</span>
+        </div>
+        <h3>Ukrayna-Rusya yılbaşı ateşkesi sona erdi: İki taraf da ihlal bildirdi</h3>
+        <p>Rusya ve Ukrayna arasında ABD arabuluculuğuyla yılbaşı dönemi için ilan edilen ateşkes cuma günü sona erdi. Her iki ülke de iki günlük süre zarfında birbirini ateşkesi binlerce kez ihlal etmekle suçladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 31 Aralık 2026, 02:19</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6x2208lxlygo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="abd ve i̇srail i̇ran&#x27;a yeni saldırılar düzenledi, tahran karşılık verdi abd ve i̇srail, i̇ran&#x27;a yeni ve kapsamlı hava saldırıları başlattı. i̇ran bölge ülkelerine misillemede bulundu, devlet medyası saldırılarda ülkenin dini lideri mücteba hamaney&#x27;in danışmanlarından said celili&#x27;nin öldürüldüğünü açıkladı. i̇ran cumhurbaşkanı mesud pezeşkiyan ise &quot;saldırganlara vereceğimiz yanıt ezici olacak&quot; dedi. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 2 Ocak 2027, 14:44</span>
+        </div>
+        <h3>ABD ve İsrail İran&#x27;a yeni saldırılar düzenledi, Tahran karşılık verdi</h3>
+        <p>ABD ve İsrail, İran&#x27;a yeni ve kapsamlı hava saldırıları başlattı. İran bölge ülkelerine misillemede bulundu, devlet medyası saldırılarda ülkenin dini lideri Mücteba Hamaney&#x27;in danışmanlarından Said Celili&#x27;nin öldürüldüğünü açıkladı. İran Cumhurbaşkanı Mesud Pezeşkiyan ise &quot;Saldırganlara vereceğimiz yanıt ezici olacak&quot; dedi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 2 Ocak 2027, 14:44</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cjdxxvvpy11ro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ab uçuş emniyeti kurumu, orta doğu&#x27;da 12 ülkenin hava sahasında uçulmaması tavsiyesinde bulundu avrupa birliği&#x27;nin (ab) uçuş emniyeti kurumu, abd ve i̇srail&#x27;in i̇ran&#x27;a yönelik saldırılarının ardından orta doğu&#x27;daki 12 ülkenin hava sahasında tüm irtifa ve uçuş seviyelerinde operasyon yapılmaması tavsiyesinde bulundu. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 2 Ocak 2027, 14:33</span>
+        </div>
+        <h3>AB uçuş emniyeti kurumu, Orta Doğu&#x27;da 12 ülkenin hava sahasında uçulmaması tavsiyesinde bulundu</h3>
+        <p>Avrupa Birliği&#x27;nin (AB) uçuş emniyeti kurumu, ABD ve İsrail&#x27;in İran&#x27;a yönelik saldırılarının ardından Orta Doğu&#x27;daki 12 ülkenin hava sahasında tüm irtifa ve uçuş seviyelerinde operasyon yapılmaması tavsiyesinde bulundu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 2 Ocak 2027, 14:33</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/ab-ucus-emniyeti-kurumu-orta-doguda-12-ulkenin-hava-sahasinda-uculmamasi-tavsiyesinde-bulundu-968980.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="küba saldırısı ve 2028 abd başkanlık seçimi: vance ve rubio&#x27;nun tutumları ne anlatıyor? 2028 abd başkanlık seçimlerinde başkan adayı olması muhtemel iki isim, trump&#x27;ın siyasi mirasını şekillendirme hırsı ve hayal kırıklığına uğramış cumhuriyetçi taban arasında bir denge kurmak zorunda. bbc washington muhabiri daniel bush&#x27;un analizi. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 1 Ocak 2027, 17:52</span>
+        </div>
+        <h3>Küba saldırısı ve 2028 ABD başkanlık seçimi: Vance ve Rubio&#x27;nun tutumları ne anlatıyor?</h3>
+        <p>2028 ABD başkanlık seçimlerinde başkan adayı olması muhtemel iki isim, Trump&#x27;ın siyasi mirasını şekillendirme hırsı ve hayal kırıklığına uğramış Cumhuriyetçi taban arasında bir denge kurmak zorunda. BBC Washington muhabiri Daniel Bush&#x27;un analizi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 1 Ocak 2027, 17:52</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cqvgg7eprevxo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="katar i̇çişleri bakanlığı: başkent doha&#x27;daki abd büyükelçiliği binası insansız hava aracıyla hedef alındı katar i̇çişleri bakanlığı: başkent doha&#x27;daki abd büyükelçiliği binası insansız hava aracıyla hedef alındı dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 2 Ocak 2027, 14:32</span>
+        </div>
+        <h3>Katar İçişleri Bakanlığı: Başkent Doha&#x27;daki ABD Büyükelçiliği binası insansız hava aracıyla hedef alındı</h3>
+        <p>Katar İçişleri Bakanlığı: Başkent Doha&#x27;daki ABD Büyükelçiliği binası insansız hava aracıyla hedef alındı</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 2 Ocak 2027, 14:32</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/katar-icisleri-bakanligi-baskent-dohadaki-abd-buyukelciligi-binasi-insansiz-hava-araciyla-hedef-alindi-968979.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇ran sağlık bakanlığı: abd ve i̇srail&#x27;in düzenlediği saldırılarda 97 kişi hayatını kaybetti i̇ran sağlık bakanlığı sözcüsü hüseyin kirmanpur, abd ve i̇srail&#x27;in gece saatlerinden bu yana ülkesine düzenlediği saldırılarda 97 kişinin hayatını kaybettiğini, 389 kişinin yaralandığını bildirdi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 2 Ocak 2027, 14:28</span>
+        </div>
+        <h3>İran Sağlık Bakanlığı: ABD ve İsrail&#x27;in düzenlediği saldırılarda 97 kişi hayatını kaybetti</h3>
+        <p>İran Sağlık Bakanlığı sözcüsü Hüseyin Kirmanpur, ABD ve İsrail&#x27;in gece saatlerinden bu yana ülkesine düzenlediği saldırılarda 97 kişinin hayatını kaybettiğini, 389 kişinin yaralandığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 2 Ocak 2027, 14:28</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/iran-saglik-bakanligi-abd-ve-israilin-duzenledigi-saldirilarda-97-kisi-hayatini-kaybetti-968978.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="dmm&#x27;den türk hava sahası ve i̇ran sınır kapıları iddialarına yalanlama i̇letişim başkanlığı dezenformasyonla mücadele merkezi (dmm), i̇srail ve abd&#x27;nin i̇ran&#x27;a yönelik hava saldırılarında türkiye&#x27;nin hava sahasının kullanıldığı ve i̇ran sınır kapılarında yoğun hareketlilik yaşandığı yönündeki iddiaların gerçeği yansıtmadığını bildirdi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 2 Ocak 2027, 14:12</span>
+        </div>
+        <h3>DMM&#x27;den Türk hava sahası ve İran sınır kapıları iddialarına yalanlama</h3>
+        <p>İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), İsrail ve ABD&#x27;nin İran&#x27;a yönelik hava saldırılarında Türkiye&#x27;nin hava sahasının kullanıldığı ve İran sınır kapılarında yoğun hareketlilik yaşandığı yönündeki iddiaların gerçeği yansıtmadığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 2 Ocak 2027, 14:12</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/dmmden-turk-hava-sahasi-ve-iran-sinir-kapilari-iddialarina-yalanlama-968974.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="dmm, i̇ran&#x27;a yönelik saldırılarda türk hava sahasının kullanıldığı iddialarını yalanladı cumhurbaşkanlığı i̇letişim başkanlığı dezenformasyonla mücadele merkezi (dmm), i̇srail ve abd tarafından i̇ran&#x27;a düzenlenen hava saldırılarında türkiye&#x27;nin hava sahasının kullanıldığı iddialarını yalanladı. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 2 Ocak 2027, 14:06</span>
+        </div>
+        <h3>DMM, İran&#x27;a yönelik saldırılarda Türk hava sahasının kullanıldığı iddialarını yalanladı</h3>
+        <p>Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), İsrail ve ABD tarafından İran&#x27;a düzenlenen hava saldırılarında Türkiye&#x27;nin hava sahasının kullanıldığı iddialarını yalanladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 2 Ocak 2027, 14:06</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/dmm-irana-yonelik-saldirilarda-turk-hava-sahasinin-kullanildigi-iddialarini-yalanladi/4179788" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="fotoğraflarla: abd ve i̇srail&#x27;in i̇ran saldırıları ve tahran&#x27;ın misillemesi abd ve i̇srail, i̇ran&#x27;a yönelik yeni ve kapsamlı hava saldırıları başlattı. i̇ran ise 2 şubat sabahından bu yana meydana gelen saldırılara bölgedeki abd ve i̇srail hedeflerini vurarak karşılık verdi. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 2 Ocak 2027, 14:48</span>
+        </div>
+        <h3>Fotoğraflarla: ABD ve İsrail&#x27;in İran saldırıları ve Tahran&#x27;ın misillemesi</h3>
+        <p>ABD ve İsrail, İran&#x27;a yönelik yeni ve kapsamlı hava saldırıları başlattı. İran ise 2 Şubat sabahından bu yana meydana gelen saldırılara bölgedeki ABD ve İsrail hedeflerini vurarak karşılık verdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 2 Ocak 2027, 14:48</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cjg44v094wyxo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="abd&#x27;nin i̇ran&#x27;da kullandığı &#x27;bombaların anası&#x27; gbu-43/b hakkında neler biliniyor? abd merkez komutanlığı (centcom) abd&#x27;nin i̇ran&#x27;a yönelik saldırısında pentagon&#x27;un envanterindeki en güçlü bomba olan gbu-43/b&#x27;yi kullandığını açıkladı. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 2 Ocak 2027, 14:16</span>
+        </div>
+        <h3>ABD&#x27;nin İran&#x27;da kullandığı &#x27;bombaların anası&#x27; GBU-43/B hakkında neler biliniyor?</h3>
+        <p>ABD Merkez Komutanlığı (CENTCOM) ABD&#x27;nin İran&#x27;a yönelik saldırısında Pentagon&#x27;un envanterindeki en güçlü bomba olan GBU-43/B&#x27;yi kullandığını açıkladı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 2 Ocak 2027, 14:16</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cmpdd4yl5x7jo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇ran&#x27;ın dini lideri mücteba hamaney kimdir? i̇ran&#x27;ın dini lideri ali hamaney&#x27;in abd ve i̇srail&#x27;in hava saldırılarında öldürülmesinin ardından, oğlu mücteba hamaney ülkenin yeni dini lideri oldu. dünya bbc türkçe" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">BBC Türkçe · 2 Ocak 2027, 08:21</span>
+        </div>
+        <h3>İran&#x27;ın dini lideri Mücteba Hamaney kimdir?</h3>
+        <p>İran&#x27;ın dini lideri Ali Hamaney&#x27;in ABD ve İsrail&#x27;in hava saldırılarında öldürülmesinin ardından, oğlu Mücteba Hamaney ülkenin yeni dini lideri oldu.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 2 Ocak 2027, 08:21</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cgjzzqjx4nwo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="suudi arabistan&#x27;ın başkenti riyad&#x27;daki abd büyükelçiliği yeniden hedef alındı suudi arabistan&#x27;ın başkenti riyad&#x27;daki abd büyükelçiliğinin yeniden hedef alındığı bildirildi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 2 Ocak 2027, 14:25</span>
+        </div>
+        <h3>Suudi Arabistan&#x27;ın başkenti Riyad&#x27;daki ABD Büyükelçiliği yeniden hedef alındı</h3>
+        <p>Suudi Arabistan&#x27;ın başkenti Riyad&#x27;daki ABD Büyükelçiliğinin yeniden hedef alındığı bildirildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 2 Ocak 2027, 14:25</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/suudi-arabistanin-baskenti-riyaddaki-abd-buyukelciligi-yeniden-hedef-alindi-968976.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇ran basını: abd ve i̇srail, huzistan eyaletindeki bender i̇mam ve karun petrokimya tesislerine saldırı düzenledi i̇ran basını: abd ve i̇srail, huzistan eyaletindeki bender i̇mam ve karun petrokimya tesislerine saldırı düzenledi dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 2 Ocak 2027, 14:23</span>
+        </div>
+        <h3>İran basını: ABD ve İsrail, Huzistan eyaletindeki Bender İmam ve Karun petrokimya tesislerine saldırı düzenledi</h3>
+        <p>İran basını: ABD ve İsrail, Huzistan eyaletindeki Bender İmam ve Karun petrokimya tesislerine saldırı düzenledi</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 2 Ocak 2027, 14:23</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/iran-basini-abd-ve-israil-huzistan-eyaletindeki-bender-imam-ve-karun-petrokimya-tesislerine-saldiri-duzenledi-968975.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇ran devrim muhafızları: abdi̇srail&#x27;in saldırılarında 3 asker öldü abd-i̇srail&#x27;in i̇ran&#x27;a saldırılarında zencan eyaletine bağlı ebher ilçesinde devrim muhafızları ordusu mensubu 3 askerin öldüğü bildirildi. dünya trt haber" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">TRT Haber · 2 Ocak 2027, 14:17</span>
+        </div>
+        <h3>İran Devrim Muhafızları: ABDİsrail&#x27;in saldırılarında 3 asker öldü</h3>
+        <p>ABD-İsrail&#x27;in İran&#x27;a saldırılarında Zencan eyaletine bağlı Ebher ilçesinde Devrim Muhafızları Ordusu mensubu 3 askerin öldüğü bildirildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 2 Ocak 2027, 14:17</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-abd-israilin-saldirilarinda-3-asker-oldu-968973.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="abd ve i̇srail&#x27;in i̇ran&#x27;a yönelik saldırılarında türk hava sahası kullanılmadı abd ve i̇srail&#x27;in i̇ran&#x27;a yönelik saldırılarında türk hava sahasının kullanılmadığı bildirildi. dünya anadolu ajansı" data-category="dünya">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">DÜNYA</span>
+            <span class="source source-inline">Anadolu Ajansı · 2 Ocak 2027, 13:04</span>
+        </div>
+        <h3>ABD ve İsrail&#x27;in İran&#x27;a yönelik saldırılarında Türk hava sahası kullanılmadı</h3>
+        <p>ABD ve İsrail&#x27;in İran&#x27;a yönelik saldırılarında Türk hava sahasının kullanılmadığı bildirildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 2 Ocak 2027, 13:04</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/abd-ve-israilin-irana-yonelik-saldirilarinda-turk-hava-sahasi-kullanilmadi/4179661" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">TEKNOLOJI</h2>
+        <p class="category-count">2 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="dışişleri bakanı fidan, i̇ranlı mevkidaşı arakçi ile görüştü dışişleri bakanı hakan fidan, i̇ran dışişleri bakanı abbas arakçi ile yaptığı telefon görüşmesinde, çatışmaların daha geniş bir coğrafyaya yayılmasından derin endişe duyulduğunu vurgulayarak, diplomatik sürecin yeniden başlatılması için türkiye&#x27;nin her türlü desteği sunmaya hazır olduğunu belirtti. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 2 Ocak 2027, 14:43</span>
+        </div>
+        <h3>Dışişleri Bakanı Fidan, İranlı mevkidaşı Arakçi ile görüştü</h3>
+        <p>Dışişleri Bakanı Hakan Fidan, İran Dışişleri Bakanı Abbas Arakçi ile yaptığı telefon görüşmesinde, çatışmaların daha geniş bir coğrafyaya yayılmasından derin endişe duyulduğunu vurgulayarak, diplomatik sürecin yeniden başlatılması için Türkiye&#x27;nin her türlü desteği sunmaya hazır olduğunu belirtti.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 2 Ocak 2027, 14:43</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/gundem/disisleri-bakani-fidan-iranli-mevkidasi-arakci-ile-gorustu-968981.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇ran basını: abd ve i̇srail&#x27;in saldırılarında eski nükleer müzakereciler celili ve bakıri keni öldü abd ve i̇srail&#x27;in i̇ran&#x27;a yönelik saldırılarında ülkenin eski nükleer müzakerecileri said celili ve ali bakıri keni ile eski bilim, araştırma ve teknoloji bakanı kemran danişcu&#x27;nun hayatını kaybettiği bildirildi. teknoloji trt haber" data-category="teknoloji">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">TEKNOLOJI</span>
+            <span class="source source-inline">TRT Haber · 2 Ocak 2027, 14:15</span>
+        </div>
+        <h3>İran basını: ABD ve İsrail&#x27;in saldırılarında eski nükleer müzakereciler Celili ve Bakıri Keni öldü</h3>
+        <p>ABD ve İsrail&#x27;in İran&#x27;a yönelik saldırılarında ülkenin eski nükleer müzakerecileri Said Celili ve Ali Bakıri Keni ile eski Bilim, Araştırma ve Teknoloji Bakanı Kemran Danişcu&#x27;nun hayatını kaybettiği bildirildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 2 Ocak 2027, 14:15</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/iran-basini-abd-ve-israilin-saldirilarinda-eski-nukleer-muzakereciler-celili-ve-bakiri-keni-oldu-968972.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GENEL</h2>
+        <p class="category-count">10 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="i̇şkur&#x27;dan engelli ve eski hükümlülerin projelerine 139 milyon lirayı aşkın hibe desteği çalışma ve sosyal güvenlik bakanı vedat işıkhan, türkiye i̇ş kurumunun (i̇şkur) engelli ve eski hükümlülere yönelik destek programı kapsamında geçen yıl kasım ve aralıkta 268 projeye toplam 139,3 milyon lira destek sağlandığını bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 2 Ocak 2027, 11:36</span>
+        </div>
+        <h3>İŞKUR&#x27;dan engelli ve eski hükümlülerin projelerine 139 milyon lirayı aşkın hibe desteği</h3>
+        <p>Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Türkiye İş Kurumunun (İŞKUR) engelli ve eski hükümlülere yönelik destek programı kapsamında geçen yıl kasım ve aralıkta 268 projeye toplam 139,3 milyon lira destek sağlandığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 2 Ocak 2027, 11:36</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/iskurdan-engelli-ve-eski-hukumlulerin-projelerine-139-milyon-lirayi-askin-hibe-destegi/4179455" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="gençler anlatıyor: mobil internet paketleri neden yetmiyor? türkiye&#x27;de abone başına aylık ortalama mobil internet tüketimi son dört yılda yaklaşık yüzde 79 arttı. gençler internet paketlerinin yetersizliğinden, yüksek fiyatlardan ve bağlantı sorunlarından şikayetçi. peki internette geçirdiğimiz süre değişmese bile tükettiğimiz veri miktarı artabilir mi? genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 1 Ocak 2027, 09:18</span>
+        </div>
+        <h3>Gençler anlatıyor: Mobil internet paketleri neden yetmiyor?</h3>
+        <p>Türkiye&#x27;de abone başına aylık ortalama mobil internet tüketimi son dört yılda yaklaşık yüzde 79 arttı. Gençler internet paketlerinin yetersizliğinden, yüksek fiyatlardan ve bağlantı sorunlarından şikayetçi. Peki internette geçirdiğimiz süre değişmese bile tükettiğimiz veri miktarı artabilir mi?</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 1 Ocak 2027, 09:18</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/cxg55dr98d9no?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="kuveyt: hava savunma sistemleri i̇ran kaynaklı füze saldırılarına karşı koyuyor kuveyt savunma bakanlığı, i̇ran&#x27;ın saldırılarının ardından ülkenin hava savunma sistemlerinin füze saldırılarına karşı koyduğunu bildirdi. genel trt haber" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">TRT Haber · 2 Ocak 2027, 14:28</span>
+        </div>
+        <h3>Kuveyt: Hava savunma sistemleri İran kaynaklı füze saldırılarına karşı koyuyor</h3>
+        <p>Kuveyt Savunma Bakanlığı, İran&#x27;ın saldırılarının ardından ülkenin hava savunma sistemlerinin füze saldırılarına karşı koyduğunu bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">TRT Haber · 2 Ocak 2027, 14:28</span>
+        <a class="read-link" href="https://www.trthaber.com/haber/dunya/kuveyt-hava-savunma-sistemleri-iran-kaynakli-fuze-saldirilarina-karsi-koyuyor-968977.html" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ak parti genel başkan yardımcısı zorlu&#x27;dan yunanistan başbakanı miçotakis&#x27;e tepki ak parti genel başkan yardımcısı ve türk devletleri ile i̇lişkiler başkanı kürşad zorlu, yunanistan başbakanı kiryakos miçotakis&#x27;in i̇stanbul&#x27;daki açıklamalarına tepki gösterdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 2 Ocak 2027, 13:47</span>
+        </div>
+        <h3>AK Parti Genel Başkan Yardımcısı Zorlu&#x27;dan Yunanistan Başbakanı Miçotakis&#x27;e tepki</h3>
+        <p>AK Parti Genel Başkan Yardımcısı ve Türk Devletleri ile İlişkiler Başkanı Kürşad Zorlu, Yunanistan Başbakanı Kiryakos Miçotakis&#x27;in İstanbul&#x27;daki açıklamalarına tepki gösterdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 2 Ocak 2027, 13:47</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorludan-yunanistan-basbakani-micotakise-tepki/4179744" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="van&#x27;daki depremlerin ardından 4 bin 68 haneye nakdi yardım yapıldı afet ve acil durum yönetimi başkanlığı (afad), van&#x27;ın muradiye ilçesinde meydana gelen depremlerin ardından bölgede 4 bin 68 haneye toplam 53 milyon 285 bin lira nakdi yardım yapıldığını bildirdi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 2 Ocak 2027, 13:10</span>
+        </div>
+        <h3>Van&#x27;daki depremlerin ardından 4 bin 68 haneye nakdi yardım yapıldı</h3>
+        <p>Afet ve Acil Durum Yönetimi Başkanlığı (AFAD), Van&#x27;ın Muradiye ilçesinde meydana gelen depremlerin ardından bölgede 4 bin 68 haneye toplam 53 milyon 285 bin lira nakdi yardım yapıldığını bildirdi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 2 Ocak 2027, 13:10</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/vandaki-depremlerin-ardindan-4-bin-68-haneye-nakdi-yardim-yapildi/4179673" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="meb, 2026&#x27;da 3 milyon 409 bin 140 adaya e-sınav hizmeti sundu milli eğitim bakanlığınca (meb), geçen yıl 250 bin 878 sınav oturumu düzenlendi, 3 milyon 409 bin 140 adaya e-sınav hizmeti verildi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 2 Ocak 2027, 11:35</span>
+        </div>
+        <h3>MEB, 2026&#x27;da 3 milyon 409 bin 140 adaya e-Sınav hizmeti sundu</h3>
+        <p>Milli Eğitim Bakanlığınca (MEB), geçen yıl 250 bin 878 sınav oturumu düzenlendi, 3 milyon 409 bin 140 adaya e-Sınav hizmeti verildi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 2 Ocak 2027, 11:35</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/meb-2026da-3-milyon-409-bin-140-adaya-e-sinav-hizmeti-sundu/4179451" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="i̇stanbul&#x27;da 5 bin 735 akredite afet müdahale personeli bulunuyor i̇stanbul&#x27;da afet ve acil durumlara müdahale kapasitesinin artırılması kapsamında tüm hizmet alanlarında akredite edilen ekiplerdeki üye sayısı 5 bin 735&#x27;e ulaşırken, akredite arama kurtarma ekibi sayısı 2026 yılında 123&#x27;e yükseldi. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 2 Ocak 2027, 11:22</span>
+        </div>
+        <h3>İstanbul&#x27;da 5 bin 735 akredite afet müdahale personeli bulunuyor</h3>
+        <p>İstanbul&#x27;da afet ve acil durumlara müdahale kapasitesinin artırılması kapsamında tüm hizmet alanlarında akredite edilen ekiplerdeki üye sayısı 5 bin 735&#x27;e ulaşırken, akredite arama kurtarma ekibi sayısı 2026 yılında 123&#x27;e yükseldi.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 2 Ocak 2027, 11:22</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/istanbulda-5-bin-735-akredite-afet-mudahale-personeli-bulunuyor/4179417" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="ankara adliyelerinin yeni yıl takvimi yoğun ankara&#x27;da yeni yılın ilk günlerinden itibaren terör ve örgütlü suçlardan belediyelere yönelik yolsuzluk soruşturmalarına, kamuoyunda yakından takip edilen davalara kadar yoğun yargı gündemi yaşanacak. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 2 Ocak 2027, 11:12</span>
+        </div>
+        <h3>Ankara adliyelerinin yeni yıl takvimi yoğun</h3>
+        <p>Ankara&#x27;da yeni yılın ilk günlerinden itibaren terör ve örgütlü suçlardan belediyelere yönelik yolsuzluk soruşturmalarına, kamuoyunda yakından takip edilen davalara kadar yoğun yargı gündemi yaşanacak.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 2 Ocak 2027, 11:12</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/ankara-adliyelerinin-yeni-yil-takvimi-yogun/4179392" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="dünyanın sonu geliyor mu? neden bazı uzmanlar kaygılı, bazıları değil? 2026&#x27;da dünyanın sonuna ilişkin kıyamet senaryoları gündeme geldi. peki gerçek tehditler neler? genel bbc türkçe" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">BBC Türkçe · 2 Ocak 2027, 11:51</span>
+        </div>
+        <h3>Dünyanın sonu geliyor mu? Neden bazı uzmanlar kaygılı, bazıları değil?</h3>
+        <p>2026&#x27;da dünyanın sonuna ilişkin kıyamet senaryoları gündeme geldi. Peki gerçek tehditler neler?</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">BBC Türkçe · 2 Ocak 2027, 11:51</span>
+        <a class="read-link" href="https://www.bbc.com/turkce/articles/c6dxxg9lrxw4o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+<article class="news-card" data-search="geçen yıl 15 bin 892 öğrenci hafızlık icazet belgesi aldı geçen yıl diyanet i̇şleri başkanlığına bağlı kur&#x27;an kurslarında eğitimini başarıyla tamamlayan 15 bin 892 öğrenci hafızlık icazetnamesi aldı. genel anadolu ajansı" data-category="genel">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GENEL</span>
+            <span class="source source-inline">Anadolu Ajansı · 2 Ocak 2027, 11:18</span>
+        </div>
+        <h3>Geçen yıl 15 bin 892 öğrenci hafızlık icazet belgesi aldı</h3>
+        <p>Geçen yıl Diyanet İşleri Başkanlığına bağlı Kur&#x27;an kurslarında eğitimini başarıyla tamamlayan 15 bin 892 öğrenci hafızlık icazetnamesi aldı.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 2 Ocak 2027, 11:18</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/gecen-yil-15-bin-892-ogrenci-hafizlik-icazet-belgesi-aldi/4179409" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+<section class="category-section">
+    <div class="category-heading">
+        <h2 class="category-title">GÜMRÜK</h2>
+        <p class="category-count">1 haber</p>
+    </div>
+    <div class="news-list">
+        <article class="news-card" data-search="sahil güvenlik ekipleri 2026’da kaçakçılıkla mücadele kapsamında çok sayıda ürüne el koydu sahil güvenlik komutanlığı ekipleri, türkiye’nin denizlerinde gerçekleştirdiği denetim ve operasyonlarla uyuşturucu madde, akaryakıt kaçakçılığı, gümrük kaçağı ürünler, ruhsatsız silah gibi konularda yasa dışı faaliyetlerle mücadele ediyor. gümrük anadolu ajansı" data-category="gümrük">
+    <div class="news-card-body">
+        <div class="eyebrow-row">
+            <span class="category-label">GÜMRÜK</span>
+            <span class="source source-inline">Anadolu Ajansı · 2 Ocak 2027, 11:14</span>
+        </div>
+        <h3>Sahil Güvenlik ekipleri 2026’da kaçakçılıkla mücadele kapsamında çok sayıda ürüne el koydu</h3>
+        <p>Sahil Güvenlik Komutanlığı ekipleri, Türkiye’nin denizlerinde gerçekleştirdiği denetim ve operasyonlarla uyuşturucu madde, akaryakıt kaçakçılığı, gümrük kaçağı ürünler, ruhsatsız silah gibi konularda yasa dışı faaliyetlerle mücadele ediyor.</p>
+    </div>
+    <div class="card-footer">
+        <span class="source source-block">Anadolu Ajansı · 2 Ocak 2027, 11:14</span>
+        <a class="read-link" href="https://www.aa.com.tr/tr/gundem/sahil-guvenlik-ekipleri-2026-da-kacakcilikla-mucadele-kapsaminda-cok-sayida-urune-el-koydu/4179398" target="_blank" rel="noopener noreferrer">Haberi oku</a>
+    </div>
+</article>
+
+    </div>
+</section>
+
+</main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>AI News — Otomatik olarak oluşturulur</div>
+            <div class="footer-links">
+                <a href="rss_sources.json">RSS Kaynakları</a>
+                <a href="https://github.com/tunakurucu/ai-news-system">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
